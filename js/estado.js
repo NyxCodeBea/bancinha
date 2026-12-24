@@ -20,13 +20,15 @@ function podar(s) {
   for (const k in s.lidas) if (!fica.has(k.slice(0, 10))) delete s.lidas[k];
   return s;
 }
-// Junta dois aparelhos: em cada setor vale a edição que ficou pronta primeiro, para as duas telas mostrarem o mesmo.
+// Junta dois aparelhos: em cada setor vale a edição com mais cartinhas; no empate, a que ficou pronta primeiro.
+const melhor = (x, y) => x.itens.length !== y.itens.length ? (x.itens.length > y.itens.length ? x : y) : x.ts <= y.ts ? x : y;
 export function juntar(a, b) {
   if (!b || b.v !== 1) return a;
-  const o = { ...vazio(), ed: {}, lidas: { ...b.lidas, ...a.lidas } };
+  const o = { ...vazio(), ed: {}, lidas: { ...b.lidas } };
+  for (const k in a.lidas) o.lidas[k] = Math.max(a.lidas[k], o.lidas[k] || 0);
   for (const k of new Set([...Object.keys(a.ed), ...Object.keys(b.ed || {})])) {
     const x = a.ed[k] || {}, y = b.ed?.[k] || {}; o.ed[k] = {};
-    for (const s of new Set([...Object.keys(x), ...Object.keys(y)])) o.ed[k][s] = !x[s] ? y[s] : !y[s] ? x[s] : x[s].ts <= y[s].ts ? x[s] : y[s];
+    for (const s of new Set([...Object.keys(x), ...Object.keys(y)])) o.ed[k][s] = !x[s] ? y[s] : !y[s] ? x[s] : melhor(x[s], y[s]);
   }
   return podar(o);
 }

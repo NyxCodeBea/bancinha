@@ -3,7 +3,7 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.1.0';
+const VERSAO = '1.1.1';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -35,18 +35,23 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && folha.innerHTML) fe
 const hoje = () => banco ? dia(new Date(banco.em)) : dia();
 const edicao = () => vendo || hoje();
 const cartas = (s, d = edicao()) => E().ed[d]?.[s]?.itens || null;
-const lida = (s, i, d = edicao()) => !!E().lidas[`${d}-${s}-${i}`];
+// Só vale como lida se foi lida depois que esta edição ficou pronta.
+const lida = (s, i, d = edicao()) => (E().lidas[`${d}-${s}-${i}`] || 0) >= (E().ed[d]?.[s]?.ts ?? Infinity);
+// Edição com poucas cartinhas é refeita, no máximo duas vezes, para não gastar a cota.
+const POUCO = { tec: 4, brasil: 2, mundo: 2 };
+const pronta = (s, d) => { const e = E().ed[d]?.[s]; return !!e && (e.itens.length >= POUCO[s] || (e.vezes || 0) >= 2); };
 async function buscar() {
   try { const r = await fetch('noticias.json', { cache: 'no-cache' }); if (!r.ok) throw 0; banco = await r.json(); falhaBanco = ''; }
   catch { falhaBanco = 'Não consegui buscar as notícias. Confira a internet.'; }
 }
 async function preparar(s, denovo) {
-  if (fazendo[s] || vendo || !banco || !ia.temChave() || cartas(s, hoje()) || (erros[s] && !denovo)) return;
+  if (fazendo[s] || vendo || !banco || !ia.temChave() || pronta(s, hoje()) || (erros[s] && !denovo)) return;
   const d = hoje(); fazendo[s] = true; erros[s] = ''; desenhar(false);
   try {
     if (!banco[s]?.length) throw new Error('Hoje não chegou notícia deste assunto.');
     const itens = await (s === 'tec' ? ia.tecnologia(banco.tec) : ia.politica(banco[s], s));
-    if (!cartas(s, d)) { (E().ed[d] ||= {})[s] = { ts: Date.now(), itens }; salvar(); }
+    const e = E().ed[d]?.[s], vezes = (e?.vezes || 0) + 1;
+    if (!pronta(s, d)) { if (!e || itens.length > e.itens.length) (E().ed[d] ||= {})[s] = { ts: Date.now(), itens, vezes }; else e.vezes = vezes; salvar(); }
   } catch (e) { erros[s] = e.message || 'Não deu certo agora. Tente de novo.'; }
   fazendo[s] = false; desenhar(false);
 }
@@ -74,7 +79,7 @@ const heroi = (cls, fala, botoes, arte) => `<div class="heroi ${cls}"><div><p>${
 const SETA = '<span class="seta"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M8 4l7 7-7 7"/></svg></span>';
 
 function tec(novo) {
-  const c = cartas('tec'), n = c?.length || 0, l = c ? c.filter((_, i) => lida('tec', i)).length : 0;
+  const c = fazendo.tec ? null : cartas('tec'), n = c?.length || 0, l = c ? c.filter((_, i) => lida('tec', i)).length : 0;
   const h = new Date().getHours(), oi = h < 12 ? 'Bom dia!' : h < 18 ? 'Boa tarde!' : 'Boa noite!';
   const fala = !c ? oi + ' Já trago as cartinhas.' : l === n ? 'Você leu tudo! Que orgulho.' : l ? `Falta${n - l > 1 ? 'm' : ''} ${n - l} cartinha${n - l > 1 ? 's' : ''}.` : `${oi} Tem ${n} cartinha${n > 1 ? 's' : ''}.`;
   const fim = i => lida('tec', i) ? VISTO : SETA;
@@ -96,7 +101,7 @@ function noticia(novo) {
 }
 const PASSO = { aprovou: 'ok', agora: 'ja', depois: '' };
 function politica(novo) {
-  const c = cartas(pol);
+  const c = fazendo[pol] ? null : cartas(pol);
   const carta = (x, i) => `<article class="cartao"><div><h2>${esc(x.titulo)}</h2><p class="fato">${esc(x.fato)}</p></div>
   ${x.apoia || x.critica ? `<div class="lados"><div class="la"><h3>Quem apoia diz</h3><p>${esc(x.apoia || 'As notícias de hoje não contaram.')}</p></div><div class="lc"><h3>Quem critica diz</h3><p>${esc(x.critica || 'As notícias de hoje não contaram.')}</p></div></div>` : ''}
   ${x.lei ? `<div><h3>O caminho até virar lei</h3><div class="passos">${['Câmara', 'Senado', 'Presidência'].map((n, k) => `<div>${n}<i class="${PASSO[x.lei[k]]}">${x.lei[k] === 'aprovou' ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg>' : k + 1}</i><span>${x.lei[k]}</span></div>`).join('')}</div></div>` : ''}
