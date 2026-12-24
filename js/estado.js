@@ -1,6 +1,6 @@
 // Guarda as edições do dia e o que já foi lido: na hora no aparelho e, com login, também na nuvem (nuvem.js).
 const K = 'bancinha.v1', DIAS = 7;
-const vazio = () => ({ v: 1, ed: {}, lidas: {} });
+const vazio = () => ({ v: 1, ed: {}, lidas: {}, sobre: null });
 let st = vazio();
 try { const s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) st = { ...vazio(), ...s }; } catch {}
 const ouvintes = [];
@@ -8,6 +8,12 @@ export const aoSalvar = f => ouvintes.push(f);
 export const E = () => st;
 export let salvou = true;
 function gravar() { try { localStorage.setItem(K, JSON.stringify(st)); salvou = true; } catch { salvou = false; } }
+// As respostas das perguntinhas moravam só no aparelho (até a 1.2.0): passam para cá e seguem com a conta.
+const KR = 'bancinha.sobre';
+try {
+  const r = JSON.parse(localStorage.getItem(KR));
+  if (r && typeof r === 'object') { if (!st.sobre) { st.sobre = { r, ts: 1 }; gravar(); } if (salvou) localStorage.removeItem(KR); }
+} catch {}
 export function salvar() { podar(st); gravar(); ouvintes.forEach(f => f()); }
 export function trocar(novo) { st = podar({ ...vazio(), ...novo }); gravar(); }
 export const dia = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -30,6 +36,7 @@ const melhor = (x, y) => x.itens.length !== y.itens.length ? (x.itens.length > y
 export function juntar(a, b) {
   if (!b || b.v !== 1) return a;
   const o = { ...vazio(), ed: {}, lidas: { ...b.lidas } };
+  o.sobre = (b.sobre?.ts || 0) > (a.sobre?.ts || 0) ? b.sobre : a.sobre || null; // vale a resposta mais recente
   for (const k in a.lidas) o.lidas[k] = Math.max(a.lidas[k], o.lidas[k] || 0);
   for (const k of new Set([...Object.keys(a.ed), ...Object.keys(b.ed || {})])) {
     const x = a.ed[k] || {}, y = b.ed?.[k] || {}; o.ed[k] = {};

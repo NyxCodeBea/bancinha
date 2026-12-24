@@ -3,7 +3,7 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.2.0';
+const VERSAO = '1.3.0';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -142,14 +142,13 @@ function politica(novo) {
 }
 
 // ---------- morar fora ----------
-const KR = 'bancinha.sobre';
-const respostas = () => { try { return JSON.parse(localStorage.getItem(KR)); } catch { return null; } };
+const respostas = () => E().sobre?.r || null;
 const selo = c => c ? `<span class="selo" style="color:${c.cor}">${c.t}</span>` : '';
 function morar(novo) {
   const r = respostas(), fs = FICHAS.filter(f => f.lugar === lugar), ns = banco?.[lugar] || [];
   const hsk = Number(r?.hsk || 0);
   tela('<h1>Morar fora</h1>', heroi('hfora', 'Um passinho por vez.', par('lugar', lugar, [['europa', 'Europa'], ['xangai', 'Xangai']]), filo + passaporte),
-    `${r ? '' : `<div class="palavra"><h3>Ganhe os seus carimbos</h3><p>São ${PERGUNTAS.length} perguntinhas. As respostas ficam só neste aparelho.</p><button class="btn sol" data-a="perguntas">Responder</button></div>`}
+    `${r ? '' : `<div class="palavra"><h3>Ganhe os seus carimbos</h3><p>São ${PERGUNTAS.length} perguntinhas. As respostas ficam guardadas na sua conta.</p><button class="btn sol" data-a="perguntas">Responder</button></div>`}
     ${fs.map(f => `<button class="cartao ficha" data-a="ficha:${f.id}"><span class="cab">${bandeira(f)}<span class="txt"><h2>${f.nome}</h2><p>${f.tipo}</p></span></span><p>${f.texto}</p><span class="linha"><span><b>${f.num()}</b><small>${f.sub()}</small></span>${selo(carimbo(f, r))}</span></button>`).join('')}
     ${lugar === 'xangai' && r ? `<div class="palavra"><h3>Seu mandarim até o HSK 4</h3><p>Cada aula no Traço deixa você mais pertinho da bolsa.</p><div class="hsk">${[1, 2, 3, 4].map(n => `<span class="${n <= hsk ? 'ok' : ''}">HSK ${n}</span>`).join('')}</div></div>` : ''}
     ${r ? '<button class="btn claro" data-a="perguntas">Mudar minhas respostas</button>' : ''}
@@ -165,12 +164,12 @@ function ficha(id) {
 }
 function perguntas() {
   const r = respostas() || {};
-  abrir(`<h2>Perguntinhas</h2><p>Só para carimbar as fichas. As respostas ficam neste aparelho e não vão para a nuvem.</p><form id="fp">${PERGUNTAS.map(q => q.num
+  abrir(`<h2>Perguntinhas</h2><p>Só para carimbar as fichas. As respostas ficam guardadas na sua conta, e só você vê.</p><form id="fp">${PERGUNTAS.map(q => q.num
     ? `<label class="campo">${q.p}<input type="number" inputmode="numeric" min="0" max="9999999" name="${q.k}" value="${esc(r[q.k] ?? '')}" required></label>`
     : `<fieldset><legend>${q.p}</legend><div class="ops">${q.o.map(([v, t]) => `<label><input type="radio" name="${q.k}" value="${v}" ${r[q.k] === v ? 'checked' : ''} required><span>${t}</span></label>`).join('')}</div></fieldset>`).join('')}<button class="btn">Carimbar</button></form>`);
   $('#fp').onsubmit = e => {
     e.preventDefault(); const d = Object.fromEntries(new FormData(e.target)); for (const q of PERGUNTAS) if (q.num) d[q.k] = Number(d[q.k]) || 0;
-    try { localStorage.setItem(KR, JSON.stringify(d)); } catch {} fechar();
+    E().sobre = { r: d, ts: Date.now() }; salvar(); fechar();
   };
 }
 
@@ -195,7 +194,7 @@ function ajustes() {
   if (fk) fk.onsubmit = e => { e.preventDefault(); guardarChave($('#chave').value, fk.querySelector('button')); };
 }
 function perguntarSair() {
-  abrir(`<h2>Sair da conta?</h2><p>Suas cartinhas ficam guardadas na nuvem. Neste aparelho, apago tudo da Bancinha, até a chave do Gemini.</p>${respostas() ? '<p>As respostas das perguntinhas só existem aqui e também serão apagadas. Depois é só responder de novo.</p>' : ''}<p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair e limpar</button>`, {
+  abrir(`<h2>Sair da conta?</h2><p>Suas cartinhas e respostas ficam guardadas na nuvem. Neste aparelho, apago tudo da Bancinha, até a chave do Gemini.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair e limpar</button>`, {
     sim: async (_, b) => {
       saindo = true; b.disabled = true; b.textContent = 'Guardando tudo...'; $('#es').textContent = '';
       try { await nuvem.sair(); zerar(); entrada(); }
