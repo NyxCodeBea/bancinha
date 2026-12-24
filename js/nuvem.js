@@ -54,12 +54,12 @@ export async function entrar(email, senha) {
   vez++; mudou = 0; abrirSessao(j); if (rodando) await rodando; await sincronizar();
   return trocou;
 }
-// Sair de verdade: primeiro garante que tudo subiu, depois apaga os dados e a chave deste aparelho.
+// Sair de verdade: primeiro garante que tudo subiu, depois tira as cartinhas e respostas deste aparelho. A chave do Gemini fica.
 export async function sair() {
   for (let i = 0; i < 3; i++) { clearTimeout(relogio); if (rodando) await rodando; await sincronizar(); clearTimeout(relogio); if (!sess || aviso || !mudou) break; }
   if (!sess) throw new Error('Entre de novo na sua conta.'); // acesso venceu: trava, mas não apaga nada
   if (aviso || mudou) throw new Error('Preciso de internet para guardar tudo antes de sair. Tente de novo daqui a pouco.');
-  const a = sess.a; vez++; sess = null; denovo = false; limpar();
+  const a = sess.a; vez++; sess = null; denovo = false; guardar(); limpar(true);
   pedir('/auth/v1/logout?scope=local', { method: 'POST', headers: { Authorization: 'Bearer ' + a } }).catch(() => {});
 }
 // A senha é a mesma do Traço, e é lá que a senha nova é criada.

@@ -23,9 +23,11 @@ export const dia = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()
 export const dataDe = k => new Date(k + 'T12:00:00');
 
 // Apaga tudo o que é da Bancinha neste aparelho (e só dela: os outros apps ficam no mesmo endereço).
-export function limpar() {
-  st = vazio();
-  try { Object.keys(localStorage).filter(k => k.startsWith('bancinha.')).forEach(k => localStorage.removeItem(k)); } catch {}
+// Ao sair, a chave do Gemini continua no celular (sairDaqui); só outra conta entrando apaga tudo.
+export function limpar(sairDaqui) {
+  const chave = sairDaqui ? st.chave : null; st = { ...vazio(), chave };
+  try { Object.keys(localStorage).filter(k => k.startsWith('bancinha.') && !(chave && k === 'bancinha.dono')).forEach(k => localStorage.removeItem(k)); } catch {}
+  if (chave) gravar();
 }
 // Ficam as últimas 7 edições; o que é mais antigo sai para o app continuar leve.
 function podar(s) {

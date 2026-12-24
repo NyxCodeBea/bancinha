@@ -3,7 +3,7 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.4.0';
+const VERSAO = '1.4.1';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -194,7 +194,7 @@ function ajustes() {
   if (fk) fk.onsubmit = e => { e.preventDefault(); guardarChave($('#chave').value, fk.querySelector('button')); };
 }
 function perguntarSair() {
-  abrir(`<h2>Sair da conta?</h2><p>Está tudo guardado na sua conta: cartinhas, respostas e a chave do Gemini. É só entrar de novo, aqui ou em outro celular, que tudo volta.</p><p>Neste aparelho não fica nada, para ninguém ver.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair da conta</button>`, {
+  abrir(`<h2>Sair da conta?</h2><p>Nada se perde: cartinhas, respostas e chave do Gemini ficam guardadas na sua conta. É só entrar de novo, aqui ou em outro celular, que tudo volta.</p><p>A chave também continua salva neste celular.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair da conta</button>`, {
     sim: async (_, b) => {
       saindo = true; b.disabled = true; b.textContent = 'Guardando tudo...'; $('#es').textContent = '';
       try { await nuvem.sair(); zerar(); entrada(); }
