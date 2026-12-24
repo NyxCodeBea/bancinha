@@ -7,8 +7,6 @@ export const LIMITE = 20;
 const ler = k => { try { return localStorage.getItem(k) || ''; } catch { return ''; } };
 const por = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} };
 export const temChave = () => !!ler(K);
-// Os outros apps moram no mesmo endereço: se a chave de um deles estiver neste aparelho, dá para usar a mesma com um toque.
-export const chaveVizinha = () => ler('faisca.gemini') || ler('passinho.gemini');
 export const tirarChave = () => { por(K, ''); por(KM, ''); };
 const uso = () => { try { const u = JSON.parse(ler(KU)); if (u.d === dia()) return u.n; } catch {} return 0; };
 export const restam = () => Math.max(0, LIMITE - uso());

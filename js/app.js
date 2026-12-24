@@ -3,7 +3,7 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, predio, viagem, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.0.0';
+const VERSAO = '1.0.1';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -145,14 +145,14 @@ function fontes(i) {
   abrir(`<h2>De onde veio</h2><p>${x.fs.length > 1 ? 'Estes jornais falaram do assunto. Vale comparar.' : 'Só um jornal da nossa lista falou deste assunto hoje.'}</p>${x.fs.map(f => `<a class="cru" href="${http(f.l)}" target="_blank" rel="noopener noreferrer"><b>${esc(f.t)}</b><span>${esc(f.f)}</span></a>`).join('')}`);
 }
 function ajustes() {
-  const c = nuvem.conta(), viz = ia.chaveVizinha();
+  const c = nuvem.conta();
   abrir(`<h2>Ajustes</h2>
   <section><h3>Chave do Gemini</h3>${ia.temChave() ? '<p>A Filó já tem a chave. Ela fica só neste aparelho.</p><button class="btn claro" data-a="tirar">Tirar a chave</button>'
-    : `${viz ? '<p>Achei a chave de outro app seu neste aparelho.</p><button class="btn" data-a="vizinha">Usar a mesma chave</button>' : ''}<form id="fk"><label class="campo">Cole a chave aqui<input id="chave" type="password" autocomplete="off" required></label><button class="btn ${viz ? 'claro' : ''}">Guardar a chave</button></form>${fora('https://aistudio.google.com/apikey', 'Pegar a chave no Google AI Studio')}`}<p class="aviso" id="ak" role="status"></p></section>
+    : `<p>Crie uma chave só para a Bancinha. Ela fica só neste aparelho.</p><form id="fk"><label class="campo">Cole a chave aqui<input id="chave" type="password" autocomplete="off" required></label><button class="btn">Guardar a chave</button></form>${fora('https://aistudio.google.com/apikey', 'Pegar a chave no Google AI Studio')}`}<p class="aviso" id="ak" role="status"></p></section>
   <section><h3>Sua conta</h3>${c ? `<p>${esc(c.email)}</p><p class="mini esq">${esc(nuvem.situacao())}</p><button class="btn claro" data-a="sair">Sair da conta</button>`
     : `<p>É o mesmo e-mail e senha do Traço, do Passinho e do Faísca.</p><form id="fl"><label class="campo">E-mail<input id="email" type="email" autocomplete="username" required></label><label class="campo">Senha<input id="senha" type="password" autocomplete="current-password" required></label><button class="btn">Entrar</button></form>`}<p class="aviso" id="al" role="status"></p></section>
   ${salvou ? '' : '<p class="aviso">Este aparelho não está deixando guardar. Confira se não está em aba anônima.</p>'}<p class="mini">Bancinha ${VERSAO}</p>`,
-  { tirar: () => { ia.tirarChave(); ajustes(); }, sair: () => { nuvem.sair(); ajustes(); }, vizinha: (_, b) => guardarChave(viz, b) });
+  { tirar: () => { ia.tirarChave(); ajustes(); }, sair: () => { nuvem.sair(); ajustes(); } });
   const fk = $('#fk'), fl = $('#fl');
   if (fk) fk.onsubmit = e => { e.preventDefault(); guardarChave($('#chave').value, fk.querySelector('button')); };
   if (fl) fl.onsubmit = async e => { e.preventDefault(); const b = fl.querySelector('button'); b.disabled = true; $('#al').textContent = 'Entrando...'; try { await nuvem.entrar($('#email').value, $('#senha').value); ajustes(); } catch (x) { b.disabled = false; $('#al').textContent = x.message; } };
