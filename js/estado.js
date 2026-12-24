@@ -13,6 +13,11 @@ export function trocar(novo) { st = podar({ ...vazio(), ...novo }); gravar(); }
 export const dia = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 export const dataDe = k => new Date(k + 'T12:00:00');
 
+// Apaga tudo o que é da Bancinha neste aparelho (e só dela: os outros apps ficam no mesmo endereço).
+export function limpar() {
+  st = vazio();
+  try { Object.keys(localStorage).filter(k => k.startsWith('bancinha.')).forEach(k => localStorage.removeItem(k)); } catch {}
+}
 // Ficam as últimas 7 edições; o que é mais antigo sai para o app continuar leve.
 function podar(s) {
   const fica = new Set(Object.keys(s.ed).sort().slice(-DIAS));

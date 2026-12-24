@@ -3,7 +3,7 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.1.1';
+const VERSAO = '1.2.0';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -12,6 +12,7 @@ const fora = (u, t, cls = 'link') => `<a class="${cls}" href="${http(u)}" target
 let aba = 'tec', pol = 'brasil', lugar = 'europa', lendo = null, vendo = null, acoes = {}, acoesF = {};
 let banco = null, falhaBanco = '';
 const fazendo = {}, erros = {};
+let vez = 0, saindo = false; // vez: muda ao travar ou sair, para descartar cartinhas que cheguem atrasadas
 
 // Títulos ficam sempre em uma linha: se não couber, a letra diminui.
 function caber(raiz) { for (const e of raiz.querySelectorAll('h1,h2,h3')) { e.style.fontSize = ''; let f = parseFloat(getComputedStyle(e).fontSize); while (e.scrollWidth > e.clientWidth && f > 12) e.style.fontSize = (f -= .5) + 'px'; } }
@@ -27,8 +28,36 @@ const clicar = mapa => ev => { const b = ev.target.closest('[data-a]'); if (!b |
 app.addEventListener('click', clicar(() => acoes));
 folha.addEventListener('click', ev => ev.target === folha ? fechar() : clicar(() => acoesF)(ev));
 function abrir(html, a = {}) { acoesF = { fechar, ...a }; folha.innerHTML = `<div class="fl" role="dialog" aria-modal="true">${html}<button class="btn claro" data-a="fechar">Fechar</button></div>`; app.inert = true; caber(folha); const h = folha.querySelector('h2'); h?.setAttribute('tabindex', '-1'); h?.focus(); }
-function fechar() { folha.innerHTML = ''; app.inert = false; desenhar(false); }
+function fechar() { if (saindo) return; folha.innerHTML = ''; app.inert = false; desenhar(false); }
 addEventListener('keydown', e => { if (e.key === 'Escape' && folha.innerHTML) fechar(); });
+
+// ---------- entrada ----------
+// Sem entrar na conta, nada aparece: nem cartinhas, nem respostas, nem e-mail.
+function entrada(msg = '') {
+  vez++; ia.parar(); saindo = false; for (const s in fazendo) delete fazendo[s];
+  folha.innerHTML = ''; app.inert = false;
+  pintar(`<main class="tela"><form class="rola entrada" id="fl"><div class="fent">${filo}</div><h1 class="marca" aria-label="Bancinha">${marca}</h1>
+  <div class="cartao"><label class="campo">E-mail<input id="mail" type="email" autocomplete="username" autocapitalize="off" required></label><label class="campo">Senha<input id="senha" type="password" autocomplete="current-password" required></label><p class="aviso" id="el" role="alert">${esc(msg)}</p></div>
+  <button class="btn">Entrar</button><button type="button" class="link" data-a="esqueci">Esqueci a senha</button></form></main>`, {
+    esqueci: async (_, b) => {
+      const m = $('#mail').value.trim(), l = $('#el'); if (!m) { l.textContent = 'Escreva o seu e-mail primeiro.'; return; }
+      b.disabled = true; try { await nuvem.esqueci(m); l.textContent = 'Se esse e-mail tiver conta, vai chegar um link. A senha nova é criada no Traço e vale em todos os apps.'; } catch { l.textContent = 'Sem internet agora. Tente de novo.'; } b.disabled = false;
+    } }, true);
+  $('#fl').onsubmit = async ev => {
+    ev.preventDefault(); const b = $('#fl .btn'), l = $('#el'); b.disabled = true; b.textContent = 'Entrando...'; l.textContent = '';
+    try { if (await nuvem.entrar($('#mail').value, $('#senha').value)) zerar(); if (!nuvem.conta()) throw new Error(nuvem.situacao()); abrirApp(); }
+    catch (x) { if (l.isConnected) { l.textContent = x.message; b.disabled = false; b.textContent = 'Entrar'; } }
+  };
+}
+const naEntrada = () => !!$('#mail');
+// Volta a memória do app ao começo; as manchetes ficam, porque são públicas.
+function zerar() { aba = 'tec'; pol = 'brasil'; lugar = 'europa'; lendo = vendo = null; for (const s in erros) delete erros[s]; }
+async function abrirApp(sincronizar) {
+  if (!nuvem.conta()) return entrada();
+  desenhar(true);
+  await Promise.all([banco ? 0 : buscar(), sincronizar ? Promise.race([nuvem.sincronizar(), new Promise(r => setTimeout(r, 6000))]) : 0]);
+  if (nuvem.conta() && !folha.innerHTML) desenhar(false);
+}
 
 // ---------- notícias do dia ----------
 // A edição leva a data em que o robô juntou as manchetes, para não misturar dois dias.
@@ -46,13 +75,14 @@ async function buscar() {
 }
 async function preparar(s, denovo) {
   if (fazendo[s] || vendo || !banco || !ia.temChave() || pronta(s, hoje()) || (erros[s] && !denovo)) return;
-  const d = hoje(); fazendo[s] = true; erros[s] = ''; desenhar(false);
+  const d = hoje(), n = vez; fazendo[s] = true; erros[s] = ''; desenhar(false);
   try {
     if (!banco[s]?.length) throw new Error('Hoje não chegou notícia deste assunto.');
     const itens = await (s === 'tec' ? ia.tecnologia(banco.tec) : ia.politica(banco[s], s));
+    if (n !== vez) return;
     const e = E().ed[d]?.[s], vezes = (e?.vezes || 0) + 1;
     if (!pronta(s, d)) { if (!e || itens.length > e.itens.length) (E().ed[d] ||= {})[s] = { ts: Date.now(), itens, vezes }; else e.vezes = vezes; salvar(); }
-  } catch (e) { erros[s] = e.message || 'Não deu certo agora. Tente de novo.'; }
+  } catch (e) { if (n !== vez) return; erros[s] = e.message || 'Não deu certo agora. Tente de novo.'; }
   fazendo[s] = false; desenhar(false);
 }
 const dataLonga = k => { const t = dataDe(k).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }).replace('-feira', ''); return t[0].toUpperCase() + t.slice(1); };
@@ -104,7 +134,7 @@ function politica(novo) {
   const c = fazendo[pol] ? null : cartas(pol);
   const carta = (x, i) => `<article class="cartao"><div><h2>${esc(x.titulo)}</h2><p class="fato">${esc(x.fato)}</p></div>
   ${x.apoia || x.critica ? `<div class="lados"><div class="la"><h3>Quem apoia diz</h3><p>${esc(x.apoia || 'As notícias de hoje não contaram.')}</p></div><div class="lc"><h3>Quem critica diz</h3><p>${esc(x.critica || 'As notícias de hoje não contaram.')}</p></div></div>` : ''}
-  ${x.lei ? `<div><h3>O caminho até virar lei</h3><div class="passos">${['Câmara', 'Senado', 'Presidência'].map((n, k) => `<div>${n}<i class="${PASSO[x.lei[k]]}">${x.lei[k] === 'aprovou' ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg>' : k + 1}</i><span>${x.lei[k]}</span></div>`).join('')}</div></div>` : ''}
+  ${x.lei ? `<div><h3>O caminho até virar lei</h3><div class="passos">${['Câmara', 'Senado', 'Presidência'].map((n, k) => `<div>${n}<i class="${PASSO[x.lei[k]]}">${x.lei[k] === 'aprovou' ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg>' : k + 1}</i><span>${esc(x.lei[k])}</span></div>`).join('')}</div></div>` : ''}
   <div class="muda"><h3>O que muda para você</h3><p>${esc(x.muda)}</p></div>${x.palavra && x.sig ? `<p class="dic"><b>${esc(x.palavra)}:</b> ${esc(x.sig)}</p>` : ''}
   <button class="btn rosa" data-a="fontes:${i}">${x.fs.length > 1 ? `Ver as ${x.fs.length} fontes` : 'Ver a fonte'}</button></article>`;
   tela('<h1>Política</h1>', heroi('hpol', 'O fato primeiro, depois cada lado.', par('pol', pol, [['brasil', 'Brasil'], ['mundo', 'Mundo']]), predio),
@@ -128,7 +158,7 @@ function morar(novo) {
 function ficha(id) {
   const f = FICHAS.find(x => x.id === id), c = carimbo(f, respostas());
   abrir(`<span class="cab">${bandeira(f)}<span class="txt"><h2>${f.nome}</h2><p>${f.tipo}</p></span>${selo(c)}</span>
-  ${c ? `<div class="muda"><h3>${c.falta.length ? 'O que falta para você' : 'Pelas suas respostas, encaixa'}</h3>${c.falta.length ? `<ul>${c.falta.map(t => `<li>${t}</li>`).join('')}</ul>` : '<p>Agora é conferir os documentos no site oficial.</p>'}</div>` : ''}
+  ${c ? `<div class="muda"><h3>${c.falta.length ? 'O que falta para você' : 'Pelas suas respostas, encaixa'}</h3>${c.falta.length ? `<ul>${c.falta.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '<p>Agora é conferir os documentos no site oficial.</p>'}</div>` : ''}
   <section><h3>Para quem é</h3><p>${f.quem}</p></section><section><h3>O que pedem</h3><ul>${f.precisa.map(t => `<li>${t}</li>`).join('')}</ul></section>
   <section><h3>Como funciona depois</h3><p>${f.depois}</p></section><section><h3>Bom saber</h3><p>${f.dica}</p></section>
   ${fora(f.link, `Abrir: ${f.site}`, 'btn')}<p class="mini">Conferido em ${CONFERIDO}. Lista resumida, sem valor de orientação jurídica.</p>`);
@@ -147,24 +177,30 @@ function perguntas() {
 // ---------- outros dias, fontes e ajustes ----------
 function dias() {
   const ks = [...new Set([hoje(), ...Object.keys(E().ed)])].sort().reverse();
-  abrir(`<h2>Outros dias</h2><p>Ficam guardadas as últimas 7 edições.</p>${ks.map(k => `<button class="btn claro" data-a="dia:${k}">${k === hoje() ? 'As mais novas' : dataLonga(k)}</button>`).join('')}`, { dia: k => { vendo = k === hoje() ? null : k; lendo = null; fechar(); desenhar(true); } });
+  abrir(`<h2>Outros dias</h2><p>Ficam guardadas as últimas 7 edições.</p>${ks.map(k => `<button class="btn claro" data-a="dia:${esc(k)}">${k === hoje() ? 'As mais novas' : esc(dataLonga(k))}</button>`).join('')}`, { dia: k => { vendo = k === hoje() ? null : k; lendo = null; fechar(); desenhar(true); } });
 }
 function fontes(i) {
   const x = cartas(pol)[i];
   abrir(`<h2>De onde veio</h2><p>${x.fs.length > 1 ? 'Estes jornais falaram do assunto. Vale comparar.' : 'Só um jornal da nossa lista falou deste assunto hoje.'}</p>${x.fs.map(f => `<a class="cru" href="${http(f.l)}" target="_blank" rel="noopener noreferrer"><b>${esc(f.t)}</b><span>${esc(f.f)}</span></a>`).join('')}`);
 }
 function ajustes() {
-  const c = nuvem.conta();
+  const c = nuvem.conta(); if (!c) return entrada();
   abrir(`<h2>Ajustes</h2>
   <section><h3>Chave do Gemini</h3>${ia.temChave() ? '<p>A Filó já tem a chave. Ela fica só neste aparelho.</p><button class="btn claro" data-a="tirar">Tirar a chave</button>'
     : `<p>Crie uma chave só para a Bancinha. Ela fica só neste aparelho.</p><form id="fk"><label class="campo">Cole a chave aqui<input id="chave" type="password" autocomplete="off" required></label><button class="btn">Guardar a chave</button></form>${fora('https://aistudio.google.com/apikey', 'Pegar a chave no Google AI Studio')}`}<p class="aviso" id="ak" role="status"></p></section>
-  <section><h3>Sua conta</h3>${c ? `<p>${esc(c.email)}</p><p class="mini esq">${esc(nuvem.situacao())}</p><button class="btn claro" data-a="sair">Sair da conta</button>`
-    : `<p>É o mesmo e-mail e senha do Traço, do Passinho e do Faísca.</p><form id="fl"><label class="campo">E-mail<input id="email" type="email" autocomplete="username" required></label><label class="campo">Senha<input id="senha" type="password" autocomplete="current-password" required></label><button class="btn">Entrar</button></form>`}<p class="aviso" id="al" role="status"></p></section>
+  <section><h3>Sua conta</h3><p class="email">${esc(c.email)}</p><p class="mini esq" id="sit" role="status">${esc(nuvem.situacao())}</p><button class="btn claro" data-a="sair">Sair da conta</button></section>
   ${salvou ? '' : '<p class="aviso">Este aparelho não está deixando guardar. Confira se não está em aba anônima.</p>'}<p class="mini">Bancinha ${VERSAO}</p>`,
-  { tirar: () => { ia.tirarChave(); ajustes(); }, sair: () => { nuvem.sair(); ajustes(); } });
-  const fk = $('#fk'), fl = $('#fl');
+  { tirar: () => { ia.tirarChave(); ajustes(); }, sair: perguntarSair });
+  const fk = $('#fk');
   if (fk) fk.onsubmit = e => { e.preventDefault(); guardarChave($('#chave').value, fk.querySelector('button')); };
-  if (fl) fl.onsubmit = async e => { e.preventDefault(); const b = fl.querySelector('button'); b.disabled = true; $('#al').textContent = 'Entrando...'; try { await nuvem.entrar($('#email').value, $('#senha').value); ajustes(); } catch (x) { b.disabled = false; $('#al').textContent = x.message; } };
+}
+function perguntarSair() {
+  abrir(`<h2>Sair da conta?</h2><p>Suas cartinhas ficam guardadas na nuvem. Neste aparelho, apago tudo da Bancinha, até a chave do Gemini.</p>${respostas() ? '<p>As respostas das perguntinhas só existem aqui e também serão apagadas. Depois é só responder de novo.</p>' : ''}<p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair e limpar</button>`, {
+    sim: async (_, b) => {
+      saindo = true; b.disabled = true; b.textContent = 'Guardando tudo...'; $('#es').textContent = '';
+      try { await nuvem.sair(); zerar(); entrada(); }
+      catch (x) { saindo = false; if (b.isConnected) { $('#es').textContent = x.message; b.disabled = false; b.textContent = 'Sair e limpar'; } }
+    } });
 }
 async function guardarChave(k, b) {
   b.disabled = true; $('#ak').textContent = 'Testando a chave...';
@@ -179,16 +215,18 @@ const ACOES = {
   tentar: s => preparar(s, true), recarregar: async (_, b) => { b.disabled = true; await buscar(); desenhar(true); },
 };
 function desenhar(novo) {
+  if (!nuvem.conta()) return entrada(nuvem.situacao());
   if (aba === 'fora') return morar(novo);
   if (aba === 'politica') { politica(novo); return void preparar(pol); }
   lendo !== null ? noticia(novo) : tec(novo); preparar('tec');
 }
-nuvem.aoSincronizar(mudou => { if (mudou && !folha.innerHTML && lendo === null) desenhar(false); });
+nuvem.aoSincronizar(mudou => {
+  if (naEntrada()) return;
+  if (!nuvem.conta()) return entrada(nuvem.situacao()); // acesso venceu: trava, e ao entrar continua de onde parou
+  const s = $('#sit'); if (s) s.textContent = nuvem.situacao();
+  if (mudou && !folha.innerHTML && lendo === null) desenhar(false);
+});
 // Ao voltar para o app em outro dia, busca as notícias novas.
-document.addEventListener('visibilitychange', async () => { if (document.hidden || (banco && hoje() === dia())) return; const antes = banco?.em; await buscar(); if (banco?.em !== antes && lendo === null && !folha.innerHTML) desenhar(false); });
-(async () => {
-  tec(true);
-  await Promise.all([buscar(), nuvem.conta() ? Promise.race([nuvem.sincronizar(), new Promise(r => setTimeout(r, 6000))]) : 0]);
-  desenhar(false);
-})();
+document.addEventListener('visibilitychange', async () => { if (document.hidden || !nuvem.conta() || (banco && hoje() === dia())) return; const antes = banco?.em; await buscar(); if (nuvem.conta() && banco?.em !== antes && lendo === null && !folha.innerHTML) desenhar(false); });
+abrirApp(true);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

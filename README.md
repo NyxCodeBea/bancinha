@@ -6,7 +6,7 @@ App pessoal de notícias do dia, explicadas de um jeito fácil pela Filó, uma p
 - `js/ia.js`: o Gemini escolhe e escreve as cartinhas. A chave fica só no aparelho, nunca neste repositório.
 - `js/fichas.js`: programas de "Morar fora". Ao mudar uma regra, confira no site oficial e troque `CONFERIDO`.
 - `js/app.js`: telas. `js/arte.js`: desenhos. `js/estado.js`: edições dos últimos 7 dias e cartinhas lidas.
-- `js/nuvem.js`: login e sincronização (Supabase, tabela `bancinha_progress`, protegida por conta; mesmo login do Traço, do Passinho e do Faísca).
+- `js/nuvem.js`: login e sincronização (Supabase, tabela `bancinha_progress`, protegida por conta; mesmo login do Traço, do Passinho e do Faísca). Sem login, só a tela de entrada aparece; sair envia tudo e depois limpa o aparelho.
 - `sw.js`: funcionamento sem internet. Só mexe em caches que começam com `bancinha-`.
 
 Ao publicar uma mudança, suba `VERSAO` em `js/app.js` e em `sw.js`, e dê `git pull` antes, porque o robô grava todo dia.
