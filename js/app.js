@@ -2,8 +2,8 @@ import { E, salvar, dia, dataDe, salvou } from './estado.js';
 import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
-import { filo, banca, predio, viagem, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.0.1';
+import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
+const VERSAO = '1.1.0';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -66,28 +66,32 @@ const rodapeIA = `<p class="mini">Resumos escritos por IA, que às vezes erra. N
 const antigas = () => Object.keys(E().ed).filter(k => k !== hoje()).length || vendo ? `<button class="btn claro" data-a="dias">Cartinhas de outros dias</button>` : '';
 
 const MENU = [['tec', 'Tecnologia', '<rect x="6" y="6" width="14" height="14" rx="4"/><path d="M10 2v4M16 2v4M10 20v4M16 20v4M2 10h4M2 16h4M20 10h4M20 16h4"/>'], ['politica', 'Política', '<path d="M3 10l10-7 10 7zM6 10v10M13 10v10M20 10v10M3 23h20"/>'], ['fora', 'Morar fora', '<rect x="3" y="8" width="20" height="15" rx="4"/><path d="M9 8V5q0-2 2-2h4q2 0 2 2v3M3 15h20"/>']];
-const nav = () => `<nav class="nav" aria-label="Abas">${MENU.map(([k, n, d]) => `<button data-a="ir:${k}" ${aba === k ? 'aria-current="page"' : ''}><svg viewBox="0 0 26 26" aria-hidden="true">${d}</svg>${n}</button>`).join('')}</nav>`;
+const nav = () => `<nav class="nav" aria-label="Abas">${MENU.map(([k, n, d]) => `<button data-a="ir:${k}" ${aba === k ? 'aria-current="page"' : ''}><i><svg viewBox="0 0 26 26" aria-hidden="true">${d}</svg></i>${n}</button>`).join('')}</nav>`;
 const engrenagem = `<button class="redondo eng" data-a="ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>`;
 const par = (a, v, ops) => `<div class="par">${ops.map(([k, n]) => `<button data-a="${a}:${k}" aria-pressed="${v === k}">${n}</button>`).join('')}</div>`;
-const tela = (cls, topo, corpo, novo) => pintar(`<div class="tela"><main class="rola"><header class="topo ${cls}">${topo}${engrenagem}</header><div class="corpo">${corpo}</div></main>${nav()}</div>`, ACOES, novo);
+const tela = (titulo, topo, corpo, novo) => pintar(`<div class="tela"><main class="rola"><header class="topo">${titulo}${engrenagem}</header>${topo}<div class="corpo">${corpo}</div></main>${nav()}</div>`, ACOES, novo);
+const heroi = (cls, fala, botoes, arte) => `<div class="heroi ${cls}"><div><p>${fala}</p>${botoes}</div><div class="arte">${arte}</div></div>`;
+const SETA = '<span class="seta"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M8 4l7 7-7 7"/></svg></span>';
 
 function tec(novo) {
   const c = cartas('tec'), n = c?.length || 0, l = c ? c.filter((_, i) => lida('tec', i)).length : 0;
   const h = new Date().getHours(), oi = h < 12 ? 'Bom dia!' : h < 18 ? 'Boa tarde!' : 'Boa noite!';
   const fala = !c ? oi + ' Já trago as cartinhas.' : l === n ? 'Você leu tudo! Que orgulho.' : l ? `Falta${n - l > 1 ? 'm' : ''} ${n - l} cartinha${n - l > 1 ? 's' : ''}.` : `${oi} Tem ${n} cartinha${n > 1 ? 's' : ''}.`;
-  const item = (x, i) => i ? `<button class="item" data-a="ler:${i}"><span class="tile" style="background:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></span>${lida('tec', i) ? VISTO : ''}</button>`
-    : `<button class="destaque" data-a="ler:0"><span class="faixa" style="background:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></span>${lida('tec', 0) ? VISTO : ''}</button>`;
-  tela('tbanca', `${banca}<div class="janela">${filo}</div><h1>Bancinha</h1><p class="data">${quando()}</p><p class="balao">${fala}</p>`,
-    (c ? `<div class="linha"><h2>Novidades de tecnologia</h2><span>${l} de ${n} lidas</span></div>${c.map(item).join('')}${palavrinha(c.find(x => x.palavra)?.palavra, c.find(x => x.palavra)?.sig, 'Palavrinha do dia')}${rodapeIA}` : espera('tec')) + antigas(), novo);
+  const fim = i => lida('tec', i) ? VISTO : SETA;
+  const item = (x, i) => `<button class="${i ? 'item' : 'destaque'}" data-a="ler:${i}"><span class="quadro" style="--c:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></span>${fim(i)}</button>`;
+  tela(`<h1 class="marca" aria-label="Bancinha">${marca}</h1>`, `<div class="cena"><div class="quiosque">${banca}<div class="janela">${filo}</div>${balcao}</div><p class="balao">${fala}</p></div>`,
+    `<div class="oi"><div class="linha"><h2>${quando()}</h2><span>${c ? `${l} de ${n}` : ''}</span></div><p>${c ? (l === n ? 'Todas as cartinhas lidas' : 'Cartinhas lidas') : 'As cartinhas já vêm'}</p><div class="barra"><i style="width:${n ? l / n * 100 : 0}%"></i></div></div>`
+    + (c ? `<h2>Novidades de tecnologia</h2>${c.map(item).join('')}${palavrinha(c.find(x => x.palavra)?.palavra, c.find(x => x.palavra)?.sig, 'Palavrinha do dia')}${rodapeIA}` : espera('tec')) + antigas(), novo);
 }
 const VISTO = '<svg class="visto" viewBox="0 0 24 24" role="img" aria-label="Lida"><circle cx="12" cy="12" r="11"/><path d="M7 12l4 4 6-7"/></svg>';
 function noticia(novo) {
   const i = lendo, x = cartas('tec')?.[i]; if (!x) { lendo = null; return tec(true); }
-  pintar(`<div class="tela"><main class="rola"><div class="capa" style="background:${cor(x.des)}"><button class="redondo volta" data-a="voltar" aria-label="Voltar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M14 4l-7 7 7 7"/></svg></button>${desenho(x.des)}</div>
-  <article class="papel"><h1>${esc(x.titulo)}</h1><section><h2>O que aconteceu</h2><p>${esc(x.aconteceu)}</p></section>
+  pintar(`<div class="tela"><main class="rola"><header class="topo"><button class="redondo" data-a="voltar" aria-label="Voltar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M14 4l-7 7 7 7"/></svg></button><span class="pilula">1 minutinho</span><span class="redondo vazio"></span></header>
+  <div class="capa" style="--c:${cor(x.des)}"><i></i><i></i>${desenho(x.des)}</div>
+  <article class="corpo leitura"><h1>${esc(x.titulo)}</h1><section class="cartao"><h2>O que aconteceu</h2><p>${esc(x.aconteceu)}</p></section>
   <div class="comose"><div>${filo}</div><section><h2>É como se fosse</h2><p>${esc(x.comose)}</p></section></div>
-  <section><h2>Por que isso importa</h2><p>${esc(x.importa)}</p></section>${palavrinha(x.palavra, x.sig)}
-  <button class="btn" data-a="entendi">${lida('tec', i) ? 'Cartinha lida' : 'Entendi!'}</button>
+  <section class="cartao"><h2>Por que isso importa</h2><p>${esc(x.importa)}</p></section>${palavrinha(x.palavra, x.sig)}
+  <button class="btn preto" data-a="entendi">${lida('tec', i) ? 'Cartinha lida' : 'Entendi!'}</button>
   ${x.fs.map(f => fora(f.l, `Ler a original: ${esc(f.f)}`)).join('')}${rodapeIA}</article></main></div>`, ACOES, novo);
 }
 const PASSO = { aprovou: 'ok', agora: 'ja', depois: '' };
@@ -95,10 +99,10 @@ function politica(novo) {
   const c = cartas(pol);
   const carta = (x, i) => `<article class="cartao"><div><h2>${esc(x.titulo)}</h2><p class="fato">${esc(x.fato)}</p></div>
   ${x.apoia || x.critica ? `<div class="lados"><div class="la"><h3>Quem apoia diz</h3><p>${esc(x.apoia || 'As notícias de hoje não contaram.')}</p></div><div class="lc"><h3>Quem critica diz</h3><p>${esc(x.critica || 'As notícias de hoje não contaram.')}</p></div></div>` : ''}
-  ${x.lei ? `<div><h3>O caminho até virar lei</h3><div class="passos">${['Câmara', 'Senado', 'Presidência'].map((n, k) => `<div class="${PASSO[x.lei[k]]}">${n}<span>${x.lei[k]}</span></div>`).join('')}</div></div>` : ''}
+  ${x.lei ? `<div><h3>O caminho até virar lei</h3><div class="passos">${['Câmara', 'Senado', 'Presidência'].map((n, k) => `<div>${n}<i class="${PASSO[x.lei[k]]}">${x.lei[k] === 'aprovou' ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg>' : k + 1}</i><span>${x.lei[k]}</span></div>`).join('')}</div></div>` : ''}
   <div class="muda"><h3>O que muda para você</h3><p>${esc(x.muda)}</p></div>${x.palavra && x.sig ? `<p class="dic"><b>${esc(x.palavra)}:</b> ${esc(x.sig)}</p>` : ''}
   <button class="btn rosa" data-a="fontes:${i}">${x.fs.length > 1 ? `Ver as ${x.fs.length} fontes` : 'Ver a fonte'}</button></article>`;
-  tela('tpol', `${predio}<h1>Política</h1><p class="sub">O fato primeiro, depois cada lado.</p>${par('pol', pol, [['brasil', 'Brasil'], ['mundo', 'Mundo']])}`,
+  tela('<h1>Política</h1>', heroi('hpol', 'O fato primeiro, depois cada lado.', par('pol', pol, [['brasil', 'Brasil'], ['mundo', 'Mundo']]), predio),
     (c ? (vendo || hoje() !== dia() ? `<p class="mini">${quando()}</p>` : '') + c.map(carta).join('') + rodapeIA : espera(pol)) + antigas(), novo);
 }
 
@@ -109,7 +113,7 @@ const selo = c => c ? `<span class="selo" style="color:${c.cor}">${c.t}</span>` 
 function morar(novo) {
   const r = respostas(), fs = FICHAS.filter(f => f.lugar === lugar), ns = banco?.[lugar] || [];
   const hsk = Number(r?.hsk || 0);
-  tela('tfora', `${viagem}<div class="fviagem">${filo}</div><h1>Morar fora</h1><p class="sub">Caminhos de verdade, um passinho por vez.</p>${par('lugar', lugar, [['europa', 'Europa'], ['xangai', 'Xangai']])}`,
+  tela('<h1>Morar fora</h1>', heroi('hfora', 'Um passinho por vez.', par('lugar', lugar, [['europa', 'Europa'], ['xangai', 'Xangai']]), filo + passaporte),
     `${r ? '' : `<div class="palavra"><h3>Ganhe os seus carimbos</h3><p>São ${PERGUNTAS.length} perguntinhas. As respostas ficam só neste aparelho.</p><button class="btn sol" data-a="perguntas">Responder</button></div>`}
     ${fs.map(f => `<button class="cartao ficha" data-a="ficha:${f.id}"><span class="cab">${bandeira(f)}<span class="txt"><h2>${f.nome}</h2><p>${f.tipo}</p></span></span><p>${f.texto}</p><span class="linha"><span><b>${f.num()}</b><small>${f.sub()}</small></span>${selo(carimbo(f, r))}</span></button>`).join('')}
     ${lugar === 'xangai' && r ? `<div class="palavra"><h3>Seu mandarim até o HSK 4</h3><p>Cada aula no Traço deixa você mais pertinho da bolsa.</p><div class="hsk">${[1, 2, 3, 4].map(n => `<span class="${n <= hsk ? 'ok' : ''}">HSK ${n}</span>`).join('')}</div></div>` : ''}

@@ -11,4 +11,4 @@ App pessoal de notícias do dia, explicadas de um jeito fácil pela Filó, uma p
 
 Ao publicar uma mudança, suba `VERSAO` em `js/app.js` e em `sw.js`, e dê `git pull` antes, porque o robô grava todo dia.
 
-Fontes: Baloo 2 e Nunito (SIL Open Font License).
+Fontes: Baloo 2 e Onest (SIL Open Font License).
