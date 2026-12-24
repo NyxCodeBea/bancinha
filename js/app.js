@@ -4,7 +4,7 @@ import * as ia from './ia.js';
 import * as cofre from './cofre.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.5.0';
+const VERSAO = '1.5.1';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -95,7 +95,7 @@ const quando = () => vendo ? `Cartinhas de ${dataLonga(vendo).split(', ')[1]}` :
 const cru = s => (banco?.[s] || []).slice(0, 12).map(x => `<a class="cru" href="${http(x.l)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.t)}</b><span>${esc(x.f)}</span></a>`).join('');
 const FALTA = {
   vazia: '<h2>Falta a chave da Filó</h2><p>Ela usa uma chave grátis do Google para explicar as notícias para você.</p><button class="btn" data-a="ajustes">Colocar a chave</button><button class="link" data-a="guia">Como crio a minha?</button>',
-  trancada: '<h2>A Filó precisa da senha</h2><p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho.</p><button class="btn" data-a="ajustes">Confirmar a senha</button>',
+  trancada: '<h2>A Filó precisa da senha</h2><p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho. Se você trocou a senha, use a nova.</p><button class="btn" data-a="ajustes">Confirmar a senha</button>',
   perdida: '<h2>A chave não abre mais</h2><p>A senha da conta mudou, e a chave guardada ficou trancada. Cole a chave outra vez.</p><button class="btn" data-a="ajustes">Colar a chave</button>' };
 // Chave das versões antigas: continua funcionando, e este aviso pede a senha uma vez.
 const proteger = () => cofre.situacao() === 'solta' ? '<div class="palavra"><h3>Proteja a sua chave</h3><p>Confirme a senha uma vez para criptografar a chave do Gemini.</p><button class="btn sol" data-a="ajustes">Confirmar a senha</button></div>' : '';
@@ -214,7 +214,7 @@ function chaveUI() {
   const confirmar = `<form id="fs">${SENHA2}<button class="btn">Confirmar a senha</button></form>${TIRAR}`;
   if (s === 'pronta') return `<p>A Filó já tem a chave. Ela fica criptografada na sua conta e vale em qualquer celular.</p>${TIRAR}`;
   if (s === 'solta') return `<p>A chave está funcionando. Falta um passo: confirme a senha uma vez para criptografar.</p>${confirmar}`;
-  if (s === 'trancada') return `<p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho.</p>${confirmar}`;
+  if (s === 'trancada') return `<p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho. Se você trocou a senha, use a nova.</p>${confirmar}`;
   if (s === 'perdida') return `<p>A senha da conta mudou, e a chave guardada não abre mais. É uma proteção. Cole a chave outra vez ou crie uma nova.</p>${colar}`;
   return `<p>A Filó usa uma chave grátis do Google, que é só sua. Ela fica criptografada na sua conta e vale em qualquer celular.</p>${colar}`;
 }
@@ -233,10 +233,14 @@ function perguntarTirar() {
   abrir('<h2>Apagar a chave?</h2><p>Ela sai da sua conta e de todos os aparelhos. Para a Filó voltar a explicar, você vai precisar colar uma chave.</p><button class="btn rosa" data-a="sim">Apagar a chave</button>', { sim: () => { ia.tirarChave(); ajustes(); } });
 }
 function perguntarSair() {
-  abrir(`<h2>Sair da conta?</h2><p>Guardo tudo na sua conta e limpo este aparelho. Quando você entrar de novo, aqui ou em outro celular, volta tudo, até a chave do Gemini.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair da conta</button>`, {
+  abrir(`<h2>Sair da conta?</h2><p>Guardo tudo na sua conta e limpo este aparelho. Quando você entrar de novo, aqui ou em outro celular, volta tudo, até a chave do Gemini.</p>${cofre.situacao() === 'solta' ? '<label class="campo">Confirme a senha para guardar a chave<input id="senha4" type="password" autocomplete="current-password"></label>' : ''}<p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair da conta</button>`, {
     sim: async (_, b) => {
       saindo = true; b.disabled = true; b.textContent = 'Guardando tudo...'; $('#es').textContent = '';
-      try { await nuvem.sair(); zerar(); entrada(); }
+      try {
+        const s = $('#senha4');
+        if (s && cofre.situacao() === 'solta') { if (!s.value) throw new Error('Escreva a senha da conta para guardar a chave.'); await nuvem.confirmar(s.value); }
+        await nuvem.sair(); zerar(); entrada();
+      }
       catch (x) { saindo = false; if (b.isConnected) { $('#es').textContent = x.message; b.disabled = false; b.textContent = 'Sair da conta'; } }
     } });
 }

@@ -1,5 +1,5 @@
 // A Bancinha divide o endereço com os outros apps: aqui só se mexe nos caches que começam com "bancinha-".
-const VERSAO = 'bancinha-v9';
+const VERSAO = 'bancinha-v10';
 const BASE = ['./', 'index.html', 'manifest.webmanifest', 'css/app.css', ...['app', 'fichas', 'arte', 'estado', 'nuvem', 'cofre', 'ia'].map(f => `js/${f}.js`), 'icons/icone-180.png', 'icons/icone-192.png', 'fonts/baloo2.woff2', 'fonts/onest.woff2'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(VERSAO).then(c => c.addAll(BASE.map(u => new Request(u, { cache: 'reload' }))))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('bancinha-') && k !== VERSAO).map(k => caches.delete(k)))).then(() => self.clients.claim())));

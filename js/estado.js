@@ -20,10 +20,9 @@ export const dia = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth()
 export const dataDe = k => new Date(k + 'T12:00:00');
 
 // Apaga tudo o que é da Bancinha neste aparelho (e só dela: os outros apps ficam no mesmo endereço).
-// ficam: nomes que não são apagados.
-export function limpar(ficam = []) {
+export function limpar() {
   st = vazio();
-  try { Object.keys(localStorage).filter(k => k.startsWith('bancinha.') && !ficam.includes(k)).forEach(k => localStorage.removeItem(k)); } catch {}
+  try { Object.keys(localStorage).filter(k => k.startsWith('bancinha.')).forEach(k => localStorage.removeItem(k)); } catch {}
 }
 // Ficam as últimas 7 edições; o que é mais antigo sai para o app continuar leve.
 function podar(s) {

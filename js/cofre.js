@@ -36,7 +36,7 @@ const antiga = () => E().chave?.k || ler(SOLTA);
 
 // Lê o que está guardado. Roda ao abrir o app e sempre que chega algo novo da nuvem.
 export async function carregar() {
-  if (!segredo) { try { const g = await banco('readonly', l => l.get('atual')); if (g && g.dono === ler('bancinha.dono')) { segredo = g.segredo; dono = g.dono; } } catch {} }
+  if (!segredo) { try { const g = await banco('readonly', l => l.get('atual')); if (g && g.dono === ler('bancinha.dono')) { segredo = g.segredo; dono = g.dono; falhou = g.falhou || null; } } catch {} }
   const p = pacote(), s = segredo;
   if (p === lida && (clara || !p)) return;
   const c = p && s ? await abrir(p, s, dono) : '';
@@ -52,13 +52,13 @@ export async function destrancar(senha, uid) {
   if (refazer && await abrir(pronto, novo, uid) !== c) throw new Error('cofre'); // só troca a antiga depois de provar que a nova abre
   if (p !== pacote()) return destrancar(senha, uid); // chegou outra chave enquanto isso
   segredo = novo; dono = uid; clara = c; lida = p; falhou = p && !c ? p : null;
-  try { await banco('readwrite', l => l.put({ segredo, dono }, 'atual')); } catch {}
+  try { await banco('readwrite', l => l.put({ segredo, dono, falhou }, 'atual')); } catch {}
   if (refazer) por(pronto);
   if (c) tirar(SOLTA);
 }
 export const chave = () => clara || antiga();
 export const aberto = () => !!segredo;
-// vazia: não há chave | pronta | solta: falta criptografar | trancada: falta a senha | perdida: a senha mudou e nada abre
+// vazia: não há chave | pronta | solta: chave antiga, falta criptografar | trancada: falta a senha de agora | perdida: nem ela abre
 export function situacao() {
   if (clara) return 'pronta';
   if (antiga()) return 'solta';
@@ -70,6 +70,4 @@ export async function guardar(k) {
   clara = k; falhou = null; por(c); tirar(SOLTA);
 }
 export function apagarChave() { clara = ''; falhou = null; tirar(SOLTA); por(''); }
-// Chave antiga que nunca subiu para a conta: ao sair, fica no aparelho até o próximo login, que a criptografa.
-export const presa = () => !E().chave?.k && !clara && ler(SOLTA) ? [SOLTA, 'bancinha.dono'] : [];
 export async function esvaziar() { segredo = null; dono = ''; clara = ''; lida = null; falhou = null; try { await banco('readwrite', l => l.clear()); } catch {} }
