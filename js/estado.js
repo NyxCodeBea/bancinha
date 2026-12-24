@@ -1,6 +1,6 @@
 // Guarda as edições do dia e o que já foi lido: na hora no aparelho e, com login, também na nuvem (nuvem.js).
 const K = 'bancinha.v1', DIAS = 7;
-const vazio = () => ({ v: 1, ed: {}, lidas: {}, sobre: null });
+const vazio = () => ({ v: 1, ed: {}, lidas: {}, sobre: null, chave: null });
 let st = vazio();
 try { const s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) st = { ...vazio(), ...s }; } catch {}
 const ouvintes = [];
@@ -14,6 +14,9 @@ try {
   const r = JSON.parse(localStorage.getItem(KR));
   if (r && typeof r === 'object') { if (!st.sobre) { st.sobre = { r, ts: 1 }; gravar(); } if (salvou) localStorage.removeItem(KR); }
 } catch {}
+// A chave do Gemini também morava só no aparelho (até a 1.3.0): agora acompanha a conta, para valer em qualquer celular.
+const KG = 'bancinha.gemini';
+try { const k = localStorage.getItem(KG); if (k) { if (!st.chave) { st.chave = { k, ts: 1 }; gravar(); } if (salvou) localStorage.removeItem(KG); } } catch {}
 export function salvar() { podar(st); gravar(); ouvintes.forEach(f => f()); }
 export function trocar(novo) { st = podar({ ...vazio(), ...novo }); gravar(); }
 export const dia = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -37,6 +40,7 @@ export function juntar(a, b) {
   if (!b || b.v !== 1) return a;
   const o = { ...vazio(), ed: {}, lidas: { ...b.lidas } };
   o.sobre = (b.sobre?.ts || 0) > (a.sobre?.ts || 0) ? b.sobre : a.sobre || null; // vale a resposta mais recente
+  o.chave = (b.chave?.ts || 0) > (a.chave?.ts || 0) ? b.chave : a.chave || null;
   for (const k in a.lidas) o.lidas[k] = Math.max(a.lidas[k], o.lidas[k] || 0);
   for (const k of new Set([...Object.keys(a.ed), ...Object.keys(b.ed || {})])) {
     const x = a.ed[k] || {}, y = b.ed?.[k] || {}; o.ed[k] = {};

@@ -6,7 +6,7 @@ const ES = 2849, DE = 13092;                                             // 200%
 const NIVEL = { nada: 0, a1: 1, a2: 2, b1: 3, b2: 4, c1: 5 };
 const estrela = 'M25 7l3.500 8.500 9 .700-7 5.800 2.200 9-7.700-4.900-7.700 4.900 2.200-9-7-5.800 9-.700z';
 
-// Perguntinhas: as respostas ficam só no aparelho.
+// Perguntinhas: as respostas ficam guardadas na conta (estado.js).
 export const PERGUNTAS = [
   { k: 'remoto', p: 'Você trabalha pela internet, com clientes de fora da Europa?', o: [['sim', 'Sim'], ['nao', 'Não']] },
   { k: 'renda', p: 'Quanto entra por mês, em euros?', num: 1 },

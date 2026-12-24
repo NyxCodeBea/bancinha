@@ -3,7 +3,7 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.3.0';
+const VERSAO = '1.4.0';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -185,8 +185,8 @@ function fontes(i) {
 function ajustes() {
   const c = nuvem.conta(); if (!c) return entrada();
   abrir(`<h2>Ajustes</h2>
-  <section><h3>Chave do Gemini</h3>${ia.temChave() ? '<p>A Filó já tem a chave. Ela fica só neste aparelho.</p><button class="btn claro" data-a="tirar">Tirar a chave</button>'
-    : `<p>Crie uma chave só para a Bancinha. Ela fica só neste aparelho.</p><form id="fk"><label class="campo">Cole a chave aqui<input id="chave" type="password" autocomplete="off" required></label><button class="btn">Guardar a chave</button></form>${fora('https://aistudio.google.com/apikey', 'Pegar a chave no Google AI Studio')}`}<p class="aviso" id="ak" role="status"></p></section>
+  <section><h3>Chave do Gemini</h3>${ia.temChave() ? '<p>A Filó já tem a chave. Ela fica guardada na sua conta e vale em qualquer celular.</p><button class="btn claro" data-a="tirar">Tirar a chave</button>'
+    : `<p>Crie uma chave só para a Bancinha. Ela fica guardada na sua conta e vale em qualquer celular.</p><form id="fk"><label class="campo">Cole a chave aqui<input id="chave" type="password" autocomplete="off" required></label><button class="btn">Guardar a chave</button></form>${fora('https://aistudio.google.com/apikey', 'Pegar a chave no Google AI Studio')}`}<p class="aviso" id="ak" role="status"></p></section>
   <section><h3>Sua conta</h3><p class="email">${esc(c.email)}</p><p class="mini esq" id="sit" role="status">${esc(nuvem.situacao())}</p><button class="btn claro" data-a="sair">Sair da conta</button></section>
   ${salvou ? '' : '<p class="aviso">Este aparelho não está deixando guardar. Confira se não está em aba anônima.</p>'}<p class="mini">Bancinha ${VERSAO}</p>`,
   { tirar: () => { ia.tirarChave(); ajustes(); }, sair: perguntarSair });
@@ -194,11 +194,11 @@ function ajustes() {
   if (fk) fk.onsubmit = e => { e.preventDefault(); guardarChave($('#chave').value, fk.querySelector('button')); };
 }
 function perguntarSair() {
-  abrir(`<h2>Sair da conta?</h2><p>Suas cartinhas e respostas ficam guardadas na nuvem. Neste aparelho, apago tudo da Bancinha, até a chave do Gemini.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair e limpar</button>`, {
+  abrir(`<h2>Sair da conta?</h2><p>Está tudo guardado na sua conta: cartinhas, respostas e a chave do Gemini. É só entrar de novo, aqui ou em outro celular, que tudo volta.</p><p>Neste aparelho não fica nada, para ninguém ver.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair da conta</button>`, {
     sim: async (_, b) => {
       saindo = true; b.disabled = true; b.textContent = 'Guardando tudo...'; $('#es').textContent = '';
       try { await nuvem.sair(); zerar(); entrada(); }
-      catch (x) { saindo = false; if (b.isConnected) { $('#es').textContent = x.message; b.disabled = false; b.textContent = 'Sair e limpar'; } }
+      catch (x) { saindo = false; if (b.isConnected) { $('#es').textContent = x.message; b.disabled = false; b.textContent = 'Sair da conta'; } }
     } });
 }
 async function guardarChave(k, b) {

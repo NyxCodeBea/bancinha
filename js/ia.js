@@ -1,13 +1,15 @@
 // O Gemini escreve as cartinhas usando a chave da dona do app.
-// A chave fica só neste aparelho: não vai para o código nem para a nuvem.
-import { dia } from './estado.js';
-const K = 'bancinha.gemini', KM = 'bancinha.gemini.modelos', KU = 'bancinha.gemini.uso';
+// A chave fica guardada na conta dela (nuvem.js) e nunca vai para o código.
+import { E, salvar, dia } from './estado.js';
+const KM = 'bancinha.gemini.modelos', KU = 'bancinha.gemini.uso';
 const BASE = 'https://generativelanguage.googleapis.com/v1beta';
 export const LIMITE = 20;
 const ler = k => { try { return localStorage.getItem(k) || ''; } catch { return ''; } };
 const por = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch {} };
-export const temChave = () => !!ler(K);
-export const tirarChave = () => { por(K, ''); por(KM, ''); };
+const chaveAtual = () => E().chave?.k || '';
+const guardarChave = k => { E().chave = { k, ts: Date.now() }; salvar(); };
+export const temChave = () => !!chaveAtual();
+export const tirarChave = () => { por(KM, ''); guardarChave(''); };
 // Ao sair ou travar: cancela o que estiver pedindo e não deixa resposta atrasada gravar nada neste aparelho.
 let vez = 0; const pedindo = new Set();
 export function parar() { vez++; for (const c of pedindo) c.abort(); pedindo.clear(); }
@@ -39,7 +41,7 @@ async function modelos(chave) {
   if (!lista.length) throw new Error('Sua chave não tem um modelo de texto liberado.');
   por(KM, JSON.stringify(lista)); return lista;
 }
-export async function salvarChave(k) { k = k.trim(); if (k.length < 20 || /\s/.test(k)) throw new Error('Isso não parece uma chave. Copie de novo, inteira.'); por(KM, ''); await modelos(k); por(K, k); }
+export async function salvarChave(k) { k = k.trim(); if (k.length < 20 || /\s/.test(k)) throw new Error('Isso não parece uma chave. Copie de novo, inteira.'); por(KM, ''); await modelos(k); guardarChave(k); }
 
 // A dona do app não quer ler "a gente" nem "gente": o pedido avisa e, se escapar, a resposta é refeita uma vez.
 const REGRA = '\nRegra de escrita: nunca use a palavra "gente", nem "a gente". Escreva "nós", "pessoas" ou "todos", com o verbo certo.';
@@ -50,7 +52,7 @@ async function gerar(sistema, conteudo, json) {
 }
 async function umaVez(sistema, conteudo, json) {
   if (!restam()) throw new Error('Você já usou as 20 tentativas de hoje. Amanhã tem mais!');
-  const chave = ler(K); let falha;
+  const chave = chaveAtual(); let falha;
   for (const m of await modelos(chave)) {
     try {
       const j = await pedir(chave, `/models/${m}:generateContent`, { systemInstruction: { parts: [{ text: sistema }] }, contents: [{ role: 'user', parts: [{ text: conteudo }] }], ...(json && { generationConfig: { responseMimeType: 'application/json' } }) });
