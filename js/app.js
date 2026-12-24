@@ -1,13 +1,17 @@
 import { E, salvar, dia, dataDe, salvou } from './estado.js';
 import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
+import * as cofre from './cofre.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.4.1';
+const VERSAO = '1.5.0';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
 const fora = (u, t, cls = 'link') => `<a class="${cls}" href="${http(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`;
+
+// O app não abre dentro de outro site, para ninguém pôr uma tela falsa por cima.
+if (self !== top) { document.body.textContent = 'Abra a Bancinha direto no endereço dela.'; throw new Error('dentro de outra página'); }
 
 let aba = 'tec', pol = 'brasil', lugar = 'europa', lendo = null, vendo = null, acoes = {}, acoesF = {};
 let banco = null, falhaBanco = '';
@@ -89,11 +93,17 @@ const dataLonga = k => { const t = dataDe(k).toLocaleDateString('pt-BR', { weekd
 const quando = () => vendo ? `Cartinhas de ${dataLonga(vendo).split(', ')[1]}` : banco && hoje() !== dia() ? `Cartinhas de ${dataLonga(hoje()).split(', ')[1]}` : dataLonga(dia());
 
 const cru = s => (banco?.[s] || []).slice(0, 12).map(x => `<a class="cru" href="${http(x.l)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.t)}</b><span>${esc(x.f)}</span></a>`).join('');
+const FALTA = {
+  vazia: '<h2>Falta a chave da Filó</h2><p>Ela usa uma chave grátis do Google para explicar as notícias para você.</p><button class="btn" data-a="ajustes">Colocar a chave</button><button class="link" data-a="guia">Como crio a minha?</button>',
+  trancada: '<h2>A Filó precisa da senha</h2><p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho.</p><button class="btn" data-a="ajustes">Confirmar a senha</button>',
+  perdida: '<h2>A chave não abre mais</h2><p>A senha da conta mudou, e a chave guardada ficou trancada. Cole a chave outra vez.</p><button class="btn" data-a="ajustes">Colar a chave</button>' };
+// Chave das versões antigas: continua funcionando, e este aviso pede a senha uma vez.
+const proteger = () => cofre.situacao() === 'solta' ? '<div class="palavra"><h3>Proteja a sua chave</h3><p>Confirme a senha uma vez para criptografar a chave do Gemini.</p><button class="btn sol" data-a="ajustes">Confirmar a senha</button></div>' : '';
 // O que aparece quando ainda não há cartinhas: carregando, erro, falta da chave ou falta de internet.
 function espera(s) {
   if (falhaBanco && !banco) return `<div class="cartao centro"><div class="fmed">${filo}</div><p>${falhaBanco}</p><button class="btn" data-a="recarregar">Tentar de novo</button></div>`;
   if (fazendo[s] || !banco) return `<div class="cartao centro" role="status"><div class="fmed voa">${filo}</div><h2>Separando as cartinhas</h2><p>A Filó está lendo os jornais e escrevendo tudo de um jeito fácil. Leva até um minutinho.</p></div>`;
-  if (!ia.temChave()) return `<div class="cartao centro"><div class="fmed">${filo}</div><h2>Falta a chave da Filó</h2><p>Com a chave grátis do Gemini, ela explica as notícias para você.</p><button class="btn" data-a="ajustes">Colocar a chave</button></div><h2>Manchetes de hoje</h2>${cru(s)}`;
+  if (!ia.temChave()) return `<div class="cartao centro"><div class="fmed">${filo}</div>${FALTA[cofre.situacao()] || FALTA.vazia}</div><h2>Manchetes de hoje</h2>${cru(s)}`;
   return `<div class="cartao centro"><div class="fmed">${filo}</div><p>${esc(erros[s] || 'As cartinhas ainda não estão prontas.')}</p><button class="btn" data-a="tentar:${s}">Tentar de novo</button></div><h2>Manchetes de hoje</h2>${cru(s)}`;
 }
 const palavrinha = (p, s, t = 'Palavrinha') => p && s ? `<div class="palavra"><h3>${t}: ${esc(p)}</h3><p>${esc(s)}</p></div>` : '';
@@ -115,7 +125,7 @@ function tec(novo) {
   const fim = i => lida('tec', i) ? VISTO : SETA;
   const item = (x, i) => `<button class="${i ? 'item' : 'destaque'}" data-a="ler:${i}"><span class="quadro" style="--c:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></span>${fim(i)}</button>`;
   tela(`<h1 class="marca" aria-label="Bancinha">${marca}</h1>`, `<div class="cena"><div class="quiosque">${banca}<div class="janela">${filo}</div>${balcao}</div><p class="balao">${fala}</p></div>`,
-    `<div class="oi"><div class="linha"><h2>${quando()}</h2><span>${c ? `${l} de ${n}` : ''}</span></div><p>${c ? (l === n ? 'Todas as cartinhas lidas' : 'Cartinhas lidas') : 'As cartinhas já vêm'}</p><div class="barra"><i style="width:${n ? l / n * 100 : 0}%"></i></div></div>`
+    `<div class="oi"><div class="linha"><h2>${quando()}</h2><span>${c ? `${l} de ${n}` : ''}</span></div><p>${c ? (l === n ? 'Todas as cartinhas lidas' : 'Cartinhas lidas') : 'As cartinhas já vêm'}</p><div class="barra"><i style="width:${n ? l / n * 100 : 0}%"></i></div></div>${proteger()}`
     + (c ? `<h2>Novidades de tecnologia</h2>${c.map(item).join('')}${palavrinha(c.find(x => x.palavra)?.palavra, c.find(x => x.palavra)?.sig, 'Palavrinha do dia')}${rodapeIA}` : espera('tec')) + antigas(), novo);
 }
 const VISTO = '<svg class="visto" viewBox="0 0 24 24" role="img" aria-label="Lida"><circle cx="12" cy="12" r="11"/><path d="M7 12l4 4 6-7"/></svg>';
@@ -185,16 +195,45 @@ function fontes(i) {
 function ajustes() {
   const c = nuvem.conta(); if (!c) return entrada();
   abrir(`<h2>Ajustes</h2>
-  <section><h3>Chave do Gemini</h3>${ia.temChave() ? '<p>A Filó já tem a chave. Ela fica guardada na sua conta e vale em qualquer celular.</p><button class="btn claro" data-a="tirar">Tirar a chave</button>'
-    : `<p>Crie uma chave só para a Bancinha. Ela fica guardada na sua conta e vale em qualquer celular.</p><form id="fk"><label class="campo">Cole a chave aqui<input id="chave" type="password" autocomplete="off" required></label><button class="btn">Guardar a chave</button></form>${fora('https://aistudio.google.com/apikey', 'Pegar a chave no Google AI Studio')}`}<p class="aviso" id="ak" role="status"></p></section>
+  <section><h3>Chave do Gemini</h3>${chaveUI()}<p class="aviso" id="ak" role="status"></p></section>
   <section><h3>Sua conta</h3><p class="email">${esc(c.email)}</p><p class="mini esq" id="sit" role="status">${esc(nuvem.situacao())}</p><button class="btn claro" data-a="sair">Sair da conta</button></section>
   ${salvou ? '' : '<p class="aviso">Este aparelho não está deixando guardar. Confira se não está em aba anônima.</p>'}<p class="mini">Bancinha ${VERSAO}</p>`,
-  { tirar: () => { ia.tirarChave(); ajustes(); }, sair: perguntarSair });
+  { guia, tirar: perguntarTirar, sair: perguntarSair });
   const fk = $('#fk');
   if (fk) fk.onsubmit = e => { e.preventDefault(); guardarChave($('#chave').value, fk.querySelector('button')); };
+  const fs = $('#fs'); if (fs) fs.onsubmit = async e => {
+    e.preventDefault(); const b = fs.querySelector('button'); b.disabled = true; $('#ak').textContent = 'Conferindo a senha...';
+    try { await nuvem.confirmar($('#senha2').value); if (nuvem.conta()) ajustes(); } catch (x) { if (b.isConnected) { b.disabled = false; $('#ak').textContent = x.message; } }
+  };
+}
+// ---------- chave da Filó ----------
+const SENHA2 = '<label class="campo">Senha da conta<input id="senha2" type="password" autocomplete="current-password" required></label>';
+const TIRAR = '<button class="btn claro" data-a="tirar">Apagar a chave</button>';
+function chaveUI() {
+  const s = cofre.situacao(), colar = `<button class="btn claro" data-a="guia">Como crio a minha?</button><form id="fk"><label class="campo">Cole a chave aqui<input id="chave" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required></label>${cofre.aberto() ? '' : SENHA2}<button class="btn">Guardar a chave</button></form>`;
+  const confirmar = `<form id="fs">${SENHA2}<button class="btn">Confirmar a senha</button></form>${TIRAR}`;
+  if (s === 'pronta') return `<p>A Filó já tem a chave. Ela fica criptografada na sua conta e vale em qualquer celular.</p>${TIRAR}`;
+  if (s === 'solta') return `<p>A chave está funcionando. Falta um passo: confirme a senha uma vez para criptografar.</p>${confirmar}`;
+  if (s === 'trancada') return `<p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho.</p>${confirmar}`;
+  if (s === 'perdida') return `<p>A senha da conta mudou, e a chave guardada não abre mais. É uma proteção. Cole a chave outra vez ou crie uma nova.</p>${colar}`;
+  return `<p>A Filó usa uma chave grátis do Google, que é só sua. Ela fica criptografada na sua conta e vale em qualquer celular.</p>${colar}`;
+}
+const PASSOS_CHAVE = [
+  ['Abra o site do Google', 'Toque no botão aqui embaixo e entre com a sua conta do Google.'],
+  ['Aceite os termos', 'Só aparece na primeira vez.'],
+  ['Encontre a sua chave', 'O site costuma criar uma sozinho. Se não houver nenhuma, toque em “Create API key”, que quer dizer “criar chave”.'],
+  ['Copie a chave', 'É um texto comprido, de letras e números. Copie inteira.'],
+  ['Volte e cole aqui', 'Em Ajustes, cole no campo da chave e toque em Guardar a chave.']];
+function guia() {
+  abrir(`<h2>Criar a minha chave</h2><p>Leva poucos minutos e é grátis.</p><ol class="guia">${PASSOS_CHAVE.map(([t, p], i) => `<li><i>${i + 1}</i><div><b>${t}</b><p>${p}</p></div></li>`).join('')}</ol>
+  <div class="muda"><h3>Cuide dela como uma senha</h3><p>Não mande para ninguém, nem por mensagem. Se o site oferecer plano pago ou pedir cartão, não aceite: a parte grátis basta.</p></div>
+  ${fora('https://aistudio.google.com/apikey', 'Abrir o site do Google', 'btn')}<button class="btn claro" data-a="ja">Já tenho a chave</button>`, { ja: ajustes });
+}
+function perguntarTirar() {
+  abrir('<h2>Apagar a chave?</h2><p>Ela sai da sua conta e de todos os aparelhos. Para a Filó voltar a explicar, você vai precisar colar uma chave.</p><button class="btn rosa" data-a="sim">Apagar a chave</button>', { sim: () => { ia.tirarChave(); ajustes(); } });
 }
 function perguntarSair() {
-  abrir(`<h2>Sair da conta?</h2><p>Nada se perde: cartinhas, respostas e chave do Gemini ficam guardadas na sua conta. É só entrar de novo, aqui ou em outro celular, que tudo volta.</p><p>A chave também continua salva neste celular.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair da conta</button>`, {
+  abrir(`<h2>Sair da conta?</h2><p>Guardo tudo na sua conta e limpo este aparelho. Quando você entrar de novo, aqui ou em outro celular, volta tudo, até a chave do Gemini.</p><p class="aviso" id="es" role="alert"></p><button class="btn rosa" data-a="sim">Sair da conta</button>`, {
     sim: async (_, b) => {
       saindo = true; b.disabled = true; b.textContent = 'Guardando tudo...'; $('#es').textContent = '';
       try { await nuvem.sair(); zerar(); entrada(); }
@@ -203,11 +242,11 @@ function perguntarSair() {
 }
 async function guardarChave(k, b) {
   b.disabled = true; $('#ak').textContent = 'Testando a chave...';
-  try { await ia.salvarChave(k); for (const s in erros) erros[s] = ''; fechar(); desenhar(true); } catch (e) { b.disabled = false; if ($('#ak')) $('#ak').textContent = e.message; }
+  try { if (!cofre.aberto()) await nuvem.confirmar($('#senha2').value); await ia.salvarChave(k); if (!nuvem.conta()) return; for (const s in erros) erros[s] = ''; fechar(); desenhar(true); } catch (e) { if (b.isConnected) { b.disabled = false; $('#ak').textContent = e.message; } }
 }
 
 const ACOES = {
-  ir: k => { if (aba === k && !lendo) $('.rola').scrollTo({ top: 0 }); aba = k; lendo = null; desenhar(true); }, ajustes, dias, perguntas, ficha, fontes,
+  ir: k => { if (aba === k && !lendo) $('.rola').scrollTo({ top: 0 }); aba = k; lendo = null; desenhar(true); }, ajustes, guia, dias, perguntas, ficha, fontes,
   ler: i => { lendo = Number(i); desenhar(true); }, voltar: () => { lendo = null; desenhar(true); },
   entendi: () => { E().lidas[`${edicao()}-tec-${lendo}`] = Date.now(); salvar(); lendo = null; desenhar(true); },
   pol: k => { pol = k; desenhar(true); }, lugar: k => { lugar = k; desenhar(true); },
@@ -227,5 +266,6 @@ nuvem.aoSincronizar(mudou => {
 });
 // Ao voltar para o app em outro dia, busca as notícias novas.
 document.addEventListener('visibilitychange', async () => { if (document.hidden || !nuvem.conta() || (banco && hoje() === dia())) return; const antes = banco?.em; await buscar(); if (nuvem.conta() && banco?.em !== antes && lendo === null && !folha.innerHTML) desenhar(false); });
+if (nuvem.conta()) await cofre.carregar();
 abrirApp(true);
 if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
