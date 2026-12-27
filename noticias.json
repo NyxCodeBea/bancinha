@@ -1,6 +1,34 @@
 {
- "em": "2026-12-26T14:54:37+00:00",
+ "em": "2026-12-27T15:21:44+00:00",
  "tec": [
+  {
+   "t": "Projeções para o futuro da gerontecnologia",
+   "l": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/27/projecoes-para-o-futuro-da-gerontecnologia.ghtml",
+   "f": "G1",
+   "d": "2026-12-27",
+   "r": "A gerontóloga Keren Etkin é autora de The AgeTech Revolution, um livro sobre a interseção entre tecnologia e envelhecimento, e criadora da AgeTech Academy, onde trabalha com empresas de tecnologia, aceleradoras de startups e organizações de cuidados para idosos. Ela acaba de fazer um balanço do ano com projeções para 2027, e seu mapa desse mercado..."
+  },
+  {
+   "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "l": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "f": "TechCrunch",
+   "d": "2026-12-26",
+   "r": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+  },
+  {
+   "t": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "l": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "f": "TechCrunch",
+   "d": "2026-12-26",
+   "r": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+  },
+  {
+   "t": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "l": "https://spectrum.ieee.org/analog-ai-chips",
+   "f": "IEEE Spectrum",
+   "d": "2026-12-26",
+   "r": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the..."
+  },
   {
    "t": "O cerco internacional aos óculos inteligentes da Meta",
    "l": "https://g1.globo.com/mundo/noticia/2026/12/25/o-cerco-internacional-aos-oculos-inteligentes-da-meta.ghtml",
@@ -72,18 +100,11 @@
    "r": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his..."
   },
   {
-   "t": "Trump diz que assinará lei que restringe acesso da China a chips de IA dos EUA",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/24/trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-de-ia-dos-eua.ghtml",
-   "f": "G1",
-   "d": "2026-12-24",
-   "r": "Congresso americano restringe exportações de chips O presidente dos Estados Unidos, Donald Trump, disse nesta quinta-feira (24) que assinará o projeto de lei que endurece as restrições ao acesso da China a chips de IA americanos, apesar do risco de retaliação chinesa. Siga o canal do g1 no WhatsApp Em entrevista à emissora NBC News por telefone,..."
-  },
-  {
    "t": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
    "l": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
    "f": "Ars Technica",
    "d": "2026-12-24",
-   "r": "One of the best animal documentaries last year was National Geographic's Underdogs . Narrated with hilarious irreverence by Ryan Reynolds—the anti-Richard Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory..."
+   "r": "One of the best animal documentaries last year was National Geographic's Underdogs . Narrated with hilarious irreverence by Ryan Reynolds—the anti-David Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory..."
   },
   {
    "t": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -112,13 +133,6 @@
    "f": "Ars Technica",
    "d": "2026-12-24",
    "r": "On February 14, 1990, Voyager 1 turned its camera around and photographed Earth from about six billion kilometers away. In the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot. Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s. It is meant to image Earth-like..."
-  },
-  {
-   "t": "Popular to-do app Things now works with ChatGPT and Claude",
-   "l": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "f": "TechCrunch",
-   "d": "2026-12-24",
-   "r": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
   },
   {
    "t": "Humanoid Robots Take a Step Back From Legs",
@@ -163,13 +177,6 @@
    "r": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession...."
   },
   {
-   "t": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "l": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "f": "TechCrunch",
-   "d": "2026-12-23",
-   "r": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-  },
-  {
    "t": "The problem with crop-based jet fuel",
    "l": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
    "f": "MIT Technology Review",
@@ -182,120 +189,218 @@
    "f": "MIT Technology Review",
    "d": "2026-12-23",
    "r": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of..."
-  },
-  {
-   "t": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-   "l": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-   "f": "MIT News",
-   "d": "2026-12-23",
-   "r": "Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), effective Jan. 16, 2027. “Sam is an accomplished, thoughtful scholar and leader. His commitment to excellence and ability to bring..."
-  },
-  {
-   "t": "Guarding the Planet from Solar Storms",
-   "l": "https://spectrum.ieee.org/guarding-from-solar-storms",
-   "f": "IEEE Spectrum",
-   "d": "2026-12-23",
-   "r": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat to use its own thrusters to..."
-  },
-  {
-   "t": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
-   "l": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-   "f": "IEEE Spectrum",
-   "d": "2026-12-23",
-   "r": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When..."
-  },
-  {
-   "t": "Animating worlds",
-   "l": "https://openai.com/index/animating-worlds",
-   "f": "OpenAI",
-   "d": "2026-12-23",
-   "r": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-  },
-  {
-   "t": "A Sonnet for Another Machine",
-   "l": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-   "f": "OpenAI",
-   "d": "2026-12-23",
-   "r": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
-  },
-  {
-   "t": "MIT community members elected to the National Academy of Inventors for 2026",
-   "l": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-   "f": "MIT News",
-   "d": "2026-12-22",
-   "r": "The National Academy of Inventors (NAI) has named 15 MIT affiliates as members of the 2026 Class of NAI Fellows . They include Juejun Hu, an MIT professor in the Department of Materials Science and Engineering (DMSE), and Dina Katabi, an MIT professor in the Department of Electrical Engineering and Computer Science (EECS), as well as 13 additional..."
-  },
-  {
-   "t": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-   "l": "https://openai.com/index/chatgpt-financial-services-updates",
-   "f": "OpenAI",
-   "d": "2026-12-22",
-   "r": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
-  },
-  {
-   "t": "What if your data analytics agent can learn in between requests?",
-   "l": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-   "f": "GitHub",
-   "d": "2026-12-22",
-   "r": "Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights. A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in our..."
   }
  ],
  "brasil": [
   {
-   "t": "Fachin não decide sobre afastamento de Mendonça do caso Master e dá prazo para ele se manifestar",
-   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-nao-decide-sobre-afastamento-de-mendonca-do-caso-master-e-da-prazo-para-ministro-ser-ouvido/",
-   "f": "Estadão",
-   "d": "2026-12-26",
-   "r": "O presidente do Supremo Tribunal Federal (STF) , ministro Edson Fachin, decidiu neste sábado, 26, ouvir o ministro André Mendonça antes de analisar o pedido da Procuradoria-Geral da República (PGR) para retirá-lo da relatoria da Operação Compliance Zero , que investiga suspeitas de fraudes envolvendo o Banco Master. Mendonça terá cinco dias corridos, a partir de 7 de janeiro, para se manifestar...."
+   "t": "Campanha de Marinho diz que recesso reduz poder de pressão de Alcolumbre",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "Coordenador da campanha de Rogério Marinho ( PL -RN) à presidência do Senado , Efraim Filho (PL-PB) diz que a chegada do recesso parlamentar diminui os instrumentos de pressão de Davi Alcolumbre (União-AP) sobre a Casa. Leia mais (12/27/2026 - 12h00)"
   },
   {
-   "t": "Lula presta solidariedade a vítimas e promete reforçar fiscalização em lares de idosos após incêndio em SC",
+   "t": "Lula diz que ‘homem verdadeiro’ não deixa mulher pagar conta",
+   "l": "https://www.estadao.com.br/politica/lula-diz-que-homem-verdadeiro-nao-deixa-mulher-pagar-conta-npr/",
+   "f": "Estadão",
+   "d": "2026-12-27",
+   "r": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva (PT) disse, em uma transmissão ao vivo no sábado, 26, que “um homem verdadeiro não deixa a mulher pagar uma conta”. O petista fez o comentário ao recomendar a casais o restaurante de um amigo, durante uma live com o deputado André Janones (Rede-MG). Lula sugeriu que os homens levassem as companheiras no Casa do Saulo, restaurante do chef Saulo..."
+  },
+  {
+   "t": "Carlos Bolsonaro e Silas Malafaia trocam críticas por visita a Jair depois de racha na direita",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/carlos-bolsonaro-e-silas-malafaia-trocam-criticas-por-visita-a-jair-depois-de-racha-na-direita.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "O senador eleito por Santa Catarina Carlos Bolsonaro ( PL ) e Silas Malafaia , pastor da Assembleia de Deus Vitória em Cristo, trocaram neste sábado (26) críticas nas redes sociais em razão de visita planejada por Malafaia a Jair Bolsonaro , preso domiciliarmente por tentativa de golpe de Estado. Leia mais (12/27/2026 - 10h51)"
+  },
+  {
+   "t": "Fachin espera que STF decida até março se investigará ministros no caso Master",
+   "l": "https://www.gazetadopovo.com.br/republica/fachin-envtrevista-stf-investigacao-ministros-marco/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-27",
+   "r": "Presidente do Supremo, Fachin admite que eventual abertura de investigações poderá ter consequências sobre a atuação dos magistrados na Corte"
+  },
+  {
+   "t": "Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais e institucionais no caso Master",
+   "l": "https://www.estadao.com.br/politica/fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais-e-institucionais-no-caso-master/",
+   "f": "Estadão",
+   "d": "2026-12-27",
+   "r": "BRASÍLIA – O presidente do Supremo Tribunal Federal (STF) , Edson Fachin , estimou que a Corte deve apreciar entre a segunda quinzena de fevereiro e o final de março a possibilidade de abertura de investigações contra ministros por envolvimento no caso Master. Fachin afirmou não defender o “indefensável” e prometeu pautar o caso para análise do plenário mesmo que a situação cause “ferimentos..."
+  },
+  {
+   "t": "Janones obtém liminar contra jornalista da Band e cita indenização de R$ 50 mil",
+   "l": "https://www.gazetadopovo.com.br/republica/janones-obtem-liminar-contra-jornalista-da-band-e-cita-indenizacao-de-r-50-mil/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-27",
+   "r": "Deputado afirma que decisão judicial determina a retirada de conteúdo publicado por Luiz Megale e cita pedido de indenização de R$ 50 mil."
+  },
+  {
+   "t": "Justiça determina que EBC esclareça transmissão do show de Roger Waters na posse de Lula",
+   "l": "https://www.estadao.com.br/politica/justica-determina-que-ebc-esclareca-transmissao-do-show-de-roger-waters-na-posse-de-lula-npr/",
+   "f": "Estadão",
+   "d": "2026-12-27",
+   "r": "A Justiça Federal deu um prazo de 72 horas para que a Empresa Brasil de Comunicação (EBC) , companhia criada pelo governo para gerir os meios de comunicação públicos do País, preste esclarecimentos sobre a apresentação do cantor Roger Waters na posse do presidente Luiz Inácio Lula da Silva , programada para 5 de janeiro de 2027. A decisão foi assinada em 25 de dezembro pela juíza federal Ivana..."
+  },
+  {
+   "t": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , negou, em entrevista ao jornal O Globo divulgada neste domingo (27), a possibilidade de fazer um acordão com o Congresso para preservar os ministros investigados por suspeita de ligação com Daniel Vorcaro , do Banco Master . Leia mais (12/27/2026 - 09h47)"
+  },
+  {
+   "t": "Áudio: Direito a acompanhante para pessoas com deficiência em exames vai ao Plenário",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/direito-a-acompanhante-para-pessoas-com-deficiencia-em-exames-vai-ao-plenario",
+   "f": "Agência Senado",
+   "d": "2026-12-27",
+   "r": "O Plenário do Senado deve votar em regime de urgência o projeto que muda o Estatuto da Pessoa com Deficiência para garantir o direito a acompanhante à pessoa com deficiência em atendimentos, procedimentos e exames médicos. A relatora do PL 2.383/2023 na Comissão de Assuntos Sociais (CAS), senadora Mara Gabrilli (PSD-SP), citou pesquisas que apontam dificuldades de comunicação entre profissionais de saúde e pacientes com deficiência e disse que a medida proporciona mais segurança aos pacientes."
+  },
+  {
+   "t": "Áudio: Autorização para tratores circularem em acostamentos vai à sanção",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/autorizacao-para-tratores-circularem-em-acostamentos-vai-a-sancao",
+   "f": "Agência Senado",
+   "d": "2026-12-27",
+   "r": "Vai à sanção presidencial projeto que libera tratores e máquinas agrícolas nos acostamentos das rodovias. O PL 6.124/2026 também inclui regras sobre Carteira Nacional de Habilitação (CNH), física e digital, e atividades de leiloeiros. A Câmara rejeitou as mudanças do Senado, apesar do alerta do relator, senador Alan Rick (Republicanos-AC), sobre a mistura de temas distintos na mesma lei."
+  },
+  {
+   "t": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "A promulgação da PEC da Essencialidade, em maio de 2026, deu aos 33 tribunais de contas do país uma proteção constitucional contra tentativas de extinção. Leia mais (12/27/2026 - 06h00)"
+  },
+  {
+   "t": "Deputados aumentam gastos e consomem R$ 232 milhões da cota parlamentar em 2026",
+   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/deputados-aumentam-gastos-e-consomem-r-232-milhoes-da-cota-parlamentar-em-2026/",
+   "f": "Estadão",
+   "d": "2026-12-27",
+   "r": "Os deputados federais gastaram R$ 232,2 milhões da cota parlamentar neste ano eleitoral, uma média de R$ 453 mil por congressista. Um terço do total foi gasto com divulgação da atividade parlamentar, que busca promover o próprio mandato principalmente nas redes sociais. As despesas com cota parlamentar cresceram R$ 8,7 milhões em relação a 2025 e devem aumentar mais a partir de 2027, uma vez que..."
+  },
+  {
+   "t": "Sob avanço de facções no mercado de capitais, CVM tem núcleo antilavagem com apenas dois servidores",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/sob-avanco-de-faccoes-no-mercado-de-capitais-cvm-tem-nucleo-antilavagem-com-apenas-dois-servidores/",
+   "f": "Estadão",
+   "d": "2026-12-27",
+   "r": "Em meio ao avanço das investigações sobre o uso de fundos de investimento para a lavagem de dinheiro e a pulverização de recursos do crime organizado, a Comissão de Valores Mobiliários (CVM) - responsável pela regulação e fiscalização do mercado de capitais -, conta com apenas dois servidores integralmente dedicados à articulação de ações de prevenção e combate a esses crimes. Dados obtidos pelo..."
+  },
+  {
+   "t": "Processos por racismo no Brasil batem recorde em 2026, com média de 1,3 por hora",
+   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/processos-por-racismo-no-brasil-batem-recorde-em-2026-com-media-de-13-por-hora/",
+   "f": "Estadão",
+   "d": "2026-12-27",
+   "r": "Em 2026, tribunais de todo o País receberam 11,2 mil processos sobre racismo , uma média de 1,3 por hora. É o recorde da série histórica iniciada em 2020 pelo Conselho Nacional de Justiça ( CNJ ). Em 2025, foram registradas 10,5 mil ações desse tipo, que englobam casos de racismo e injúria racial. Atualmente, há 18,1 mil processos aguardando julgamento. (function(){function..."
+  },
+  {
+   "t": "Raquel Lyra terá de conciliar governabilidade e cobrança por entregas em segundo mandato",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/raquel-lyra-tera-de-conciliar-governabilidade-e-cobranca-por-entregas-em-segundo-mandato.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "Reeleita para comandar Pernambuco , a governadora Raquel Lyra ( PSD ) iniciará seu segundo mandato diante de uma dupla missão: consolidar uma relação de governabilidade com a Assembleia Legislativa e transformar em entregas concretas as promessas não cumpridas nos primeiros quatro anos de gestão. Leia mais (12/27/2026 - 04h00)"
+  },
+  {
+   "t": "Escolhido de Lula para Agricultura tem 3 assessores que acumulam empregos e jornadas incompatíveis",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/escolhido-de-lula-para-agricultura-tem-3-assessores-que-acumulam-empregos-e-jornadas-incompativeis.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "O deputado federal Domingos Neto (PSD-CE), escolhido pelo presidente Lula (PT) para o Ministério da Agricultura , mantém em seu gabinete na Câmara três secretários parlamentares que exercem, em horário de expediente, atividades incompatíveis com a jornada de 40 horas semanais exigida pelo cargo. Leia mais (12/27/2026 - 04h00)"
+  },
+  {
+   "t": "Apoiei Flávio porque novo Brasil se identifica mais com ele do que com Lula, diz Mangabeira Unger",
+   "l": "https://www1.folha.uol.com.br/ilustrissima/2026/12/apoiei-flavio-porque-novo-brasil-se-identifica-mais-com-ele-do-que-com-lula-diz-mangabeira-unger.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "[RESUMO] Em entrevista, Mangabeira Unger explica que declarou voto no filho de Bolsonaro na última eleição não por admirá-lo especialmente, mas porque percebeu em Flávio o \"veículo político\" de um novo Brasil: uma \"grande minoria\" em ascensão, formada por \"brasileiros pobres e desorganizados, porém com anseio pequeno burguês\". Ele fala ainda sobre a defasagem dos conceitos de esquerda e direita e..."
+  },
+  {
+   "t": "Justiça ordena que EBC explique como coibirá antissemitismo em show na posse de Lula",
+   "l": "https://www.gazetadopovo.com.br/republica/justica-ebc-explicar-antissemitismo-show-roger-waters-posse-lula/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-27",
+   "r": "Antissemitismo: justiça dá 72 horas para EBC explicar papel federal e transmissão do show de Roger Waters na posse de Lula."
+  },
+  {
+   "t": "Justiça manda EBC informar como será a transmissão do show de Roger Waters na posse de Lula",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/26/justica-manda-ebc-esclarecer-como-sera-a-transmissao-do-show-de-roger-waters-na-posse-de-lula.ghtml",
+   "f": "G1",
+   "d": "2026-12-27",
+   "r": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula A Justiça Federal em São Paulo determinou que a Empresa Brasil de Comunicação (EBC), vinculada à Secretaria de Comunicação Social da Presidência, preste esclarecimentos, em 72 horas, sobre como será a transmissão da apresentação do cantor Roger Waters na posse do presidente Luiz Inácio Lula da Silva, no próximo dia 5 de janeiro...."
+  },
+  {
+   "t": "PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/",
+   "f": "Estadão",
+   "d": "2026-12-27",
+   "r": "BRASÍLIA – A Polícia Federal prendeu neste sábado, 26, o advogado Matheus Diniz Sathler Garcia, investigado por incitar pessoas a matar o presidente Luiz Inácio Lula da Silva e apoiadores petistas durante o evento da posse , previsto para o dia 5 de janeiro. Garcia publicou vídeos nas redes sociais em que pede que pessoas armadas atirem contra Lula e as demais pessoas que estiverem no ato. Ele..."
+  },
+  {
+   "t": "Lula volta a atacar jornalista que questionou “Exército” de Janones",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-ataca-jornalista-questionou-exercito-janones/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-26",
+   "r": "Em novo ataque à imprensa, Lula chama jornalista de “miliciano da comunicação” após crítica ao canal de WhatsApp de Janones."
+  },
+  {
+   "t": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/26/advogado-que-divulgou-ameacas-contra-lula-e-apoiadores-e-preso-em-minas-gerais.ghtml",
+   "f": "G1",
+   "d": "2026-12-26",
+   "r": "A Força Integrada de Combate ao Crime Organizado em Minas Gerais (Ficco) prendeu neste sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado pela Polícia Federal por incitar a prática de um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores. A PF abriu inquérito após o advogado divulgar vídeos, em suas redes sociais, com ameaças contra o presidente e incentivo à..."
+  },
+  {
+   "t": "Lula condiciona cargo de ministros à fidelidade do Centrão ao governo nas votações",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-condiciona-ministros-governo-fidelidade-partidos-centro-congresso/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-26",
+   "r": "No governo Lula, partidos com ministros terão de votar com o Planalto no Congresso ou perderão cargos na Esplanada. Leia na Gazeta do Povo."
+  },
+  {
+   "t": "Lula ironiza Davos como “fórum dos grã-finos” e anuncia volta após 20 anos",
+   "l": "https://www.gazetadopovo.com.br/economia/lula-ironiza-davos-forum-anuncia-volta-apos-20-anos/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-26",
+   "r": "Lula ironiza Davos e sugere levar \"lições\" aos participantes do fórum, enquanto o Brasil lida com dificuldades econômicas e fiscais"
+  },
+  {
+   "t": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+   "f": "Agência Brasil",
+   "d": "2026-12-26",
+   "r": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (PT), governadora do Rio Grande Norte em fim de mandato, indicada para o Ministério das Mulheres. Notícias relacionadas: Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros. Com mais esses dois nomes, até o momento, já estão confirmadas 20 indicações para o primeiro escalão do quarto mandato de Lula, que começa no dia 5 de janeiro. Durante a live apresentada ao lado do deputado federal André Janones (Rede-MG), o presidente destacou que está com quase todos os nomes definidos para assumir os ministérios, mas que deixará os próximos anúncios para o dia 30 de dezembro, às vésperas o Ano Novo, em uma provável nova live . \"Eu não posso começar o ano novo com notícia velha\", brincou. Embora o número final de pastas não esteja oficialmente definido, elas podem..."
+  },
+  {
+   "t": "Gilberto Kassab é confirmado como ministro das Cidades no governo Lula",
+   "l": "https://www.gazetadopovo.com.br/republica/gilberto-kassab-e-confirmado-como-ministro-das-cidades-no-governo-lula/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-26",
+   "r": "Lula confirma Gilberto Kassab nas Cidades e Fátima Bezerra nas Mulheres, mas adia outros anúncios para o Ano Novo. Leia na Gazeta do Povo."
+  },
+  {
+   "t": "Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
+   "f": "G1",
+   "d": "2026-12-26",
+   "r": "Lula ao lado da governadora Fátima Bezerra durante evento no Rio Grande do Norte. Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) a governadora Fátima Bezerra (PT) para o Ministério das Mulheres. Segundo o presidente, a atual ministra, Márcia Lopes, já foi avisada da troca a partir de janeiro de 2027. Lula lembrou ainda que Fátima não entrou na disputa..."
+  },
+  {
+   "t": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
+   "f": "G1",
+   "d": "2026-12-26",
+   "r": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery, publicou que o presidente do PSD tinha aceitado o convite. Mas, o governo ainda não confirmou o nome oficialmente. \"Eu preciso conversar com os presidentes, que querem ajudar o..."
+  },
+  {
+   "t": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
    "l": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
    "f": "G1",
    "d": "2026-12-26",
-   "r": "O presidente Luiz Inácio Lula da Silva (PT) lamentou neste sábado (26) o incêndio em um lar de idosos que deixou pelo menos 14 mortos e outras pessoas feridas na noite de sexta-feira (25), em Porto Belo, no Litoral Norte de Santa Catarina. Ao comentar a tragédia, Lula defendeu a fiscalização de instituições de longa permanência para idosos em todo o país. Cilindros de oxigênio podem ter ajudado a..."
+   "r": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC O presidente Luiz Inácio Lula da Silva (PT) lamentou neste sábado (26) o incêndio em um lar de idosos que deixou pelo menos 14 mortos e outras pessoas feridas na noite de sexta-feira (25), em Porto Belo, no Litoral Norte de Santa Catarina. Ao comentar a tragédia, Lula defendeu a fiscalização de instituições de longa..."
   },
   {
    "t": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
    "l": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
    "f": "G1",
    "d": "2026-12-26",
-   "r": "Presidente do Supremo Tribunal Fedreal (STF), ministro Edson Fachin Antonio Augusto/STF O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do caso Master, antes de analisar o pedido da Procuradoria-Geral da República (PGR) para que a Presidência da Corte reassuma a condução das investigações. Em 24 de dezembro, o..."
-  },
-  {
-   "t": "Governo Lula encomenda pesquisa sobre saída de governador do Piauí para assumir MEC",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-pesquisa-saida-governador-piaui-para-assumir-mec/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-26",
-   "r": "Pesquisas do governo Lula e de aliados de Rafael Fonteles apresentam resultados divergentes sobre possível renúncia para assumir MEC."
-  },
-  {
-   "t": "Folha inovou em cobertura, formatos e projetos; veja destaques de 2026",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/folha-inovou-em-cobertura-formatos-e-projetos-veja-destaques-de-2026.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "No ano em que completou 105 anos, a Folha publicou uma série de destaques e furos, lançou projetos e realizou eventos. O jornal ampliou a cobertura de negócios com o lançamento do portal C-Level , intensificou a produção audiovisual e consolidou relevância nacional com a cobertura eleitoral e da Copa do Mundo . Leia mais (12/26/2026 - 10h00)"
-  },
-  {
-   "t": "Datafolha: 40% consideram trabalho dos ministros do STF ruim ou péssimo",
-   "l": "https://www.estadao.com.br/politica/datafolha-40-consideram-trabalho-dos-ministros-do-stf-ruim-ou-pessimo-npr/",
-   "f": "Estadão",
-   "d": "2026-12-26",
-   "r": "A imagem dos ministros do Supremo Tribunal Federal (STF) junto aos brasileiros melhorou, mas continua amplamente negativa, segundo o Datafolha . Em setembro, 47% dos entrevistados consideravam o trabalho dos magistrados ruim ou péssimo. Na pesquisa divulgada na sexta, 25, o indicador foi a 40%, com redução de sete pontos porcentuais em relação ao recorde histórico, às vésperas da eleição e quando..."
-  },
-  {
-   "t": "Buscas no Google mostram ansiedade por fim do calor extremo no País",
-   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/buscas-no-google-mostram-ansiedade-por-fim-do-calor-extremo-no-pais/",
-   "f": "Estadão",
-   "d": "2026-12-26",
-   "r": "Oito das dez buscas mais feitas por brasileiros no Google sobre a onda de calor que atravessa o País tentam descobrir quando vai acabar o fenômeno climático extremo. Cerca de 106 milhões de pessoas estão em cidades que receberam alerta de grande perigo do Instituto Nacional de Meteorologia ( Inmet ). Uma delas é a cidade de São Paulo, que teve o Natal mais quente da história , com 36,6ºC...."
-  },
-  {
-   "t": "Sobre regras e resultados: um sentido de república",
-   "l": "https://www.estadao.com.br/politica/fernando-schuler/sobre-regras-e-resultados-um-sentido-de-republica/",
-   "f": "Estadão",
-   "d": "2026-12-26",
-   "r": "“Não propõe uma regra: propõe um resultado”, disse o ministro Fux, em seu voto emblemático, na semana . Ele se referia à indignação seletiva com sua decisão que permitiu a diplomação de Deltan Dallagnol . O foco da discussão era a guerra de decisões monocráticas, no STF , mas o tema é muito mais amplo. Seu ponto: o uso instrumental da lei, no Brasil dos últimos anos. A aplicação seletiva do..."
+   "r": "Presidente do Supremo Tribunal Fedreal (STF), ministro Edson Fachin Antonio Augusto/STF O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do caso Master, antes de analisar o pedido da Procuradoria-Geral da República (PGR) para que a Presidência da Corte reassuma a condução das investigações. O prazo para manifestação é..."
   },
   {
    "t": "Datafolha: 40% consideram ruim ou péssimo o trabalho dos ministros do STF",
@@ -303,379 +408,239 @@
    "f": "G1",
    "d": "2026-12-26",
    "r": "Fachada do Supremo Tribunal Federal (STF) Fellipe Sampaio/STF Quarenta por cento dos brasileiros considera ruim ou péssimo o trabalho dos ministros do Supremo Tribunal Federal (STF), mostra pesquisa Datafolha divulgada neste sábado (26). O indicador só não é pior do que aquele registrado em setembro, no auge da crise causada pelo caso Master. Na época, 47% consideravam o trabalho dos ministros..."
-  },
-  {
-   "t": "Congresso mais à direita deve ampliar cobrança fiscal de Lula, mas dificultar reformas",
-   "l": "https://www.estadao.com.br/politica/congresso-mais-a-direita-deve-ampliar-cobranca-fiscal-de-lula-mas-dificultar-reformas/",
-   "f": "Estadão",
-   "d": "2026-12-26",
-   "r": "BRASÍLIA – O fortalecimento da direita no Congresso Nacional a partir de 2027 deve ampliar a pressão sobre um maior rigor fiscal do governo do presidente Luiz Inácio Lula da Silva (PT), mas o perfil menos progressista dos parlamentares não deve facilitar a aprovação de grandes reformas. É o que avaliam especialistas ouvidos pelo Estadão/Broadcast . Com o PL, partido do ex-presidente Jair..."
-  },
-  {
-   "t": "Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto",
-   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-vai-criar-assessoria-para-assuntos-economicos-no-planalto-e-chamar-guilherme-mello-para-o-posto/",
-   "f": "Estadão",
-   "d": "2026-12-26",
-   "r": "O presidente Luiz Inácio Lula da Silva decidiu criar uma assessoria especial para assuntos econômicos no Palácio do Planalto e, segundo aliados, escolheu o secretário executivo do Ministério do Planejamento, Guilherme Mello , para ocupar o posto. Antes de atuar no Planejamento como número 2 de Bruno Moretti , Mello foi secretário de Política Econômica na gestão de Fernando Haddad à frente da..."
-  },
-  {
-   "t": "Janones pede para arquivar caso de 'rachadinha' após acordo, e Fux vai decidir",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/janones-pede-para-arquivar-caso-de-rachadinha-apos-acordo-e-fux-vai-decidir.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "O pedido de arquivamento do inquérito sobre as \" rachadinhas \" no gabinete do deputado André Janones (Rede-MG) está há três meses com o ministro Luiz Fux , do STF (Supremo Tribunal Federal), sem decisão. A PGR (Procuradoria-Geral da República) concordou com a medida em setembro, depois que a defesa comprovou o pagamento integral dos R$ 157,8 mil previstos no acordo firmado com a Procuradoria...."
-  },
-  {
-   "t": "Novas escolhas de Lula podem ampliar espaço do PT no primeiro escalão após queda de participação no último governo",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/26/novas-escolhas-de-lula-podem-ampliar-espaco-do-pt-no-primeiro-escalao-apos-queda-de-participacao-no-ultimo-governo.ghtml",
-   "f": "G1",
-   "d": "2026-12-26",
-   "r": "Vista aérea da Esplanada dos Ministérios Divulgação/Câmara dos Deputados As escolhas do presidente Lula para seu quarto mandato, que começa em janeiro, indicam que o PT pode recuperar parte do espaço perdido no primeiro escalão do governo federal ao longo das últimas duas décadas. Até a publicação desta reportagem, Lula havia anunciado 18 nomes para o próximo governo, que pode ter um número..."
-  },
-  {
-   "t": "Datafolha: Avaliação negativa do STF recua para 40% após recorde histórico",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-stf-recua-para-40-apos-recorde-historico.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "A avaliação negativa dos ministros do STF (Supremo Tribunal Federal) recuou nos últimos três meses, mas se manteve num patamar elevado, mostra nova pesquisa Datafolha . Em dezembro, 40% dos brasileiros avaliaram o trabalho dos magistrados como ruim ou péssimo, uma redução de sete pontos percentuais em comparação ao recorde histórico de 47% , em setembro. Leia mais (12/25/2026 - 23h00)"
-  },
-  {
-   "t": "Pedido de Gonet para tirar Mendonça do Master provoca reação na opinião pública",
-   "l": "https://www.gazetadopovo.com.br/republica/pedido-de-gonet-para-tirar-mendonca-do-master-provoca-reacao-nas-redes/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-26",
-   "r": "Pedido de Gonet para afastar Mendonça da relatoria do Master provoca críticas de parlamentares e analistas."
-  },
-  {
-   "t": "Jornalista morre após ser baleado dentro de carro no interior de SP",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/jornalista-morre-apos-ser-baleado-dentro-de-carro-no-interior-de-sp.shtml",
-   "f": "Folha",
-   "d": "2026-12-25",
-   "r": "O jornalista Fábio Aparecido dos Santos, 47, morreu na noite desta quinta-feira (24), um dia após ser atingido por um disparo de arma de fogo quando circulava de carro em Itu, no interior de São Paulo. Leia mais (12/25/2026 - 20h14)"
-  },
-  {
-   "t": "Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master",
-   "l": "https://www.gazetadopovo.com.br/republica/fachin-analisa-pedido-de-paulo-gonet-para-assumir-relatoria-do-caso-master/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-25",
-   "r": "Presidente do STF, Edson Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master no lugar de André Mendonça. Entenda o impacto no tribunal."
-  },
-  {
-   "t": "Paulo Gonet evita base legal ao pedir saída de André Mendonça de inquérito",
-   "l": "https://www.gazetadopovo.com.br/republica/paulo-gonet-evita-base-legal-ao-pedir-saida-de-andre-mendonca-de-inquerito/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-25",
-   "r": "O procurador-geral Paulo Gonet defende que Edson Fachin assuma o caso Master no lugar de André Mendonça, citando riscos de anulação e precedentes da Lava Jato."
-  },
-  {
-   "t": "Quem é Laura Carvalho, a economista indicada por Lula que rivaliza com indicado de Trabuco",
-   "l": "https://www.gazetadopovo.com.br/economia/quem-e-laura-carvalho-a-economista-indicada-por-lula-que-rivaliza-com-indicado-de-trabuco/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-25",
-   "r": "Laura Carvalho defende maior atuação do Estado e tributação dos mais ricos, em contraste com Samuel Pessôa, escolhido por Trabuco."
-  },
-  {
-   "t": "Reprovação ao Congresso chega a 32% após quatro anos de legislatura",
-   "l": "https://www.gazetadopovo.com.br/republica/reprovacao-ao-congresso-chega-a-32-apos-quatro-anos-de-legislatura/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-25",
-   "r": "Reprovação ao Congresso sobe de 26% para 32%, aponta Datafolha. Nova legislatura começa com expectativa positiva e PL fortalecido."
-  },
-  {
-   "t": "Lula reafirma promessa de ampliar gastos sociais em pronunciamento de Natal",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-reafirma-promessa-de-ampliar-gastos-sociais-em-pronunciamento-de-natal/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-25",
-   "r": "Em pronunciamento de Natal, presidente anunciou novas medidas sociais, mas não apresentou explicações sobre o controle da dívida pública."
-  },
-  {
-   "t": "Marinho priorizará mudança em regras para indicação no STF caso eleito para chefiar o Senado",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/marinho-priorizara-mudanca-em-regras-para-indicacao-no-stf-caso-eleito-para-chefiar-o-senado.shtml",
-   "f": "Folha",
-   "d": "2026-12-25",
-   "r": "Aliados do senador Rogério Marinho ( PL -RN) têm dito que ele vai priorizar a mudança nas regras para indicação de ministros do Supremo Tribunal Federal como primeiro ato, caso vença a disputa pelo comando da Casa, em fevereiro. Leia mais (12/25/2026 - 15h00)"
-  },
-  {
-   "t": "Meu refugiado favorito",
-   "l": "https://www1.folha.uol.com.br/colunas/lorena-hakak/2026/12/meu-refugiado-favorito.shtml",
-   "f": "Folha",
-   "d": "2026-12-25",
-   "r": "Meu pai nasceu em Bagdá em 1947. Sua geração pertencia a uma comunidade com mais de 25 séculos de história, cujas origens remontam ao exílio babilônico, após a conquista de Jerusalém por Nabucodonosor 2° e a destruição do Primeiro Templo, em 586 a.C.. Leia mais (12/25/2026 - 14h28)"
-  },
-  {
-   "t": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
-   "l": "https://www.estadao.com.br/politica/avaliacao-negativa-do-congresso-piora-e-vai-de-26-para-32-diz-datafolha/",
-   "f": "Estadão",
-   "d": "2026-12-25",
-   "r": "BRASÍLIA – Uma pesquisa do Datafolha divulgada nesta sexta-feira, 25, mostra que 32% dos brasileiros têm uma avaliação negativa sobre a atuação do Congresso Nacional . O índice é pior do que os 26% de dezembro de 2022, no encerramento da legislatura anterior. Conforme o levantamento feito no final desta legislatura, além dos 32% de avaliação ruim ou péssima, 20% disseram que a atuação do..."
-  },
-  {
-   "t": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
-   "f": "G1",
-   "d": "2026-12-25",
-   "r": "Fachada do Congresso Nacional, em Brasília Pedro França/Agência Senado Quase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta sexta-feira (25). A avaliação positiva (ótimo ou bom) soma 20% e regular, 40%. Os números indicam uma avaliação pior do que a de dezembro de 2022, ao final da legislatura anterior. Na..."
-  },
-  {
-   "t": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/pgr-sugere-que-fachin-exclua-mendonca-moraes-kassio-e-toffoli-de-novo-sorteio-do-caso-master.shtml",
-   "f": "Folha",
-   "d": "2026-12-25",
-   "r": "A PGR (Procuradoria-Geral da República) sugeriu ao presidente do STF (Supremo Tribunal Federal), Edson Fachin , que exclua quatro ministros da corte em um eventual novo sorteio para a relatoria do caso do Banco Master : André Mendonça , Kassio Nunes Marques , Dias Toffoli e Alexandre de Moraes . Leia mais (12/25/2026 - 13h27)"
-  },
-  {
-   "t": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
-   "f": "G1",
-   "d": "2026-12-25",
-   "r": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta sexta-feira (25) que analisará o pedido do procurador-geral da República, Paulo Gonet, para que reassuma relatoria e a supervisão de todos os processos relacionados ao Banco Master na Corte com \"serenidade, responsabilidade e o rigor jurídico que a matéria exige\". Gonet pediu que, caso Fachin não reassuma o..."
-  },
-  {
-   "t": "GDF cria estatal para administrar reestruturação do BRB",
-   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
-   "f": "Agência Brasil",
-   "d": "2026-12-25",
-   "r": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco Master, descobertas durante a Operação Compliance Zero , da Polícia Federal. Sancionada nesta quarta-feira (24), a lei prevê que a empresa será responsável por administrar e liquidar obrigações relacionadas aos depósitos judiciais, administrativos e precatórios mantidos no BRB. Notícias relacionadas: Em pronunciamento, Lula celebra fim da escala 6x1 e das bets. Congresso suspende resolução que orienta abortos a vítimas de estupro. Câmara do DF aprova em 1º turno estatal para socorrer BRB. “Entre as atribuições previstas na legislação estão a administração, recuperação, renegociação e liquidação dos ativos transferidos, a cobrança de direitos, a execução de garantias e a adoção de medidas judiciais e extrajudiciais para recuperação de recursos”, explicou o governo do Distrito Federal, através de sua agência de notícias oficial. Será uma empresa de caráter não financeiro,..."
-  },
-  {
-   "t": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
-   "f": "G1",
-   "d": "2026-12-25",
-   "r": "Criação de bancada cristã na Câmara pode mudar propósito do instrumento A criação de uma bancada cristã na Câmara dos Deputados, que terá direito a voz e voto no Colégio de Líderes, espaço em que são discutidas as propostas que serão votadas, é questionada por especialistas ouvidos pelo g1, que apontam diferenças com as demais bancadas temáticas. Até então, apenas duas bancadas temáticas tinham..."
-  },
-  {
-   "t": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-   "f": "Agência Brasil",
-   "d": "2026-12-25",
-   "r": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez. No discurso, o presidente destacou que o governo enfrentou crises internacionais, guerras e tarifaços, mas conseguiu manter o país de pé. Entre as conquistas históricas de 2026, Lula ressaltou o fim da jornada de 6 dias de trabalho e 1 de descanso e a proibição das apostas on-line (bets), afirmando que o Brasil foi o primeiro país do mundo a adotar a medida. Notícias relacionadas: Lula assina indulto de Natal que exclui crimes contra a democracia. Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros. Planalto afirma que segurança para a posse de Lula está garantida. \"Este ano que chega ao fim será lembrado por uma conquista histórica: o fim da desumana jornada seis por um. Impossível não se emocionar ao ver as imagens de trabalhadoras e trabalhadores nas ruas comemorando a..."
   }
  ],
  "mundo": [
   {
-   "t": "Ataque de drone deixa 7 mortos e 60 feridos em escola do Iêmen que abrigava refugiados",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-de-drone-deixa-mortos-e-feridos-escola-iemen-refugiados.ghtml",
+   "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "l": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation."
+  },
+  {
+   "t": "De quanta água o organismo precisa e para quê?",
+   "l": "https://www.dw.com/pt-br/de-quanta-água-o-organismo-precisa-e-para-quê/a-61989562?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-27",
+   "r": "O ser humano pode passar três minutos sem oxigênio, 30 dias sem comida, porém apenas três dias sem ingerir líquido. Sem água, o corpo não funciona. Mas o excesso também pode ser fatal."
+  },
+  {
+   "t": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-russos-matam-10-na-ucrania-paises-vizinhos-relatam-queda-de-drones.ghtml",
    "f": "G1",
-   "d": "2026-12-26",
-   "r": "Agora no g1 Um ataque de drone matou sete civis e feriu outros 60 neste sábado (26), em uma escola que abrigava pessoas deslocadas na cidade de Taiz, na região central do Iêmen. De acordo com o porta-voz militar do governo iemenita reconhecido internacionalmente - que disputa o território com os Houthis -, a autoria do ataque foi do grupo extremista. Majed Abdullah Al-Nuzaily afirmou que os..."
+   "d": "2026-12-27",
+   "r": "Rússia volta a atacar Ucrânia logo após o fim do cessar-fogo de Natal Ataques russos em diversas regiões da Ucrânia deixaram 10 mortos neste domingo (27), informaram autoridades locais. A escalada ocorre em meio a relatos de países europeus vizinhos sobre a queda de drones e violações de seus espaços aéreos. Na região de Donetsk, no leste do país e principal linha de frente do conflito, quatro..."
   },
   {
-   "t": "Milícia iraquiana alerta moradores para que se afastem da embaixada dos EUA em Bagdá",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/milicia-iraquiana-alerta-moradores-para-que-se-afastem-da-embaixada-dos-eua-em-bagda.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "A milícia iraquiana Kataib Hezbollah, fortemente armada, alertou neste sábado (26) as pessoas que vivem perto da embaixada dos Estados Unidos em Bagdá para que se afastem e ameaçou parceiros comerciais do primeiro-ministro Ali al-Zaidi, apoiado por Washington, que tenta conter o grupo apoiado pelo Irã e ampliar o controle sobre o país dividido . Leia mais (12/26/2026 - 11h39)"
+   "t": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "l": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C."
   },
   {
-   "t": "Navio de guerra dos EUA é avistado na costa de Cuba em meio a temor de ação militar",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/navio-de-guerra-dos-eua-e-avistado-na-costa-de-cuba-em-meio-a-temor-de-acao-militar.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "O navio de guerra da Marinha dos Estados Unidos Hershel \"Woody\" Williams foi avistado na véspera de Natal na costa de Cuba por passageiros de um navio de cruzeiro, em meio ao temor de um possível ataque militar americano contra a ilha . Leia mais (12/26/2026 - 11h18)"
+   "t": "O que é estresse térmico, causado por temperaturas extremas",
+   "l": "https://www.dw.com/pt-br/o-que-é-estresse-térmico-causado-por-temperaturas-extremas/a-70322402?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-27",
+   "r": "Fenômeno traz riscos para a saúde e, em casos graves, pode causar até morte. Saiba como se prevenir."
   },
   {
-   "t": "Influenciadora sul-africana Sbahle Mpisane, de 33 anos, é encontrada morta em Joanesburgo",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/26/influenciadora-sul-africana-sbahle-mpisane-de-33-anos-e-encontrada-morta-em-joanesburgo.ghtml",
+   "t": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "l": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
+  },
+  {
+   "t": "O gênio africano que, há mais de 2 mil anos, com um graveto, provou que a Terra é redonda",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/27/o-genio-africano-que-ha-mais-de-2-mil-anos-com-um-graveto-provou-que-a-terra-e-redonda.ghtml",
    "f": "G1",
-   "d": "2026-12-26",
-   "r": "Sbahle Mpisane Gallo Images / Getty Images via BBC A influenciadora fitness e estrela de reality show sul-africana Sbahle Mpisane foi encontrada morta em Joanesburgo, segundo a imprensa local. O corpo de Mpisane, de 33 anos, foi achado na quinta-feira (24) por uma pessoa que passava pelo bairro de Brixton, informou o canal de notícias eNCA. Segundo a polícia, ela foi esfaqueada. Uma pessoa que..."
+   "d": "2026-12-27",
+   "r": "Eratóstenes de Cirene conseguiu estimar, com boa precisão, o tamanho da circunferência do planeta Domínio público Ainda há quem não acredite que a Terra seja redonda, mesmo com todos os avanços científicos — da geografia à astronomia. Mas, para um sábio da antiguidade, Eratóstenes de Cirene (276 a.C. - 194 a.C.) foi preciso apenas um graveto para determinar esse fato — e ainda conseguir estimar,..."
   },
   {
-   "t": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "l": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-  },
-  {
-   "t": "Sérvia escolhe presidente após tragédia em fábrica, buscando equilíbrio entre Moscou e Bruxelas",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/servia-escolhe-presidente-apos-tragedia-em-fabrica-buscando-equilibrio-entre-moscou-e-bruxelas.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "Em uma data exótica para padrões ocidentais e sob o impacto de uma tragédia nacional, a Sérvia volta às urnas neste domingo (27) para eleger um presidente. O professor de química Radomir Saicic, candidato do movimento estudantil que tirou do poder um dos nacionalistas mais longevos da Europa , em outubro, é apontado como favorito. Leia mais (12/26/2026 - 10h15)"
-  },
-  {
-   "t": "Russia resumes strikes across Ukraine after ceasefire ends",
-   "l": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
-  },
-  {
-   "t": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
-   "l": "https://www.dw.com/pt-br/navio-de-guerra-dos-eua-surge-perto-de-cuba-em-meio-a-tensões/a-80297925?maca=bra-rss-br-all-1030-rdf",
+   "t": "Israel intensifica ataques no Líbano em meio a protestos internos",
+   "l": "https://www.dw.com/pt-br/israel-intensifica-ataques-no-líbano-em-meio-a-protestos-internos/a-80300736?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
-   "d": "2026-12-26",
-   "r": "Passageiros de cruzeiro avistam embarcação militar americana a pouca distância da costa do país, onde crescem os temores de uma intervenção dos EUA. Washington afirma realizar exercícios militares no Caribe."
+   "d": "2026-12-27",
+   "r": "Bombardeios atingem reduto do Hezbollah um dia após morte de comandante do grupo. Em Tel Aviv, manifestações contra o novo governo deixam 123 feridos e levam a 100 detenções."
   },
   {
-   "t": "At least 14 elderly people killed in retirement home fire in Brazil",
-   "l": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "l": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
-   "d": "2026-12-26",
-   "r": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say."
+   "d": "2026-12-27",
+   "r": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
   },
   {
-   "t": "Como ondas de calor podem afetar o sono e a saúde",
-   "l": "https://www.dw.com/pt-br/como-ondas-de-calor-podem-afetar-o-sono-e-a-saúde/a-78054353?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-26",
-   "r": "Temperaturas cada vez mais intensas aumentam a privação de sono. Problema, que também é global, pode agravar doenças, reduzir a produtividade e ampliar desigualdades sociais."
-  },
-  {
-   "t": "El Niño na América do Sul: deslizamentos e chuvas no Equador deixam 17 mortos",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/26/el-nino-na-america-do-sul-deslizamentos-e-chuvas-no-equador-deixam-17-mortos.ghtml",
+   "t": "Israel lança onda de ataques no Líbano após matar comandante do Hezbollah",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-lanca-onda-de-ataques-no-libano-apos-matar-comandante-do-hezbollah.ghtml",
    "f": "G1",
-   "d": "2026-12-26",
-   "r": "Moradores de Manta, no Equador, tentam atravessar rua alagada por chuvas associadas ao fenômeno El Niño, em 18 de dezembro de 2026. Cesar Muñoz/ AP O governo do Equador afirmou que 17 pessoas morreram após os deslizamentos de terra provocados pelas fortes chuvas no país associadas ao fenômeno El Niño, cujas consequências também afetam o Peru e o Paraguai. Outras 20 pessoas seguiam desaparecidas,..."
+   "d": "2026-12-27",
+   "r": "Comandante do Hezbollah é morto em ataque israelense, afirma grupo Israel realizou uma série de ataques aéreos na região do Vale do Bekaa, no leste do Líbano e um conhecido reduto do Hezbollah, neste domingo (27). A ofensiva ocorre um dia após as forças israelenses matarem um comandante militar do grupo, que é apoiado pelo Irã, em um bombardeio ao sul de Beirute. 📱Favorite o g1 no Google e..."
   },
   {
-   "t": "Grupo extremista aliado ao Irã faz alerta de risco a vizinhos da embaixada dos EUA no Iraque",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/26/grupo-extremista-aliado-ira-embaixada-eua-iraque.ghtml",
+   "t": "EUA mobilizam aviões militares perto de Cuba e elevam tensão",
+   "l": "https://www.dw.com/pt-br/eua-mobilizam-aviões-militares-perto-de-cuba-e-elevam-tensão/a-80300672?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-27",
+   "r": "Deslocamento de 22 aviões-tanque, aeronaves de resgate e navio de guerra aumenta especulações sobre possível ação militar americana contra Havana. Governo cubano afirma que não haverá rendição."
+  },
+  {
+   "t": "O que é a Câmara dos Lordes que o governo do Reino Unido quer abolir após quase 7 séculos de história",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/27/o-que-e-a-camara-dos-lordes-que-o-governo-do-reino-unido-quer-abolir-apos-quase-7-seculos-de-historia.ghtml",
    "f": "G1",
-   "d": "2026-12-26",
-   "r": "t Pessoas em luto participam do funeral de iranianos mortos em um ataque de drone contra um veículo no sul do Iraque Essam AI-Sudani / REUTERS O Kataib Hezbollah, um grupo extremista iraquiano apoiado pelo Irã, alertou moradores de prédios vizinhos à embaixada dos Estados Unidos em Bagdá para que permaneçam longe do local. De acordo com um comunicado enviado através do Telegram, todos devem se..."
+   "d": "2026-12-27",
+   "r": "O Primeiro-ministro britânico quer mudar a estrutura do Parlamento \"O Reino Unido não pode ser um Estado-museu em que a pompa e a cerimônia importem mais do que a confiança na política\", declarou o primeiro-ministro Andy Burnham em 17 de dezembro ao defender um plano que causou grande repercussão. Isso porque o que Burnham estava propondo era pôr fim à Câmara dos Lordes e a seus quase 700 anos de..."
   },
   {
-   "t": "Calor mata mais mulheres, e causa pode ser social",
-   "l": "https://www.dw.com/pt-br/calor-mata-mais-mulheres-e-causa-pode-ser-social/a-78214149?maca=bra-rss-br-all-1030-rdf",
+   "t": "Israel mata comandante do Hezbollah no Líbano e intensifica ofensiva no país",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/israel-mata-comandante-do-hezbollah-no-libano-e-intensifica-ofensiva-no-pais.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "Israel realizou uma série de ataques aéreos na região de Bekaa, no leste do Líbano -um reduto do Hezbollah -, neste domingo (27), informaram fontes de segurança e testemunhas à Reuters. A ação ocorre um dia após forças israelenses terem matado o comandante militar do grupo , apoiado pelo Irã, em um ataque ao sul da capital Beirute . Leia mais (12/27/2026 - 07h45)"
+  },
+  {
+   "t": "Profissionais que abandonaram carreiras para produzir conteúdo erótico",
+   "l": "https://www.dw.com/pt-br/profissionais-que-abandonaram-carreiras-para-produzir-conteúdo-erótico/a-80156437?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
-   "d": "2026-12-26",
-   "r": "Estudos mostram que elas morrem mais durante ondas de calor. Mas especialistas apontam que fatores sociais, demográficos e de trabalho pesam mais do que diferenças biológicas."
+   "d": "2026-12-27",
+   "r": "Brasileiros que largaram seus empregos formais para trabalhar em plataformas eróticas falam sobre os desafios da mudança. Especialistas apontam para falta de regulamentação e dificuldades que podem ser enfrentadas."
   },
   {
-   "t": "Como os cientistas medem os \"recordes de calor\"?",
-   "l": "https://www.dw.com/pt-br/como-os-cientistas-medem-os-recordes-de-calor/a-78283431?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-26",
-   "r": "Temperaturas históricas voltam a dominar as manchetes. Mas o que define um \"recorde de calor\", como ele é medido e por que fatores como umidade e urbanização agravam seus efeitos?"
+   "t": "Beirut flights to resume after street protests stopped air travel",
+   "l": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
   },
   {
-   "t": "Rússia volta a atacar Kiev após fim de trégua de Natal",
-   "l": "https://www.dw.com/pt-br/rússia-volta-a-atacar-kiev-após-fim-de-trégua-de-natal/a-80297659?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-26",
-   "r": "Ataque com mísseis e drones deixa um morto, 13 feridos e provoca cortes de energia na capital ucraniana. Moscou confirma retomada da ofensiva."
+   "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "l": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
   },
   {
-   "t": "Surto de ebola deixa mais de 7 mil mortos no Congo",
-   "l": "https://g1.globo.com/saude/noticia/2026/12/26/numero-de-mortos-por-ebola-ultrapassa-7-mil-no-congo.ghtml",
+   "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "l": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+  },
+  {
+   "t": "Police use stun grenades and water cannon on Tel Aviv protesters",
+   "l": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
+  },
+  {
+   "t": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "l": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-27",
+   "r": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on."
+  },
+  {
+   "t": "Comandante alertou Trump para riscos antes da guerra no Irã, mostram emails",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/comandante-alertou-trump-para-riscos-antes-da-guerra-no-ira-mostram-emails.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "Apenas 13 dias antes do presidente dos Estados Unidos , Donald Trump , levar o país à guerra contra o Irã , o principal comandante do exército americano no Oriente Médio alertou os assessores mais próximos do presidente de que eles precisavam de um \"planejamento mais rigoroso\" para o que viria após os ataques militares, a fim de garantir que o conflito não abrisse caminho para um regime mais..."
+  },
+  {
+   "t": "EUA, China e Rússia aceleram militarização do espaço em 2026",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/eua-china-e-russia-aceleram-militarizacao-do-espaco-em-2026.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "O ano que acaba, além de registrar o maior número de disputas armadas entre países desde a Segunda Guerra Mundial e uma miríade de conflitos, tornou-se um marco na corrida pela militarização do espaço sideral pelas grandes potências. Leia mais (12/27/2026 - 04h00)"
+  },
+  {
+   "t": "Ao menos 9 morrem em tumulto antes de show de rapper francês nos Camarões",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-9-morrem-em-tumulto-antes-de-show-de-rapper-frances-nos-camaroes.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "Pelo menos nove mulheres morreram esmagadas durante a entrada de uma multidão em um estádio em Yaoundé, capital dos Camarões , onde o rapper francês Tiakola deveria se apresentar neste sábado (26), segundo a emissora estatal do país. Leia mais (12/27/2026 - 03h55)"
+  },
+  {
+   "t": "Sérvia realiza eleição presidencial após explosões mortais em fábrica",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/27/servia-realiza-eleicao-presidencial.ghtml",
    "f": "G1",
-   "d": "2026-12-26",
-   "r": "Profissionais de saúde enterram Kahindo Vayirwe, que morreu em decorrência do vírus ebola, em Beni, na província de Kivu do Norte, no Congo. Sebastien Kitsa Musayi/AP O número de mortos em decorrência do surto de ebola na República Democrática do Congo ultrapassou 7 mil, segundo dados divulgados pelo governo neste sábado. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 O Ministério da Saúde..."
+   "d": "2026-12-27",
+   "r": "Um homem passa por um cartaz eleitoral do candidato à Presidência da Sérvia pela Lista dos Estudantes, Radomir Saicic, professor de química de 65 anos, em Belgrado, na quarta-feira (23 de dezembro de 2026). AP/Darko Vojinovic Os sérvios começaram a votar neste domingo (27) em uma eleição presidencial que deve dar mais uma vitória ao movimento estudantil, enquanto as autoridades investigam..."
   },
   {
-   "t": "Ataque do Boko Haram mata 56 soldados no Chade; cerca de 200 integrantes do grupo também morrem",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/26/ataque-boko-haram-no-chade.ghtml",
+   "t": "Comandante do Hezbollah é morto em ataque israelense, afirma grupo",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/27/exercito-israelense-mata-comandante-do-hezbollah-afirma-grupo.ghtml",
    "f": "G1",
-   "d": "2026-12-26",
-   "r": "Soldados do Chade patrulham a vila de N'Gouboua, às margens do Lago Chade, em 5 de março de 2015. AP/Jerome Delay, Arquivo Um ataque do grupo extremista Boko Haram matou 56 soldados do Chade e deixou outros 145 feridos, informou um porta-voz do Exército em comunicado transmitido na noite de sexta-feira (25). O ataque ocorreu na quinta-feira (24), na região do Lago Chade, quando o grupo armado..."
+   "d": "2026-12-27",
+   "r": "Comandante do Hezbollah é morto em ataque israelense, afirma grupo O Exército israelense matou o comandante militar do Hezbollah, ao sul de Beirute, informou o grupo neste domingo (27). Foi o primeiro ataque desse tipo contra uma figura de alto escalão do Hezbollah sob a nova liderança de Israel. O ataque de sábado (26), na região do Monte Líbano, foi o mais próximo da capital, Beirute, desde que..."
   },
   {
-   "t": "Incêndio em lar de idosos deixa mortos no litoral de Santa Catarina",
-   "l": "https://www.dw.com/pt-br/incêndio-em-lar-de-idosos-deixa-mortos-no-litoral-de-santa-catarina/a-80297622?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-26",
-   "r": "Ao menos 14 pessoas morreram e outras oito ficaram feridas após fogo atingir casa de repouso em Porto Belo. Autoridades investigam as causas da tragédia."
-  },
-  {
-   "t": "Como o fim das bets impactou a vida de apostadores",
-   "l": "https://www.dw.com/pt-br/como-o-fim-das-bets-impactou-a-vida-de-apostadores/a-80188208?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-26",
-   "r": "Proibição de sites de aposta levou muitos jogadores a migrarem para sites clandestinos. Fiscalização foi intensificada nos últimos meses."
-  },
-  {
-   "t": "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e deixa 1 morto e 13 feridos",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/26/russia-ataca-kiev-com-misseis-apos-fim-de-tregua-de-natal.ghtml",
+   "t": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/27/presidente-de-cuba-diz-que-a-ilha-nao-se-rendera-diante-de-uma-agressao-dos-eua.ghtml",
    "f": "G1",
-   "d": "2026-12-26",
-   "r": "Rússia volta a atacar Ucrânia logo após o fim do cessar-fogo de Natal Uma hora depois do fim da primeira trégua de fim de ano entre Ucrânia e Rússia, forças de Moscou atacaram a capital ucraniana, Kiev, com mísseis. O novo ataque deixou uma pessoa morta e 13 feridos e interrompendo o abastecimento de água em grande parte da cidade, informaram autoridades ucranianas na madrugada deste sábado (26)...."
+   "d": "2026-12-27",
+   "r": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA O presidente de Cuba, Miguel Díaz-Canel, afirmou, neste sábado (26), que seu país não se renderá diante de uma agressão dos Estados Unidos, em meio às crescentes especulações sobre uma possível operação militar americana na ilha, reportou o jornal oficialista Granma. A tensão aumentou depois que o Exército dos Estados..."
   },
   {
-   "t": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "l": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+   "t": "Tumulto antes de show deixa 9 mortos em Camarões",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-show-mortos-camaroes.ghtml",
+   "f": "G1",
+   "d": "2026-12-27",
+   "r": "Espectadores se reúnem no Estádio Militar de Yaoundé, em Camarões, onde ocorreu um tumulto antes do início de um show do rapper francês Tiakola, marcado para 26 de dezembro de 2026. NOUMBISSI MOYO KEVIN AUDRAN / AFP Pelo menos nove pessoas morreram em um tumulto em Camarões neste sábado (26), enquanto espectadores tentavam entrar no estádio militar de Yaoundé, onde o rapper francês Tiakola faria..."
   },
   {
-   "t": "Inundações e deslizamentos ligados ao El Niño deixam 17 mortos no Equador",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/inundacoes-e-deslizamentos-ligados-ao-el-nino-deixam-17-mortos-no-equador.shtml",
+   "t": "Com popularidade em queda, Paz tenta mudar economia da Bolívia",
+   "l": "https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/com-popularidade-em-queda-paz-tenta-mudar-economia-da-bolivia.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "Pouco mais de um ano após assumir a Presidência da Bolívia , o líder de direita Rodrigo Paz tenta substituir o modelo econômico e político que marcou duas décadas de governos do Movimento ao Socialismo (MAS), de Evo Morales e Luis Arce. A tarefa envolve reduzir a intervenção do Estado, atrair investimentos privados e redefinir as relações com os Estados Unidos . Leia mais (12/26/2026 - 23h00)"
+  },
+  {
+   "t": "República Dominicana e EUA apreendem navio que levava combustível para Cuba",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/republica-dominicana-e-eua-apreendem-navio-que-levava-combustivel-para-cuba.shtml",
+   "f": "Folha",
+   "d": "2026-12-27",
+   "r": "A República Dominicana apreendeu, com apoio dos Estados Unidos , uma embarcação que transportava combustível para Cuba , informou, neste sábado (26), o Ministério da Indústria, em meio ao cerco que Washington impõe sobre a ilha. Leia mais (12/26/2026 - 22h47)"
+  },
+  {
+   "t": "Homem mata esposa e três filhos a facadas na Flórida",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/homem-mata-esposa-e-tres-filhos-a-facadas-na-florida.shtml",
    "f": "Folha",
    "d": "2026-12-26",
-   "r": "Fortes inundações e deslizamentos de terra mataram pelo menos 17 pessoas no Equador , informaram autoridades do governo nesta sexta-feira (25), após chuvas associadas ao fenômeno climático El Niño . Leia mais (12/26/2026 - 04h09)"
+   "r": "Três crianças pequenas e uma mulher foram encontradas mortas a facadas em um apartamento na manhã de sábado (26) em St. Petersburg, na Flórida , nos Estados Unidos , depois que um homem ligou para o 911, o número de emergência, para informar que havia matado a família, segundo a polícia . Leia mais (12/26/2026 - 20h15)"
   },
   {
-   "t": "Al Jazeera network banned from operating in Pakistan",
-   "l": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom."
-  },
-  {
-   "t": "Três anos depois, a vida nos lugares que se tornaram símbolos dos ataques do Hamas",
-   "l": "https://www1.folha.uol.com.br/colunas/redesocial/2026/12/tres-anos-depois-a-vida-nos-lugares-que-se-tornaram-simbolos-dos-ataques-do-hamas.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "\"Aqui era a grande pista de dança\", aponta Mazal Tazazo, 36, na direção de onde foi montado o palco principal do Festival Nova, perto do kibutz Re'im, no sul de Israel . \"Só havia árvores e areia. Tudo o que se vê agora - estrada, abrigo antiaéreo, memorial - veio depois.\" Leia mais (12/26/2026 - 04h00)"
-  },
-  {
-   "t": "Teocracia do Irã resiste à guerra, mas insatisfação com o regime dispara",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/teocracia-do-ira-resiste-a-guerra-mas-insatisfacao-com-o-regime-dispara.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "Quase um ano após os maiores protestos desde a instauração da República Islâmica em 1979, o regime do Irã vive uma situação paradoxal. A teocracia ganhou força política ao resistir aos ataques dos Estados Unidos e Israel ao longo de 2026, mas a insatisfação popular disparou. Leia mais (12/26/2026 - 04h00)"
-  },
-  {
-   "t": "Japan's defence minister admits failures over soldier's death",
-   "l": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
-  },
-  {
-   "t": "Rescuers search for survivors after deadly Ecuador landslides",
-   "l": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
-  },
-  {
-   "t": "Cockroaches, memes and cricket: What got India talking in 2026",
-   "l": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
-  },
-  {
-   "t": "Para prever a China em 2027, olhe para Li Qiang, possível sucessor de Xi",
-   "l": "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/para-prever-a-china-em-2027-olhe-para-li-qiang-possivel-sucessor-de-xi.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "Costumo encerrar o ciclo anual de colunas na Folha fazendo aquilo que todo manual de jornalismo aconselha evitar: um exercício de futurologia sobre a China . A desta semana foca nas questões domésticas, enquanto a da semana que vem se centrará em geopolítica. Para ambas, um nome deve ser central -o premiê Li Qiang. Leia mais (12/25/2026 - 23h00)"
-  },
-  {
-   "t": "Prefeito de Nova York cita judeus de Recife em plano de combate ao antissemitismo",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/prefeito-de-nova-york-cita-judeus-de-recife-em-plano-de-combate-ao-antissemitismo.shtml",
-   "f": "Folha",
-   "d": "2026-12-26",
-   "r": "Quase 400 anos após um grupo de judeus fugirem de Recife para a América do Norte, a prefeitura de Nova York resgatou essa jornada para anunciar o primeiro plano municipal de combate ao antissemitismo. Leia mais (12/25/2026 - 23h00)"
-  },
-  {
-   "t": "Love Is Blind South Africa fuels debate over paying bride prices",
-   "l": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-26",
-   "r": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned."
-  },
-  {
-   "t": "EUA e China conseguirão manter sua frágil trégua em 2027?",
-   "l": "https://www.dw.com/pt-br/eua-e-china-conseguirão-manter-sua-frágil-trégua-em-2027/a-80289696?maca=bra-rss-br-all-1030-rdf",
+   "t": "El Niño deixa rastro de destruição na América Latina",
+   "l": "https://www.dw.com/pt-br/el-niño-deixa-rastro-de-destruição-na-américa-latina/a-80299362?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
-   "d": "2026-12-25",
-   "r": "No controle do Congresso, democratas devem pressionar por mais apoio a Taiwan e restrições às exportações de chips. Capital político de Trump diminui, enquanto Xi consolida poder."
+   "d": "2026-12-26",
+   "r": "Fenômeno climático ainda nem atingiu seu pico e já deixou centenas de mortos e dezenas de milhares de desabrigados na região."
+  },
+  {
+   "t": "Em novo protesto em Israel, Netanyahu acusa Eisenkot de agir sob ordens de árabes",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/em-novo-protesto-em-israel-netanyahu-acusa-eisenkot-de-agir-sob-ordens-de-arabes.shtml",
+   "f": "Folha",
+   "d": "2026-12-26",
+   "r": "Apoiadores do ex-primeiro-ministro Binyamin Netanyahu voltaram às ruas de Tel Aviv neste sábado (26) em manifestações contra o novo governo do país, liderado por Gadi Eisenkot . Trata-se de mais um protesto convocado por Netanyahu após sua derrota nas eleições de Israel , no dia 10 de dezembro. Leia mais (12/26/2026 - 17h54)"
+  },
+  {
+   "t": "Criança é deportada com a mãe da Alemanha após drama em aeroporto",
+   "l": "https://www.dw.com/pt-br/criança-é-deportada-com-a-mãe-da-alemanha-após-drama-em-aeroporto/a-80298904?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-26",
+   "r": "Menina de quatro anos foi enviada com a mãe de volta para a Síria. Dupla ficou retida no aeroporto de Munique por semanas e teve pedido de reunião familiar com o pai, um refugiado sírio, negado."
+  },
+  {
+   "t": "Japão vive momento decisivo na luta pelo casamento gay",
+   "l": "https://www.dw.com/pt-br/japão-vive-momento-decisivo-na-luta-pelo-casamento-gay/a-80298515?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-26",
+   "r": "Com apoio de cerca de 70% da população, ativistas esperam que decisão da Suprema Corte em 2027 abra caminho para legalizar uniões entre pessoas do mesmo sexo."
   },
   {
    "t": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
@@ -683,13 +648,6 @@
    "f": "Agência Brasil",
    "d": "2026-12-25",
    "r": "Pelo menos 19 pessoas morreram e 12 ficaram feridas durante um tumulto na cidade de Calabar, no sul da Nigéria, nesta sexta-feira (25), quando uma multidão se reuniu após a divulgação de informações falsas sobre uma distribuição de arroz no Natal. O porta-voz da polícia do estado de Cross River, Sunday Akata, disse que os policiais visitaram hospitais para verificar o número de mortos, que incluiu 15 mulheres e quatro homens, sendo um deles menor de idade. Notícias relacionadas: EUA e China estendem trégua comercial por seis meses. Cuba fica em alerta em meio a rumores de ação militar dos EUA. Governo brasileiro repudia declarações dos EUA contra Cuba. A polícia informou que moradores relataram que havia circulado a informação sobre distribuição de arroz, o que levou um grande número de pessoas a se reunir na expectativa de receber alimentos. Mas Sunday Akata afirmou que não havia nenhuma distribuição de arroz ocorrendo, e que a polícia ainda não havia determinado o que provocou a confusão. O porta-voz informou que um senador que havia organizado distribuições semelhantes no dia de..."
-  },
-  {
-   "t": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-24",
-   "r": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao território cubano. “O governo brasileiro, tendo em vista os princípios constitucionais da não intervenção e da autodeterminação, repudia as recentes declarações de autoridades estadunidenses alusivas ao uso da força contra Cuba”, afirma o Itamaraty. Notícias relacionadas: Marco Rubio diz que mudança política em Cuba vai demorar. Em Cuba, Padilha discute proposta de vacina contra o câncer. Para o Brasil, os exercícios militares estadunidenses se somam ao bloqueio econômico “imposto ilegalmente” à ilha e representam mais uma ameaça à paz e à segurança na América Latina e no Caribe. “O governo brasileiro entende que toda e qualquer ação militar contra Cuba, ao arrepio do Direito Internacional, agravaria a tragédia humanitária provocada pelas medidas coercitivas unilaterais impostas ao país e que afligem o povo cubano”, acrescenta. “A escalada da..."
   }
  ],
  "europa": [
@@ -751,6 +709,13 @@
   }
  ],
  "xangai": [
+  {
+   "t": "Koreans Become Shanghai's Largest Group of Foreign Tourists",
+   "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDVtNGI4dnFwdHhhRnI0Q0txLVVLNDVHTDdsVmwwZ1VUUFc4Rlh4ajkwUzlMUzItelB3eTFsQWhHSW8xYlZQZDd3ckVZSTNkQ1d2SFI4NFc1S19rLXNPdVV6ZWFEOUktcUVQOE1jWHQzZGYyZUNuYjZuYjZNN2JnT3ZYRVFmUUZLQzdfSzZXM3ZQT01DOGN6bE9SdTNDMGs?oc=5",
+   "f": "Seoul Economic Daily",
+   "d": "2026-12-27",
+   "r": ""
+  },
   {
    "t": "Campus salon guides intl students to Shanghai multilingual service portal",
    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWxpWHpyRW4tZHU2Y3dFUm03U3hWQ2VJel96SFRRQzJBTDhGT3BheG8yR1RqX0UzSW8xNExPaXB2T21wX2Z3a2NNU25kVG14MWVNZkEtTHVuRUlMdEs0?oc=5",
