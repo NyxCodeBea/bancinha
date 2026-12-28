@@ -2,7 +2,7 @@
 // A chave fica no cofre (cofre.js): criptografada e ligada à conta. Nunca vai para o código.
 import { dia } from './estado.js';
 import * as cofre from './cofre.js';
-const KM = 'bancinha.gemini.modelos', KU = 'bancinha.gemini.uso';
+const KM = 'bancinha.gemini.modelos2', KU = 'bancinha.gemini.uso';
 const BASE = 'https://generativelanguage.googleapis.com/v1beta';
 export const LIMITE = 20;
 const ler = k => { try { return localStorage.getItem(k) || ''; } catch { return ''; } };
@@ -21,14 +21,15 @@ function explicar(s, m) {
   if (s === 429) return 'A parte grátis do Gemini acabou por agora. Não precisa pagar: tente de novo mais tarde.';
   return 'O Gemini não respondeu agora. Tente de novo em alguns minutos.';
 }
-async function pedir(chave, caminho, corpo) {
-  const c = new AbortController(), t = setTimeout(() => c.abort(), 70000), n = vez; let r; pedindo.add(c);
+async function pedir(chave, caminho, corpo, espera = 20000) {
+  const c = new AbortController(), t = setTimeout(() => c.abort(), espera), n = vez; let r; pedindo.add(c);
   const valer = v => { if (n !== vez) throw Object.assign(new Error('parou'), { status: -1 }); return v; };
   try { r = await fetch(BASE + caminho, { method: corpo ? 'POST' : 'GET', signal: c.signal, headers: { 'x-goog-api-key': chave, ...(corpo && { 'Content-Type': 'application/json' }) }, body: corpo && JSON.stringify(corpo) }); }
-  catch { valer(); throw Object.assign(new Error(navigator.onLine === false ? 'A IA precisa de internet.' : 'O Gemini demorou demais. Tente de novo.'), { status: 0 }); }
+  catch { valer(); clearTimeout(t); pedindo.delete(c); throw Object.assign(new Error(navigator.onLine === false ? 'A IA precisa de internet.' : 'O Gemini demorou demais. Tente de novo.'), { status: 0 }); }
+  let j; try { j = await r.json(); } catch { valer(); if (r.ok) throw Object.assign(new Error('O Gemini demorou demais. Tente de novo.'), { status: 0 }); }
   finally { clearTimeout(t); pedindo.delete(c); }
-  if (r.ok) return valer(await r.json());
-  const m = (await r.json().catch(() => ({}))).error?.message || ''; valer();
+  if (r.ok) return valer(j);
+  const m = j?.error?.message || ''; valer();
   throw Object.assign(new Error(explicar(r.status, m)), { status: r.status });
 }
 async function modelos(chave) {
@@ -36,7 +37,9 @@ async function modelos(chave) {
   const nomes = ((await pedir(chave, '/models?pageSize=200')).models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent')).map(m => m.name.replace('models/', ''));
   const v = n => Number((n.match(/gemini-(\d+(?:\.\d+)?)/) || [0, 0])[1]);
   const exatos = nomes.filter(n => /^gemini-[\d.]+-flash(-lite)?$/.test(n)).sort((a, b) => v(b) - v(a));
-  const lista = [...new Set(['gemini-flash-latest', 'gemini-flash-lite-latest'].filter(n => nomes.includes(n)).concat(exatos))].slice(0, 5);
+  // O Flash-Lite vem primeiro: responde em segundos e a parte grátis dele é bem maior. O Flash fica de reserva.
+  const tipo = l => ['gemini-flash' + (l ? '-lite' : '') + '-latest'].filter(n => nomes.includes(n)).concat(exatos.filter(n => n.endsWith('-lite') === l)).slice(0, 2);
+  const lista = [...tipo(true), ...tipo(false)];
   if (!lista.length) throw new Error('Sua chave não tem um modelo de texto liberado.');
   por(KM, JSON.stringify(lista)); return lista;
 }
@@ -44,25 +47,27 @@ export async function salvarChave(k) { k = k.trim(); if (k.length < 20 || /\s/.t
 
 // A dona do app não quer ler "a gente" nem "gente": o pedido avisa e, se escapar, a resposta é refeita uma vez.
 const REGRA = '\nRegra de escrita: nunca use a palavra "gente", nem "a gente". Escreva "nós", "pessoas" ou "todos", com o verbo certo.';
-async function gerar(sistema, conteudo, json) {
-  const r = await umaVez(sistema + REGRA, conteudo, json);
+async function gerar(sistema, conteudo, json, fim) {
+  const r = await umaVez(sistema + REGRA, conteudo, json, fim);
   if (!/\bgentes?\b/i.test(typeof r === 'string' ? r : JSON.stringify(r)) || !restam()) return r;
-  try { return await umaVez(sistema + REGRA + ' Sua resposta anterior usou essa palavra proibida. Refaça sem ela.', conteudo, json); } catch { return r; }
+  try { return await umaVez(sistema + REGRA + ' Sua resposta anterior usou essa palavra proibida. Refaça sem ela.', conteudo, json, fim); } catch { return r; }
 }
-async function umaVez(sistema, conteudo, json) {
+// fim: hora de desistir. Vale para todas as tentativas juntas, para a tela nunca ficar carregando sem parar.
+async function umaVez(sistema, conteudo, json, fim) {
   if (!restam()) throw new Error('Você já usou as 20 tentativas de hoje. Amanhã tem mais!');
   const chave = cofre.chave(); let falha;
   for (const m of await modelos(chave)) {
+    const resta = fim - Date.now(); if (resta < 5000) break;
     try {
-      const j = await pedir(chave, `/models/${m}:generateContent`, { systemInstruction: { parts: [{ text: sistema }] }, contents: [{ role: 'user', parts: [{ text: conteudo }] }], ...(json && { generationConfig: { responseMimeType: 'application/json' } }) });
+      const j = await pedir(chave, `/models/${m}:generateContent`, { systemInstruction: { parts: [{ text: sistema }] }, contents: [{ role: 'user', parts: [{ text: conteudo }] }], ...(json && { generationConfig: { responseMimeType: 'application/json' } }) }, Math.min(40000, resta));
       por(KU, JSON.stringify({ d: dia(), n: uso() + 1 }));
       const txt = (j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('').trim();
       if (txt && !json) return txt.replace(/\*\*|^#+ /gm, '');
       if (txt) { try { return JSON.parse(txt.replace(/^```(json)?|```$/g, '')); } catch {} }
       falha = new Error('Não veio uma resposta boa agora. Tente de novo.');
-    } catch (e) { falha = e; if (![0, 404, 429, 500, 503].includes(e.status)) break; if (e.status === 404) por(KM, ''); }
+    } catch (e) { falha = e; if (![0, 404, 429, 500, 502, 503, 504].includes(e.status)) break; if (e.status === 404) por(KM, ''); }
   }
-  throw falha;
+  throw falha || new Error('O Gemini demorou demais. Tente de novo.');
 }
 
 const JEITO = `Você é a Filó, uma pombinha carteira que entrega notícias para uma adulta brasileira. Explique como para uma criança de 5 anos, sem tratar a leitora como boba.
@@ -82,8 +87,9 @@ function conferir(r, itens, campos, molde, max) {
 }
 // Às vezes o Gemini manda menos cartinhas do que o pedido: nesse caso, pede de novo uma vez e fica com a lista maior.
 async function completar(pedido, itens, quantas, ler) {
-  let a = ler(await gerar(pedido, lista(itens), true));
-  if (a.length < quantas) { try { const b = ler(await gerar(pedido + `\nATENÇÃO: sua resposta anterior veio incompleta. A lista precisa ter ${quantas} objetos, todos com todos os campos.`, lista(itens), true)); if (b.length > a.length) a = b; } catch (e) { if (!a.length) throw e; } }
+  const fim = Date.now() + 90000;
+  let a = ler(await gerar(pedido, lista(itens), true, fim));
+  if (a.length < quantas) { try { const b = ler(await gerar(pedido + `\nATENÇÃO: sua resposta anterior veio incompleta. A lista precisa ter ${quantas} objetos, todos com todos os campos.`, lista(itens), true, fim)); if (b.length > a.length) a = b; } catch (e) { if (!a.length) throw e; } }
   if (!a.length) throw new Error('As cartinhas não vieram direito. Tente de novo.');
   return a;
 }

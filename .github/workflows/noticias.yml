@@ -1,7 +1,12 @@
 name: Notícias do dia
 on:
   schedule:
-    - cron: "17 8 * * *" # 5h17 em Brasília
+    # O GitHub costuma atrasar horas: três horários garantem as manchetes logo cedo (0h23, 2h47 e 5h11 em Brasília).
+    - cron: "23 3 * * *"
+    - cron: "47 5 * * *"
+    - cron: "11 8 * * *"
+  push:
+    paths: [".github/workflows/noticias.yml", "ferramentas/noticias.py"]
   workflow_dispatch:
 permissions:
   contents: write

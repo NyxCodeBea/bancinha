@@ -4,7 +4,7 @@ import * as ia from './ia.js';
 import * as cofre from './cofre.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.5.1';
+const VERSAO = '1.5.2';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -74,20 +74,24 @@ const lida = (s, i, d = edicao()) => (E().lidas[`${d}-${s}-${i}`] || 0) >= (E().
 const POUCO = { tec: 4, brasil: 2, mundo: 2 };
 const pronta = (s, d) => { const e = E().ed[d]?.[s]; return !!e && (e.itens.length >= POUCO[s] || (e.vezes || 0) >= 2); };
 async function buscar() {
-  try { const r = await fetch('noticias.json', { cache: 'no-cache' }); if (!r.ok) throw 0; banco = await r.json(); falhaBanco = ''; }
+  try { const r = await fetch('noticias.json', { cache: 'no-cache', signal: AbortSignal.timeout(12000) }); if (!r.ok) throw 0; banco = await r.json(); falhaBanco = ''; }
   catch { falhaBanco = 'Não consegui buscar as notícias. Confira a internet.'; }
 }
+let saidas = 0; // quantas vezes o app saiu da tela
 async function preparar(s, denovo) {
   if (fazendo[s] || vendo || !banco || !ia.temChave() || pronta(s, hoje()) || (erros[s] && !denovo)) return;
-  const d = hoje(), n = vez; fazendo[s] = true; erros[s] = ''; desenhar(false);
+  const d = hoje(), n = vez, s0 = saidas; fazendo[s] = true; erros[s] = ''; desenhar(false);
   try {
     if (!banco[s]?.length) throw new Error('Hoje não chegou notícia deste assunto.');
     const itens = await (s === 'tec' ? ia.tecnologia(banco.tec) : ia.politica(banco[s], s));
     if (n !== vez) return;
     const e = E().ed[d]?.[s], vezes = (e?.vezes || 0) + 1;
     if (!pronta(s, d)) { if (!e || itens.length > e.itens.length) (E().ed[d] ||= {})[s] = { ts: Date.now(), itens, vezes }; else e.vezes = vezes; salvar(); }
-  } catch (e) { if (n !== vez) return; erros[s] = e.message || 'Não deu certo agora. Tente de novo.'; }
-  fazendo[s] = false; desenhar(false);
+  } catch (e) {
+    if (n !== vez) return; erros[s] = e.message || 'Não deu certo agora. Tente de novo.';
+    if (s0 !== saidas && !document.hidden && !denovo) { fazendo[s] = false; return preparar(s, true); } // o celular cortou o pedido quando o app saiu da tela
+  }
+  fazendo[s] = false; if (!folha.innerHTML) desenhar(false);
 }
 const dataLonga = k => { const t = dataDe(k).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }).replace('-feira', ''); return t[0].toUpperCase() + t.slice(1); };
 const quando = () => vendo ? `Cartinhas de ${dataLonga(vendo).split(', ')[1]}` : banco && hoje() !== dia() ? `Cartinhas de ${dataLonga(hoje()).split(', ')[1]}` : dataLonga(dia());
@@ -102,7 +106,7 @@ const proteger = () => cofre.situacao() === 'solta' ? '<div class="palavra"><h3>
 // O que aparece quando ainda não há cartinhas: carregando, erro, falta da chave ou falta de internet.
 function espera(s) {
   if (falhaBanco && !banco) return `<div class="cartao centro"><div class="fmed">${filo}</div><p>${falhaBanco}</p><button class="btn" data-a="recarregar">Tentar de novo</button></div>`;
-  if (fazendo[s] || !banco) return `<div class="cartao centro" role="status"><div class="fmed voa">${filo}</div><h2>Separando as cartinhas</h2><p>A Filó está lendo os jornais e escrevendo tudo de um jeito fácil. Leva até um minutinho.</p></div>`;
+  if (fazendo[s] || !banco) return `<div class="cartao centro" role="status"><div class="fmed voa">${filo}</div><h2>Separando as cartinhas</h2><p>A Filó está lendo os jornais e escrevendo tudo de um jeito fácil. Leva até um minutinho.</p></div>${banco ? `<h2>Manchetes enquanto isso</h2>${cru(s)}` : ''}`;
   if (!ia.temChave()) return `<div class="cartao centro"><div class="fmed">${filo}</div>${FALTA[cofre.situacao()] || FALTA.vazia}</div><h2>Manchetes de hoje</h2>${cru(s)}`;
   return `<div class="cartao centro"><div class="fmed">${filo}</div><p>${esc(erros[s] || 'As cartinhas ainda não estão prontas.')}</p><button class="btn" data-a="tentar:${s}">Tentar de novo</button></div><h2>Manchetes de hoje</h2>${cru(s)}`;
 }
@@ -267,6 +271,12 @@ nuvem.aoSincronizar(mudou => {
   if (!nuvem.conta()) return entrada(nuvem.situacao()); // acesso venceu: trava, e ao entrar continua de onde parou
   const s = $('#sit'); if (s) s.textContent = nuvem.situacao();
   if (mudou && !folha.innerHTML && lendo === null) desenhar(false);
+});
+// Ao voltar para o app, o que falhou é tentado de novo sozinho.
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) { saidas++; return; }
+  if (!nuvem.conta() || !Object.values(erros).some(Boolean)) return;
+  for (const s in erros) erros[s] = ''; if (!folha.innerHTML) desenhar(false);
 });
 // Ao voltar para o app em outro dia, busca as notícias novas.
 document.addEventListener('visibilitychange', async () => { if (document.hidden || !nuvem.conta() || (banco && hoje() === dia())) return; const antes = banco?.em; await buscar(); if (nuvem.conta() && banco?.em !== antes && lendo === null && !folha.innerHTML) desenhar(false); });

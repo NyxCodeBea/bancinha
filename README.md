@@ -2,7 +2,7 @@
 
 App pessoal de notícias do dia, explicadas de um jeito fácil pela Filó, uma pombinha carteira.
 
-- `ferramentas/noticias.py` e `.github/workflows/noticias.yml`: todo dia, às 5h17, juntam manchetes em `noticias.json`, por setor (`tec`, `brasil`, `mundo`, `europa`, `xangai`).
+- `ferramentas/noticias.py` e `.github/workflows/noticias.yml`: todo dia, de madrugada (três horários, porque o GitHub atrasa), juntam manchetes em `noticias.json`, por setor (`tec`, `brasil`, `mundo`, `europa`, `xangai`).
 - `js/ia.js`: o Gemini escolhe e escreve as cartinhas. A chave fica no cofre, nunca neste repositório.
 - `js/cofre.js`: criptografa a chave no aparelho (AES-GCM 256, segredo nascido da senha por PBKDF2) antes de guardar na conta. A senha nunca é guardada.
 - `js/fichas.js`: programas de "Morar fora". Ao mudar uma regra, confira no site oficial e troque `CONFERIDO`.
