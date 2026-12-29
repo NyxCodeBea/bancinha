@@ -1,6 +1,41 @@
 {
- "em": "2026-12-29T11:23:01+00:00",
+ "em": "2026-12-29T14:00:16+00:00",
  "tec": [
+  {
+   "t": "PlayStation has been training AI on your personal data for months",
+   "l": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "f": "The Verge",
+   "d": "2026-12-29",
+   "r": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months, despite only informing users of the change last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]"
+  },
+  {
+   "t": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+   "l": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+   "f": "Ars Technica",
+   "d": "2026-12-29",
+   "r": "It's been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country's top health official. The year began with the US officially withdrawing from the World Health Organization. Although the Trump administration had..."
+  },
+  {
+   "t": "Claude’s office suite is a logical step toward workplace slopification",
+   "l": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "f": "The Verge",
+   "d": "2026-12-29",
+   "r": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
+  },
+  {
+   "t": "A guide to Congress’ big plans for Big Tech",
+   "l": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "f": "The Verge",
+   "d": "2026-12-29",
+   "r": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]"
+  },
+  {
+   "t": "Film Technica: Our top picks for the best films of 2026",
+   "l": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+   "f": "Ars Technica",
+   "d": "2026-12-29",
+   "r": "Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y. Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi,..."
+  },
   {
    "t": "Anthropic removes Claude feature that silently scanned your devices",
    "l": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -79,46 +114,11 @@
    "r": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved..."
   },
   {
-   "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-   "f": "The Verge",
-   "d": "2026-12-28",
-   "r": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]"
-  },
-  {
-   "t": "Big scientific publisher down for five days due to cybersecurity incident",
-   "l": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-   "f": "Ars Technica",
-   "d": "2026-12-28",
-   "r": "The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has..."
-  },
-  {
    "t": "Brain-Like Computing Is Coming to Consumers in 2027",
    "l": "https://spectrum.ieee.org/neuromorphic-gadgets",
    "f": "IEEE Spectrum",
    "d": "2026-12-28",
    "r": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most promising early applications are..."
-  },
-  {
-   "t": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-   "l": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-   "f": "Ars Technica",
-   "d": "2026-12-28",
-   "r": "A flock of pigeons pecks at grain scattered on the floor of a large room. The scene would look downright bucolic if each bird weren't wearing a cluster of reflective markers on its head and back, as if it were about to play a small, feathery version of Gollum in The Lord of the Rings . At some point, the shadow of an approaching raptor looms on a..."
-  },
-  {
-   "t": "I’m ready to hand my inbox over to AI",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-   "f": "The Verge",
-   "d": "2026-12-28",
-   "r": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]"
-  },
-  {
-   "t": "The year AI broke our faith in the written world",
-   "l": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-   "f": "The Verge",
-   "d": "2026-12-28",
-   "r": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large..."
   },
   {
    "t": "This invisible light could make indoor air safer",
@@ -200,11 +200,74 @@
  ],
  "brasil": [
   {
-   "t": "Filha de Fidel Castro vê “esperança” em ataque dos EUA à ditadura cubana",
-   "l": "https://www.gazetadopovo.com.br/republica/filha-de-fidel-castro-ve-esperanca-em-ataque-dos-eua-a-ditadura-cubana/",
+   "t": "Gilmar dá 15 dias para Tribunal de Contas do DF esclarecer pagamento de penduricalhos",
+   "l": "https://www.gazetadopovo.com.br/republica/gilmar-da-15-dias-para-tribunal-de-contas-do-df-esclarecer-pagamento-de-penduricalhos/",
    "f": "Gazeta do Povo",
    "d": "2026-12-29",
-   "r": "A filha de Fidel Castro rejeitou a tese de que o embargo dos EUA seja o único responsável pela crise em Cuba."
+   "r": "Gilmar Mendes quer saber se os penduricalhos pagos pelo TCDF respeitam o teto constitucional e se os beneficiários acumulam funções."
+  },
+  {
+   "t": "Vídeo: Ensaio geral para posse presidencial no Congresso teve direito a dublês",
+   "l": "https://www12.senado.leg.br/noticias/videos/2026/12/ensaio-geral-para-posse-presidencial-no-congresso-teve-direito-a-dubles",
+   "f": "Agência Senado",
+   "d": "2026-12-29",
+   "r": "O primeiro ensaio geral da posse presidencial aconteceu no Congresso Nacional, repassando todo o roteiro da cerimônia. Em dia de sol, o presidente e o vice-presidente eleitos, Lula e Geraldo Alckmin, serão recebidos na rampa pelos presidentes do Senado, Davi Alcolumbre (União-AP) e da Câmara, Hugo Motta (Republicanos-PB). Se chover, a entrada será pela chapelaria do Congresso Nacional. No plenário da Câmara, presidente e vice-presidente eleitos farão o juramento e assinarão o termo de posse. Após os discursos do presidente Lula e do presidente do Congresso, Davi Alcolumbre, a solenidade termina com as honrarias militares."
+  },
+  {
+   "t": "Áudio: Veículos do Legislativo preparam cobertura especial para a posse",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/veiculos-do-legislativo-preparam-cobertura-especial-para-a-posse",
+   "f": "Agência Senado",
+   "d": "2026-12-29",
+   "r": "A cerimônia da posse presidencial, em 5 de janeiro, começa às 9h30. Para mostrar cada etapa do evento, Rádio e TV Senado e Rádio e TV Câmara fazem transmissão conjunta das 8h às 13h30. A Agência Senado também participa da cobertura com fotos e reportagens especiais."
+  },
+  {
+   "t": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
+   "l": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
+   "f": "Agência Câmara",
+   "d": "2026-12-29",
+   "r": "Bruno Spada / Câmara dos Deputados Helder Salomão, relator da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 15 de dezembro, o Projeto de Lei 5342/23 que criminaliza a produção, a divulgação e a comercialização não autorizadas de imagens, vídeos e registros de nudez ou cunho sexual gerados por softwares de inteligência artificial (IA) – a prática conhecida como pornô fake ou deepfake pornográfico. A proposta foi aprovada conforme a versão apresentada pelo relator, deputado Helder Salomão (PT-ES), que reuniu em um único texto o projeto principal, de autoria do deputado Marcelo Álvaro Antônio (PL-MG), e os apensados . Leia a íntegra da versão aprovada Tipificação e penas O texto aprovado altera o Código Penal para criar o tipo penal autônomo de \"produção não autorizada, por meio de inteligência artificial, de conteúdo com cena de sexo, nudez ou pornografia\". A pena para esse crime será de reclusão de 2 a 6 anos e multa. Serão punidos quem produzir o material sem autorização da vítima e quem oferecer, vender, comprar,..."
+  },
+  {
+   "t": "Como a CBS vai impactar o cidadão em 2027?",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027",
+   "f": "Agência Senado",
+   "d": "2026-12-29",
+   "r": "Em 2027, o consumidor poderá notar que alguns itens encareceram, outros baratearam. Já certas mudanças nos preços ainda poderão passar despercebidas. Acontecimentos passageiros costumam interferir nos preços: uma guerra no exterior ou um ano de pouca chuva no campo, por exemplo. Contudo, a partir de 1º de março, a reorganização da economia será permanente e tem nome e sobrenome: reforma tributária. A data de início está sujeita a mudanças: o governo federal e setor produtivo fizeram acordo para adiar a reforma de janeiro para março, o que foi acatado pelo ministro do Supremo Tribunal Federal (STF) Dias Toffoli; no entanto, os demais ministros precisam analisar o acordo, que já está em vigor — veja mais adiante. Nesse ano, terá início a cobrança padrão da Contribuição sobre Bens e Serviços (CBS) de 10,4% para taxar o consumo dos cidadãos e das empresas. A alíquota será reduzida em itens importantes e haverá devolução para famílias pobres. A CBS vai substituir impostos federais que já cumprem essa função: o Imposto sobre Produtos Industrializados (IPI), o Programa de Integração Social..."
+  },
+  {
+   "t": "Áudio: Projetos aprovados pelo Senado ampliam proteção às mulheres",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/projetos-aprovados-pelo-senado-ampliam-protecao-as-mulheres",
+   "f": "Agência Senado",
+   "d": "2026-12-29",
+   "r": "O Senado aprovou projetos relevantes para a pauta do combate à violência de gênero em 2026, ano em que os poderes Executivo, Legislativo e Judiciário se uniram no Pacto Nacional Brasil contra o Feminicídio. Entre os destaques estão o PL 3880/2024, que inclui a violência vicária entre as formas de violência contra a mulher, transformado na Lei 15.384, de 2026, e o PL 896/2023, que inclui os crimes motivados por misoginia entre os punidos por discriminação ou preconceito. Também foram aprovados em 2026 o monitoramento eletrônico para agressores em casos de violência doméstica e o Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher. As duas propostas já se tornaram leis."
+  },
+  {
+   "t": "Governadores tomam posse em nova data em 2027; quatro são senadores",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/governadores-tomam-posse-em-nova-data-em-2027-quatro-sao-senadores",
+   "f": "Agência Senado",
+   "d": "2026-12-29",
+   "r": "Pela primeira vez, os governadores e vice-governadores dos 26 estados e do Distrito Federal tomarão posse em 6 de janeiro, cinco dias depois da data tradicional. Entre os eleitos que assumem o comando dos estados em 2027 estão quatro senadores. Cleitinho (Republicanos-MG), Sergio Moro (PL-PR) e Marcos Rogério (PL-RO) venceram a disputa no primeiro turno. Já Omar Aziz (PSD-AM) garantiu a vitória no segundo turno. A mudança foi estabelecida em 2021, pela Emenda Constitucional 111, que também transferiu a posse do presidente e do vice-presidente da República de 1º para 5 de janeiro. O objetivo foi evitar que as cerimônias coincidissem com o feriado de Ano-Novo e facilitar a participação dos governadores na posse presidencial. Apesar de aprovada em 2021, a alteração só passou a valer para os eleitos em 2026. Para garantir a transição, a emenda estendeu os mandatos dos governadores eleitos em 2022 até a posse dos sucessores. A data de posse dos senadores e deputados federais permanece em 1º de fevereiro. Mudanças no Senado Eleitos para o Senado em 2022, Cleitinho, Sergio Moro e Omar Aziz..."
+  },
+  {
+   "t": "Posse presidencial em 5 de janeiro concretiza mudança aprovada em 2021",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/posse-presidencial-em-5-de-janeiro-concretiza-mudanca-aprovada-em-2021",
+   "f": "Agência Senado",
+   "d": "2026-12-29",
+   "r": "Reeleito neste ano, o presidente Luiz Inácio Lula da Silva tomará posse em 5 de janeiro, ao lado do vice-presidente Geraldo Alckmin. Já os governadores e vice-governadores eleitos assumirão seus cargos no dia 6. Até 2023, o presidente, os governadores e seus vices tomavam posse em 1º de janeiro. As novas datas foram estabelecidas pela Emenda Constitucional 111. A mudança na Constituição A emenda foi aprovada pelo Congresso Nacional em 2021, a partir de uma proposta que tramitou inicialmente na Câmara dos Deputados, como PEC 125/2011, e depois no Senado, comoPEC 28/2021. A relatora da matéria no Senado foi Simone Tebet. Em seu parecer, a então senadora argumentou que a mudança facilita a presença de autoridades nas cerimônias de posse, evitando a coincidência com as festividades de Ano-Novo e as posses simultâneas do presidente e dos governadores. A proposta também estabelecia que as novas datas de posse seriam aplicadas a partir das eleições de 2026. O texto foi aprovado pelo Senado no dia 22 de setembro de 2021, sendo promulgado naquele mesmo mês. Discussões anteriores A alteração..."
+  },
+  {
+   "t": "Lula reforça papel de antagonista de Trump, e Brasil vai participar de reunião do Conselho de Segurança da ONU sobre ataque a Cuba",
+   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-reforca-papel-de-antagonista-de-trump-e-brasil-vai-participar-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-ataque-a-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba A crise entre Estados Unidos e Cuba tem servido para o presidente Lula reforçar seu papel de antagonista de Donald Trump na América Latina. E isso deve ficar ainda mais explícito com a participação do Brasil na reunião desta terça-feira (29) no Conselho de Segurança da Organização das Nações Unidas (ONU). O órgão..."
+  },
+  {
+   "t": "Frei Betto diz que Cuba tem direito a regime autoritário para se defender dos EUA",
+   "l": "https://www.gazetadopovo.com.br/republica/frei-betto-diz-que-cuba-tem-direito-a-regime-autoritario-para-se-defender-dos-eua/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-29",
+   "r": "Fundador do PT e expoente da Teologia da Libertação, Frei Betto atribui a crise econômica de Cuba às sanções dos EUA."
   },
   {
    "t": "Para 2027, vale a pena reavaliar os gostos e preferências",
@@ -319,13 +382,6 @@
    "r": "Saiba como são os gabinetes mais disputados do Congresso e por que as salas viram moeda de troca em Brasília. Leia na Gazeta do Povo."
   },
   {
-   "t": "Lula sobe o tom e cobra reação urgente da ONU sobre ataque dos EUA contra Cuba",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-sobe-o-tom-e-cobra-reacao-urgente-da-onu-sobre-ataque-dos-eua-contra-cuba/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-29",
-   "r": "Em carta ao Conselho de Segurança da ONU, Lula classifica como \"inaceitável\" a operação militar dos EUA contra Cuba."
-  },
-  {
    "t": "OAB diz apoiar 'toda medida contra decisões individuais' em resposta à proposta de Fachin",
    "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
    "f": "Folha",
@@ -386,7 +442,7 @@
    "l": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos",
    "f": "Agência Câmara",
    "d": "2026-12-28",
-   "r": "Thiago Cristino / Câmara dos Deputados Afonso Hamm, autor do projeto que deu origem à nova lei O vale-cultura já pode ser usado em eventos esportivos. É o que prevê a Lei 15.596/26 , promulgada na quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinco salários mínimos. Antes, o valor só podia ser usado na compra de produtos e serviços culturais. Com a publicação da nova lei, o vale também poderá ser usado em eventos esportivos. O Projeto de Lei 5979/19 , de autoria do deputado Afonso Hamm (PP-RS), deu origem à norma. A Comissão de Constituição e Justiça e de Cidadania aprovou o parecer sobre o projeto em setembro de 2019. A redação final foi aprovada em outubro do mesmo ano. Na justificativa, o autor afirmou: “O esporte é uma das formas de expressão cultural.” A proposta foi aprovada pelo Senado em julho de 2024 e vetada em seguida. O Executivo argumentou que a medida prejudicaria o cumprimento dos objetivos constitucionais referentes ao acesso e à valorização da cultura. Em 17 de dezembro, senadores..."
+   "r": "Thiago Cristino / Câmara dos Deputados Afonso Hamm, autor do projeto que deu origem à nova lei O vale-cultura já pode ser usado em eventos esportivos. É o que prevê a Lei 15.596/26 , promulgada na quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinco salários mínimos. Antes, o valor só podia ser usado na compra de produtos e serviços culturais. Com a publicação da nova lei, o vale também poderá ser usado em eventos esportivos. O Projeto de Lei 5979/19 , de autoria do deputado Afonso Hamm (PP-RS), deu origem à norma. A Comissão de Constituição e Justiça e de Cidadania aprovou o parecer sobre o projeto em setembro de 2019. A redação final foi aprovada em outubro do mesmo ano. Na justificativa, o autor afirmou: “O esporte é uma das formas de expressão cultural.” A proposta foi aprovada pelo Senado em julho de 2024 e vetada em seguida. O Executivo argumentou que a medida prejudicaria o cumprimento dos objetivos constitucionais referentes ao acesso e à valorização da cultura. Em 17 de dezembro de 2026,..."
   },
   {
    "t": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
@@ -410,34 +466,6 @@
    "r": "Chico Valdiner/Governo de Mato Grosso A norma alterou a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares A idade máxima para concorrer a uma vaga nas polícias militares e nos corpos de bombeiros militares dos estados e do Distrito Federal será de 35 anos. No caso dos oficiais médicos, de saúde ou de outras especialidades, o limite será de 40 anos. A Lei 15.598/26 , que estabelece esses limites, foi promulgada e publicada em edição extra do Diário Oficial da União de quarta-feira (23). A norma alterou a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares. Antes, os estados definiam os limites de idade para ingresso nessas corporações, geralmente entre 25 e 35 anos. Com a nova lei, valerá a idade do candidato na data de publicação do edital do concurso público, e não na data de inscrição. Veto A norma teve origem no Projeto de Lei 1469/20, do deputado Guilherme Derrite (PP-SP). \"Nos dias atuais, a lei orgânica revela-se totalmente anacrônica e, em última análise, inconstitucional”, defendeu Derrite na justificativa da..."
   },
   {
-   "t": "Presidente da CRE prega diálogo após ataque dos EUA a Cuba",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "Diante do ataque aéreo dos Estados Unidos a Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informações. Ele disse que há espaço para a diplomacia parlamentar contribuir para a defesa da paz e da estabilidade regional. — Pretendo recorrer aos canais de diálogo que estabelecemos durante nossa missão do Tarifaço em Washington, especialmente com o senador Chris Coons, futuro presidente da comissão de relações exteriores do Senado americano — disse Nelsinho Trad. O senador disse que buscará entender como o Congresso dos EUA atuará diante da nova crise, quais as perspectivas de contenção do conflito e os possíveis efeitos para os países da América Latina. Outros senadores reagiram pelas redes sociais. O senador Randolfe Rodrigues (PT-AP) classificou como “covardia” o ataque a Cuba e disse que o direito internacional foi “ofendido e rasgado” pelo presidente norte-americano, Donald Trump. O senador lembrou que Cuba sempre foi..."
-  },
-  {
-   "t": "Áudio: CCT analisa projeto de combate à violência digital contra mulheres",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "Aguarda votação na Comissão de Ciência e Tecnologia do Senado (CCT) um projeto de lei que tem o objetivo de combater a violência contra meninas e mulheres na internet (PL 2/2026). Ouça o áudio."
-  },
-  {
-   "t": "Vale-cultura já pode ser usado em eventos esportivos",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "O uso do vale-cultura em eventos esportivos já está valendo. É o que determina a Lei 15.596, de 2026, promulgada na última quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinco salários mínimos. Antes, o valor só poderia ser usado na compra de produtos e serviços culturais. Com a publicação da nova lei, também será possível usar o vale para eventos esportivos. O PL 5.979/2019, que originou a norma, foi aprovado pelo Senado em julho de 2024 e vetado em seguida. O Executivo argumentou que a medida prejudicaria o cumprimento dos objetivos constitucionais referentes ao acesso e à valorização da cultura. No dia 17 de dezembro, em sessão do Congresso, senadores e deputados derrubaram o veto, retomando a mudança prevista no projeto. Como funciona O vale-cultura é um benefício facultativo pago pelas empresas. O valor é depositado mensalmente em cartão magnético do trabalhador para aquisição de produtos e serviços culturais (e agora também esportivos). O benefício é cumulativo e não tem prazo de validade...."
-  },
-  {
-   "t": "Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica",
-   "l": "https://www.camara.leg.br/noticias/1332856-hugo-motta-condena-ataques-dos-estados-unidos-contra-cuba-e-defende-solucao-pacifica",
-   "f": "Agência Câmara",
-   "d": "2026-12-28",
-   "r": "Kayo Magalhães / Câmara dos Deputados O presidente da Câmara, Hugo Motta O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), condenou, em nota, os ataques militares dos Estados Unidos contra Cuba. Ele afirmou que as ações são injustificadas, contrariam tratados internacionais e ferem os princípios da Carta das Nações Unidas para a preservação da paz. Motta disse que a Câmara reafirma seu compromisso com o direito internacional, a soberania das nações e a autodeterminação dos povos. Segundo ele, a América Latina e o Caribe devem permanecer uma zona de paz, com controvérsias resolvidas pelo diálogo. O presidente da Câmara também manifestou confiança na atuação da diplomacia brasileira para ajudar a encerrar as hostilidades e construir uma solução pacífica."
-  },
-  {
    "t": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim",
    "l": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml",
    "f": "G1",
@@ -445,48 +473,132 @@
    "r": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba O assessor especial da Presidência para assuntos internacionais, Celso Amorim, disse que o presidente Luiz Inácio Lula da Silva (PT) planeja divulgar uma carta aberta aos membros do Conselho de Segurança das Nações Unidas (ONU) após o ataque militar dos Estados Unidos contra Cuba. A informação foi dada em..."
   },
   {
-   "t": "Áudio: Projeto cria campanha de conscientização sobre alergias alimentares",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-cria-campanha-de-conscientizacao-sobre-alergias-alimentares",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "Está pronto para votação no Plenário do Senado o projeto de lei que cria a Campanha de Conscientização sobre Alergias Alimentares, a ser realizada anualmente no mês de maio. O projeto (PL 6.045/2023) recebeu parecer favorável da senadora Mara Gabrilli (PSD-SP). Ouça o áudio."
-  },
-  {
    "t": "'É patético', diz Guga Chacra sobre justificativa de Trump para atacar Cuba",
    "l": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/patetico-esse-argumento-diz-guga-chacra-sobre-justificativa-de-trump-para-atacar-cuba.ghtml",
    "f": "G1",
    "d": "2026-12-28",
    "r": "Guga Chacra: 'Absolutamente ninguém acredita que Cuba oferecesse ameaça aos EUA' O argumento do presidente dos Estados Unidos, Donald Trump, de que Cuba representa uma ameaça militar ao país não se sustenta, avalia o comentarista de política internacional da GloboNews Guga Chacra. Em análise no Estúdio i, desta segunda-feira (28), Chacra afirmou que Cuba não tem capacidade militar nem intenção de..."
-  },
-  {
-   "t": "Salário mínimo será de R$ 1.743 em 2027",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "A partir de 1º de janeiro de 2027, o salário mínimo será de R$ 1.743,00. O decreto com o novo valor foi publicado em edição extra do Diário oficial da União, na quarta-feira (23). O valor corresponde a 7,53% de aumento em relação ao salário mínimo atual, de R$ 1.621,00. Além de beneficiar trabalhadores com carteira assinada, o aumento alcança aposentadorias, pensões e auxílios do INSS. As projeções para 2026 mostram uma inflação em torno de 5%."
-  },
-  {
-   "t": "Ataque dos EUA a Cuba: Itamaraty diz que não há registros de brasileiros feridos e que embaixada em Havana funciona normalmente",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-embaixada-do-brasil-em-havana-diz-nao-haver-registros-de-brasileiros-feridos.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "O Ministério das Relações Exteriores informou nesta segunda-feira (28) que não há registros de cidadãos brasileiros atingidos pelo ataque militar realizado pelos Estados Unidos contra alvos em Havana, capital de Cuba. À GloboNews, o Itamaraty disse ainda que a representação diplomática do país na ilha caribenha não sofreu impactos em sua rotina e funciona normalmente. Segundo o embaixador..."
-  },
-  {
-   "t": "Áudio: Votação de recursos da segurança pública para guardas municipais fica para 2027",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/votacao-de-recursos-da-seguranca-publica-para-guardas-municipais-fica-para-2027",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "A Comissão de Segurança Pública (CSP) adiou a votação de dois projetos de lei que buscam destinar parte dos recursos do Fundo Nacional de Segurança Pública para a criação ou reestruturação de guardas municipais (PL 2.380/2025 e PL 2.413/2025). O texto que engloba as propostas deve ser votado em 2027 e determina que a verba será voltada ao policiamento comunitário, à mediação de conflitos, à justiça restaurativa e à cultura da paz."
   }
  ],
  "mundo": [
+  {
+   "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "l": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "One survivor was recovered after the plane came down on Monday, authorities say."
+  },
+  {
+   "t": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-29",
+   "r": "O Conselho de Segurança da Organização das Nações Unidas se reunirá nesta terça-feira (29), às 12h (horário de Brasília), após o ataque militar dos Estados Unidos a Cuba . A representação cubana na ONU solicitou a reunião de emergência em uma carta em que descreve o ataque como uma violação do direito internacional e da Carta da ONU. O país pede ao Conselho de Segurança que aja “com estrita observância ao seu mandato e determinação diante da atual situação em Cuba”. Após o pedido de Cuba, China e da Rússia, que têm assento permanente no Conselho, solicitaram a reunião. Notícias relacionadas: Em carta conjunta, Brasil, Canadá e México defendem soberania cubana. Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba. Oposição quer restringir poder de guerra de Trump após agressão a Cuba. Também contam com assento no Conselho os Estados Unidos, a França e o Reino Unido. Como membros não-permanentes participam o Bahein, a Colômbia, a República Democrática do Congo, a Dinamarca, a Grécia, a Letônia, o Paquistão e o Panamá, além da Libéria, que preside o órgão durante o mês de..."
+  },
+  {
+   "t": "Milhares protestam na Europa contra ataque dos EUA a Cuba",
+   "l": "https://www.dw.com/pt-br/milhares-protestam-na-europa-contra-ataque-dos-eua-a-cuba/a-80313522?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-29",
+   "r": "Manifestantes entoaram palavras de ordem de apoio a Cuba. Muitas manifestações foram realizadas perto de embaixadas dos EUA."
+  },
+  {
+   "t": "Ataque a Cuba ameaça todos, diz Assembleia Internacional dos Povos",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ataque-cuba-ameaca-todos-diz-assembleia-internacional-dos-povos",
+   "f": "Agência Brasil",
+   "d": "2026-12-29",
+   "r": "A Assembleia Internacional dos Povos (AIP) condenou “veementemente” os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana, na madrugada da última segunda-feira (28) . Em nota, a entidade avaliou que Cuba “não ameaça ninguém” e que os Estados Unidos “têm sitiado a ilha, patrocinado sabotagens contra ela e anunciado abertamente sua intenção de derrubar seu governo”. Notícias relacionadas: Em carta conjunta, Brasil, Canadá e México defendem soberania cubana. Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba. Militante do MST conta como está Havana após ataque dos EUA. “O bombardeio viola a Carta das Nações Unidas e o direito de Cuba à autodeterminação. Seu objetivo é punir um povo que tem insistido em decidir seu próprio futuro a noventa milhas do Estado mais fortemente armado do mundo, e alertar outros países a não seguirem esse exemplo”, ressaltou o documento. >> Siga o canal da Agência Brasil no WhatsApp Para a AIP, o ataque militar a Cuba representa uma ameaça a todos os povos. “O mesmo governo que..."
+  },
+  {
+   "t": "Cuba aposta na 'Guerra de Todo o Povo' contra uma invasão dos EUA",
+   "l": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/29/cuba-aposta-na-guerra-de-todo-o-povo-contra-invasao-eua.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Entenda os três pilares que sustentam o poder em Cuba Na véspera do Natal, quando esquentavam as tensões com os EUA, Miguel Díaz-Canel advertiu que Cuba se tornaria um \"inferno na Terra\" para qualquer invasor. Após o ataque americano a uma instalação militar e um estaleiro naval, na madrugada de segunda-feira (28), no porto de Havana, o presidente liderou uma marcha de milhares de pessoas e..."
+  },
+  {
+   "t": "Bloqueio de combustível, aumento das sanções, indiciamento: como Trump asfixiou Cuba antes de atacar a ilha",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/bloqueio-de-combustivel-aumento-das-sancoes-como-trump-asfixiou-cuba-antes-de-atacar-a-ilha.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Câmera de segurança flagra momento do bombardeio dos EUA em Cuba O ataque militar dos Estados Unidos contra Cuba, realizado na segunda-feira (28), ocorreu após quase um ano de pressão do presidente americano, Donald Trump, sobre o governo da ilha. Desde janeiro, Washington intensificou as sanções econômicas, restringiu o fornecimento de petróleo ao país e ampliou a presença militar no Caribe,..."
+  },
+  {
+   "t": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
+   "f": "Agência Brasil",
+   "d": "2026-12-29",
+   "r": "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram “profunda preocupação” com a situação em Cuba após ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana na madrugada dessa segunda-feira (28). No comunicado, os ministérios das Relações Exteriores dos três países reafirmaram a importância de que todos os Estados cumpram as obrigações previstas na Carta das Nações Unidas, inclusive a de se absterem da ameaça ou do uso da força contra a integridade territorial de qualquer nação. Notícias relacionadas: Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba. Militante do MST conta como está Havana após ataque dos EUA. Cubanos fazem ato em Havana contra ataques dos Estados Unidos. “Nesse espírito, ressaltamos a importância do pleno respeito à soberania, à integridade territorial e à autodeterminação de Cuba”, citou o documento. Na carta, Brasil, Canadá e México fizeram um apelo à moderação, à redução das tensões e à abstenção de novas ações militares no país caribenho , de modo a favorecer e dar espaço para a..."
+  },
+  {
+   "t": "Imagens de satélite mostram estragos de ataque dos EUA em Cuba; veja ANTES E DEPOIS",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/imagens-satelite-estragos-ataque-eua-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Imagem de satélite mostra antes e depois de ataque aéreo dos EUA no porto de Havana, em Cuba, em dezembro de 2026. Pléiades Neo Airbus DS 2026/Handout via REUTERS Imagens de satélite divulgadas por agências de notícias internacionais nesta terça-feira (29) mostram o estrago causado pelo ataque aéreo dos Estados Unidos no porto de Havana, em Cuba, ocorrido na segunda-feira. ✅ Siga o canal de..."
+  },
+  {
+   "t": "Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "A Mongólia entronizou nesta terça-feira (29) um menino de 11 anos como o mais alto líder espiritual budista do país, em uma cerimônia de grande importância histórica e que envolve sensibilidades diplomáticas com a China . Leia mais (12/29/2026 - 09h15)"
+  },
+  {
+   "t": "Ataque dos EUA a Cuba testa disposição da China de manter apoio econômico à ilha",
+   "l": "https://www1.folha.uol.com.br/mercado/2026/12/ataque-dos-eua-a-cuba-testam-disposicao-da-china-de-manter-apoio-economico-a-ilha.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "A economia de Cuba foi debilitada por décadas de sanções dos Estados Unidos e por um embargo recente ao petróleo, mas um país ajudou a amortecer o impacto: a China . Leia mais (12/29/2026 - 09h15)"
+  },
+  {
+   "t": "Líder opositor é detido em Cuba após ataque dos EUA, diz organização",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/lider-opositor-detido-em-cuba-apos-ataques-dos-estados-unidos.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Manuel Cuesta Morua, líder opositor cubano e integrante do Conselho para a Transição Democrática em Cuba (CTDC). Foto de agosto de 2026. Yamil Lage/AFP O opositor cubano Manuel Cuesta, conhecido por sua forte liderança na dissidência da ilha, foi detido na segunda-feira (28) em Havana, pouco depois do ataque dos Estados Unidos contra instalações militares, denunciou nesta terça-feira (29) a..."
+  },
+  {
+   "t": "Equipes buscam sobreviventes após desabamento de prédio na Alemanha",
+   "l": "https://www.dw.com/pt-br/equipes-buscam-sobreviventes-após-desabamento-de-prédio-na-alemanha/a-80312984?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-29",
+   "r": "Duas pessoas morreram após explosão e desabamento de prédio residencial em Leverkusen. Bombeiros correm contra o tempo para localizar seis desaparecidos. Presença de amianto nos destroços dificulta operação."
+  },
+  {
+   "t": "Militante do MST conta como está Havana após ataque dos EUA",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/militante-do-mst-conta-como-esta-havana-apos-ataque-dos-eua",
+   "f": "Agência Brasil",
+   "d": "2026-12-29",
+   "r": "Militante do Movimento dos Trabalhadores Rurais Sem Terra (MST) , a brasileira Eró Silva vive em Havana há seis meses, onde atua politicamente em um grupo de colaboração e solidariedade do movimento social brasileiro com Cuba . Ela conversou com a Agência Brasil menos de 24 horas depois do ataque dos Estados Unidos ao país caribenho . No momento do ataque, na madrugada dessa segunda-feira (28), Eró estava em casa, no bairro de Vedado, em Havana, e conta ter ouvido uma explosão de forma distante. Notícias relacionadas: Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba. Líderes mundiais condenam ataques dos EUA contra Cuba. Trump diz que Cuba é ameaça e promete devastação caso haja retaliação. O Brasil e outros países condenaram a ofensiva. O governo brasileiro classificou os ataques de “flagrante violação do direito internacional e da Carta das Nações Unidas”. Eró Silva vive em Havana há seis meses e diz que população busca normalidade. Foto: Eró Silva/ Arquivo Pessoal Na entrevista a seguir, ela descreve um clima de indignação entre os moradores, critica as..."
+  },
+  {
+   "t": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
+   "l": "https://www.dw.com/pt-br/putin-admite-que-míssil-russo-entrou-no-espaço-aéreo-finlandês/a-80312846?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-29",
+   "r": "Presidente da Rússia afirma que incidente não foi intencional e que havia dado ordem para abater míssil. Líder finlandês diz que Putin pediu desculpas pelo ocorrido."
+  },
+  {
+   "t": "Chanceler da China condena ataque a Cuba, mas reafirma estabilidade com os EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/chanceler-da-china-condena-ataque-a-cuba-mas-reafirma-estabilidade-com-os-eua.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "O chanceler da China , Wang Yi, tornou-se nesta terça-feira (29) a mais alta autoridade do país a condenar os ataques americanos contra Cuba , realizados na madrugada de segunda (28). Ao mesmo tempo, o diplomata reafirmou a estabilidade das relações entre seu país e os Estados Unidos , indicando que o apoio chinês ao aliado na América Latina será limitado. Leia mais (12/29/2026 - 08h30)"
+  },
   {
    "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
    "l": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
    "d": "2026-12-29",
    "r": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
+  },
+  {
+   "t": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "l": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift."
   },
   {
    "t": "Brasil, México e Canadá pedem moderação após ataque dos EUA a Cuba",
@@ -517,46 +629,11 @@
    "r": "Câmera de segurança flagra momento do bombardeio dos EUA em Cuba Imagens de câmeras de segurança de uma academia nas proximidades do Porto de Havana flagraram o momento do ataque militar dos Estados Unidos contra Cuba na madrugada de na segunda-feira (28). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O vídeo mostra diversos clarões e é possível ouvir o barulho de várias explosões...."
   },
   {
-   "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "l": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-29",
-   "r": "One survivor was recovered after the plane came down on Monday, authorities say."
-  },
-  {
-   "t": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/como-russia-e-china-podem-se-beneficiar-de-ataque-dos-eua-a-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Ataque a Cuba teve interesses estratégicos, políticos e econômicos, dizem especialistas A ofensiva militar contra Cuba — que teve, segundo o governo Trump, o objetivo de neutralizar um suposto programa cubano de drones e mísseis que representaria uma ameaça à segurança nacional dos Estados Unidos — pode acabar favorecendo os interesses geopolíticos de Rússia e China, mesmo que as duas potências..."
-  },
-  {
-   "t": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia; VÍDEO",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/menino-de-11-anos-novo-lider-espiritual-mongolia.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia A Mongólia reconheceu nesta terça-feira (29) um menino de 11 anos como novo líder espiritual do país, identificando-o como a 10ª reencarnação de uma figura conhecida como Jebtsundamba Khutuktu, ou Bogd Gegeen, em um ritual secular que pode provocar tensões com a China. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp..."
-  },
-  {
    "t": "Conselho de Segurança fará reunião de emergência sobre Cuba",
    "l": "https://www.dw.com/pt-br/conselho-de-segurança-fará-reunião-de-emergência-sobre-cuba/live-80303215?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-29",
    "r": "China e Rússia, dois membros permanentes do Conselho, solicitaram a reunião devido ao \"uso ilegal da força pelos EUA contra Cuba\"."
-  },
-  {
-   "t": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/o-que-o-inedito-ataque-direto-dos-eua-a-cuba-representa-para-o-brasil-e-a-america-latina.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Departamento de Estado divulga alertas para embaixadas americanas por causa de protestos contra ataque a Cuba nos próximos dias Ao anunciar, nesta segunda-feira (28), que os Estados Unidos lançaram um ataque militar contra Cuba, o presidente Donald Trump deu um passo que seus antecessores na Casa Branca evitaram por quase sete décadas. Acompanhe ao vivo a cobertura dos ataques dos EUA em Cuba Nas..."
-  },
-  {
-   "t": "Trump pode atacar Cuba sem autorização do Congresso? Entenda o que diz a lei nos EUA",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-pode-atacar-cuba-sem-autorizacao-do-congresso-entenda-o-que-diz-a-lei-nos-eua.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Ataque à Cuba: parlamentares democratas e republicanos se uniram em críticas a Trump De acordo com a separação de Poderes prevista na Constituição dos EUA, é o Congresso — e não a Casa Branca — que tem o poder de declarar guerra contra uma força inimiga. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Isso não parece ser um problema, contudo, para o presidente dos EUA, Donald Trump,..."
   },
   {
    "t": "O que esperar da agenda cultural de 2027 na Europa",
@@ -578,13 +655,6 @@
    "f": "Folha",
    "d": "2026-12-29",
    "r": "Cuba tem direito de ter um governo autoritário. A afirmação é de Frei Betto , frade dominicano e escritor que há 46 anos mantém uma relação estreita com a ilha. Ele defende que o regime de partido único, ainda que problemático, é justificável diante do bloqueio econômico permanente imposto pelos Estados Unidos . Leia mais (12/29/2026 - 04h00)"
-  },
-  {
-   "t": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Drone russo atinge a Ucrânia; três pessoas morreram Reuters Bombardeios russos mataram sete pessoas na Ucrânia e deixaram a capital, Kiev, sem energia elétrica, disseram representantes locais nesta segunda-feira (28). Autoridades ucranianas disseram também que Moscou está preparando um grande ataque com mísseis antes que o segundo de três cessar-fogos temporários durante o período de festas entre..."
   },
   {
    "t": "Why has the US struck Cuba and what do we know so far?",
@@ -620,27 +690,6 @@
    "f": "Folha",
    "d": "2026-12-29",
    "r": "Em março de 1990, Lula (PT) e sua mulher, Marisa Letícia, receberam Fidel Castro para almoçar em São Bernardo do Campo (SP). Uma reportagem publicada pela Folha no dia seguinte relata que o líder cubano elogiou o frango com polenta servido. Do lado de fora, uma pequena multidão. Alguém protestou jogando dois ovos contra a casa, e muito mais gente aplaudiu quando os dois políticos saíram à sacada...."
-  },
-  {
-   "t": "Memórias de Sonia Gandhi aproximam drama familiar e história política da Índia",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/memorias-de-sonia-gandhi-aproximam-drama-familiar-e-historia-politica-da-india.shtml",
-   "f": "Folha",
-   "d": "2026-12-29",
-   "r": "Em 1965, Sonia Maino tinha 19 anos e estudava inglês em Cambridge quando conheceu Rajiv Gandhi, um jovem indiano de família influente. Apaixonaram-se, casaram-se três anos depois e foram viver em Nova Déli . Para ela, significava deixar a Itália , aprender uma nova língua, adaptar-se a costumes desconhecidos e construir uma vida longe de casa. Leia mais (12/28/2026 - 23h00)"
-  },
-  {
-   "t": "Documentário da Folha mostra Cuba em crise por falta de comida, água e luz; assista",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/documentario-da-folha-mostra-cuba-em-crise-por-falta-de-comida-agua-e-luz-assista.shtml",
-   "f": "Folha",
-   "d": "2026-12-29",
-   "r": "Organismos internacionais alertam que Cuba está se transformando em uma Gaza silenciosa . Um país sob um ataque feroz e implacável da maior potência do mundo, os Estados Unidos , onde as bombas explodem na forma de falta de energia, água, remédios, comida e esperança. Leia mais (12/28/2026 - 23h00)"
-  },
-  {
-   "t": "Saiba quem são os nomes mais influentes do regime de Cuba",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/saiba-quem-sao-os-nomes-mais-influentes-do-regime-de-cuba.shtml",
-   "f": "Folha",
-   "d": "2026-12-29",
-   "r": "O bombardeio dos Estados Unidos a Cuba nesta segunda-feira (28) foi ápice de uma escalada que, ao longo de 2026, incluiu o bloqueio ao fornecimento de petróleo e o indiciamento, pelo presidente americano Donald Trump , do ex-líder cubano Raúl Castro , que segue um dos mais importantes símbolos da revolução na ilha. Leia mais (12/28/2026 - 23h00)"
   },
   {
    "t": "Democrats push war powers measure after Trump's strikes on Cuba",
@@ -692,13 +741,6 @@
    "r": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28), para que a Organização das Nações Unidas (ONU) e os países mais influentes do mundo atuem para deter a guerra do presidente dos Estados Unidos (EUA), Donald Trump, contra Cuba. “A comunidade internacional tem o dever de pôr fim a esse crime contra Cuba”, disse o diplomata, destacando a importância do Brics e do Conselho de Segurança da ONU para barrar uma guerra no Caribe. Notícias relacionadas: Cubanos fazem ato em Havana contra ataques dos Estados Unidos. Oposição quer restringir poder de guerra de Trump após agressão a Cuba. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. “A comunidade internacional, em especial os países do Brics, do Conselho de Segurança e outros muito influentes, pode desempenhar um papel fundamental em deter os planos de guerra contra Cuba”, afirmou Víctor Palomo. >> Siga o canal da Agência Brasil no WhatsApp Em coletiva de imprensa, em Brasília, o diplomata cubano chamou a justificativa dos EUA de que Cuba seria uma ameaça à segurança dos..."
   },
   {
-   "t": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "Milhares de cubanos se reuniram na noite desta segunda-feira (28) na praça da Dignidade, em Havana, em protesto contra os ataques dos Estados Unidos à ilha. Durante o ato, grupos de trabalhadores, estudantes e aposentados levantaram a bandeira do país e cartazes com frases como “Aqui ninguém se rende”. E caminharam em direção à embaixada dos Estados Unidos na capital cubana. Segundo o Canal Latino-americano e Caribenho (Telesur), também houve manifestações em cidades do interior do país. Notícias relacionadas: Oposição quer restringir poder de guerra de Trump após agressão a Cuba. Cubanos tentam manter rotina após ataque dos Estados Unidos. Cuba rompe relações diplomáticas com os EUA e pede ação da ONU. Falando aos manifestantes da tribuna antiimperialista José Martí, em Havana, o presidente cubano Diáz-Canel acusou os Estados Unidos de violarem o direito internacional e negou que tivesse tentado negociar com Washington após os ataques. >> Siga o canal da Agência Brasil no WhatsApp “Não entramos em diálogo sob pressão, coação ou intimidação”, disse. Díaz-Canel também afirmou que..."
-  },
-  {
    "t": "Número de palestinos mortos na Faixa de Gaza cruza marca de 75 mil",
    "l": "https://www.dw.com/pt-br/número-de-palestinos-mortos-na-faixa-de-gaza-cruza-marca-de-75-mil/a-80311021?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
@@ -706,63 +748,28 @@
    "r": "Marca foi atingida após a confirmação da morte de um profissional de saúde palestino. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, 1.849 palestinos foram mortos por Israel desde entrada em vigor de cessar-fogo"
   },
   {
-   "t": "Oposição quer restringir poder de guerra de Trump após agressão a Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "A oposição nos Estados Unidos (EUA) promete apresentar resolução no Congresso do país para restringir os poderes de guerra do presidente Donald Trump após a agressão militar contra Cuba realizada na madrugada desta segunda-feira (28). Lideranças democratas criticaram a ação dizendo que o presidente Trump não apresentou motivos que justifiquem uma agressão militar à ilha caribenha. Notícias relacionadas: Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba. Trump diz que Cuba é ameaça e promete devastação caso haja retaliação. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. O líder democrata no Senado, Chuck Schumer, prometeu ações contra o governo a partir do dia 3 de janeiro, quando os parlamentares eleitos em novembro deste ano assumem o Congresso norte-americano. >> Siga o canal da Agência Brasil no WhatsApp “Os senadores democratas vão apresentar imediatamente uma resolução sobre os poderes de guerra determinando que Trump remova nossas forças de hostilidades contra Cuba. E vamos obrigar Rubio, Hegseth e outros integrantes do governo a depor em..."
-  },
-  {
    "t": "Das sanções às bombas: o que Trump busca com seu ataque a Cuba?",
    "l": "https://www.dw.com/pt-br/das-sanções-às-bombas-o-que-trump-busca-com-seu-ataque-a-cuba/a-80309658?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-28",
    "r": "Ataque militar dos EUA contra Cuba abre uma nova fase no longo conflito entre Washington e Havana. O que Trump planeja para o futuro da ilha não está claro."
-  },
-  {
-   "t": "Os 8 países que foram palco de ataques dos EUA desde a volta de Trump",
-   "l": "https://www.dw.com/pt-br/os-8-países-que-foram-palco-de-ataques-dos-eua-desde-a-volta-de-trump/a-80309690?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-28",
-   "r": "Da Somália a Cuba, da Venezuela ao Irã. Presidente ampliou uso do poder militar americano desde que retornou ao poder em 2025, apesar de promessa de campanha de que não iniciaria \"novas guerras\"."
-  },
-  {
-   "t": "Putin admits Russian cruise missile entered Finnish airspace",
-   "l": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
-  },
-  {
-   "t": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "Manifestantes queimaram uma bandeira dos Estados Unidos em frente à Embaixada norte-americana em Brasília, na manhã desta segunda-feira (28), durante o ato de repúdio à ofensiva militar norte-americana contra Havana, anunciada horas antes pelo presidente Donald Trump . No ato observado à distância pela Polícia militar do Distrito Federal, a dirigente da Associação de Cubanos Residentes no Brasil (Ancreb), Sol Elena Rodriguez, que vive há 30 anos no Brasil, falou da angústia que sente desde essa madrugada e prestou apoio a todos os que vivem na ilha caribenha. Notícias relacionadas: Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Ao microfone, ela relatou que começou a receber notícias locais por meio dos parentes e ex-vizinhos que deixou na terra natal. >> Siga o canal da Agência Brasil no WhatsApp “Todo mundo está muito forte lá! Eles não vão admitir uma intervenção militar e vão lutar até as últimas consequências”, prevê a professora cubana. Munidos de bandeiras nacional, faixas e cartazes e..."
-  },
-  {
-   "t": "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "O secretário-geral das Nações Unidas (ONU), António Guterres, condenou a agressão militar dos Estados Unidos (EUA) contra Cuba realizada nesta segunda-feira (28). Em pronunciamento oficial, o chefe da ONU disse que a ação viola o direito internacional. “Condeno este ataque, que viola o direito internacional. A Carta da ONU proíbe a ameaça ou o uso da força contra a integridade territorial ou a independência política de qualquer Estado. Agora é essencial evitar qualquer nova escalada”, disse Guterres. Notícias relacionadas: Cubanos tentam manter rotina após ataque dos Estados Unidos. Manifestantes em São Paulo condenam ataques dos EUA a Cuba. Lideranças do governo Lula repudiam ataques dos EUA contra Cuba. O secretário-geral da ONU apelou para que “todas as partes” demonstrem “máxima contenção\" e “se abstenham de novas ações militares e tomem medidas imediatas para reduzir as tensões, especialmente diante da deterioração da situação humanitária”. O chefe da organização internacional pediu para que EUA e Cuba resolvam suas divergências por meio do diálogo e de forma pacífica,..."
-  },
-  {
-   "t": "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
-   "l": "https://www.dw.com/pt-br/quem-é-marco-rubio-o-arquiteto-do-cerco-de-trump-a-cuba/a-80309049?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-28",
-   "r": "De origem cubana, chefe da diplomacia dos EUA ascendeu politicamente entre comunidade exilada da Flórida e vê mudança de regime na ilha comunista como uma cruzada pessoal."
-  },
-  {
-   "t": "O que se sabe sobre o ataque dos EUA a Cuba",
-   "l": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-ataque-dos-eua-a-cuba/a-80305861?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-28",
-   "r": "Caças F-35 bombardearam uma instalação militar e um estaleiro naval em Havana. Governo Trump diz que ação mirou programa de drones e mísseis da ilha. Regime cubano classifica pretexto para o ataque como \"falso\"."
   }
  ],
  "europa": [
+  {
+   "t": "Brasileiros aguardam a volta do visto de procura de trabalho em Portugal",
+   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jU2NVdzJ2aWtYOWFiZjdCNTZiRm85SE9ocjhlXzA3VXZXVlBON0dSUHVWZlh6M2dOWjlWUTE3UXJybFBrd2huUWFDQjdSMS1OYXFFOXFjcmhlQ1hfVFFRc2NiTHNtSXp1bzc4Vk9jdEdpek1yY3JRM3ZXaE0?oc=5",
+   "f": "Italianismo",
+   "d": "2026-12-29",
+   "r": ""
+  },
+  {
+   "t": "Brasileiros continuam à espera do visto de procura de trabalho em Portugal, suspenso há mais de um ano",
+   "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMHBGcExSODl1MW5LbzRZQlY5SUxMQ2xtU0xaODFWei1qcXY1NXpobVF5LXcxVm81OThUQU9ac2pkMUZ4c3Z0RDJGVjJlcFRVMmZyVHF0b2pidUVHVHNYWG1LT2NyMVJFSzNucWRKR2pIY282cW1GdDN3cE1IOWEtaUhPbmVLZE1yc2RtNUhCVE1CNWVmX19VbTFjQ2VCUllnTDRvOU51c3BpSkk4WG9xbDZScXo1THQtamNEWVRzY0pILW5Mc3pVaUUtdmpQZnB4M1Y0NmpLVkxWcFI2STRoMFlWdw?oc=5",
+   "f": "LUSA",
+   "d": "2026-12-29",
+   "r": ""
+  },
   {
    "t": "O que pensam os imigrantes dos portugueses? O país visto por quem escolheu viver cá",
    "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT21KeVI2QXhqRDhRd1c0UWxuSUZENmYxeThqLTZ6aFg1eE5Wdk05Z09WUWVmcDZrMWpHVmVQSTFncGV6TGFkU0JGWTgwRHdzd0ktWjFXSEhmbUJhR2JBYWNSNk1vOXdSMnlTcm5BS3FINzRPa0tIVmFrN1plS1Y3ZTZQeHoxX29Ma2JzTnZ4bWdtRDB6VGtIc3JObDRDYUpkcjYxMUltdjJQVXB1WkRaejVoa3FaUk9rNnRpaF8yRzk1b01vdTVYV3pEN2IzUmNpd3NaU3pQZkU?oc=5",
@@ -799,23 +806,9 @@
    "r": ""
   },
   {
-   "t": "Minissérie espanhola de 3 episódios baseada em factos reais já no Top dos mais vistos em Portugal da Netflix",
-   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZS1DbzNZVTJVLTR4Y3NhMHRzYVhHV21FYlRoMEdFb3dsbU5OZmtBMnk2QlJMcTkxa2tnOFlEQXBCOTlwNXBMY3ZjLUFiRnNTS3hnVU9Nb25ucVdaNjI5Z2dZdUhBSEhBQ0F2SEZhVU95cDh2ZEstRFJTb3U4VzNLRlFHVEd1NmZnUV9wcTZ1RW9qVURoWDJaQ0x1Zk13TnQ4Y1M2bENabE9KallxQkxQYWlfU3VaeXFsckMwdXowTm05UQ?oc=5",
-   "f": "Magazine.HD",
-   "d": "2026-12-22",
-   "r": ""
-  },
-  {
    "t": "Vistos para Portugal passam a exigir antecedentes da Polícia Civil",
    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU0pCSnVldFZFMWdQRGhjaTNTbWVlM3hVNFlkUDVIUVQ3YkxYMkY0aHp6LS1CeUpuTEZwQWd0cjYwUlc5SjdOMGlPUEJsZGstb0VQNW5JM1FmU0plOEg5S1RvNW1oS3V3aU5QR2VjR1JhZXhZTUZ5YVF4VENWejQ3TzZPejUyMTA?oc=5",
    "f": "Italianismo",
-   "d": "2026-12-21",
-   "r": ""
-  },
-  {
-   "t": "Brasileiros terão de fazer exames de saúde para vistos de trabalho em Portugal",
-   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTJmQU9BSjdkelY4R0V5NzhwNW16NkRRSm5Rb1ZQaHAxOEFVTENVQ2FwcFBDWDRKTHZNbl9DQ0U2YW9YNzdaTjJzSjRhcWl0QVpDT0NJUXk4UjVmNGRBRXRSeThRM2I2M0ZZNXR4YjdkT1RjYlVOQmU2QzdtOUR6akVDLUh6b1pmaXRUTnIzYlNXMlRKd2NCVmtZMXRzblp0ckdYQy1hZ0Zoa09wZWdqV2FpTUM4TmxSRW9jUQ?oc=5",
-   "f": "Público",
    "d": "2026-12-21",
    "r": ""
   }
