@@ -1,19 +1,110 @@
 {
- "em": "2026-12-28T14:56:26+00:00",
+ "em": "2026-12-29T11:23:01+00:00",
  "tec": [
+  {
+   "t": "Anthropic removes Claude feature that silently scanned your devices",
+   "l": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "f": "The Verge",
+   "d": "2026-12-29",
+   "r": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system..."
+  },
+  {
+   "t": "How will we know when we’ve found life beyond Earth?",
+   "l": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+   "f": "MIT Technology Review",
+   "d": "2026-12-29",
+   "r": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian..."
+  },
+  {
+   "t": "Four predictions for cybersecurity in 2027",
+   "l": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+   "f": "MIT Technology Review",
+   "d": "2026-12-29",
+   "r": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November , outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services,..."
+  },
+  {
+   "t": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "l": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "f": "TechCrunch",
+   "d": "2026-12-28",
+   "r": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+  },
+  {
+   "t": "Can a word-guessing game keep AI under control?",
+   "l": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "f": "TechCrunch",
+   "d": "2026-12-28",
+   "r": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+  },
+  {
+   "t": "Trump's attempts to prop up coal aren't working",
+   "l": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "f": "Ars Technica",
+   "d": "2026-12-28",
+   "r": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the..."
+  },
+  {
+   "t": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "l": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "f": "TechCrunch",
+   "d": "2026-12-28",
+   "r": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+  },
+  {
+   "t": "Scientists turned fish cells into lasers",
+   "l": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "f": "Ars Technica",
+   "d": "2026-12-28",
+   "r": "Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times—the first example of a biolaser cavity within the animal kingdom. Now the same team has produced laser emissions from the cells of neon tetras (a colorful aquarium fish), according to a new paper published in the journal APL..."
+  },
+  {
+   "t": "Why zombie-ant corpses linger longer",
+   "l": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "f": "Ars Technica",
+   "d": "2026-12-28",
+   "r": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation , in which the fungi mutate to infect humans. The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists. A new paper..."
+  },
+  {
+   "t": "6 ways to stick to your 2027 resolutions with Search",
+   "l": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "f": "Google",
+   "d": "2026-12-28",
+   "r": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+  },
+  {
+   "t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "l": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "f": "GitHub",
+   "d": "2026-12-28",
+   "r": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved..."
+  },
+  {
+   "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "l": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "f": "The Verge",
+   "d": "2026-12-28",
+   "r": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]"
+  },
+  {
+   "t": "Big scientific publisher down for five days due to cybersecurity incident",
+   "l": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+   "f": "Ars Technica",
+   "d": "2026-12-28",
+   "r": "The quiet week between Christmas and New Year's is often a good opportunity for people to catch up on things they've neglected during the busy year that came before. Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has..."
+  },
+  {
+   "t": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "l": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "f": "IEEE Spectrum",
+   "d": "2026-12-28",
+   "r": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most promising early applications are..."
+  },
   {
    "t": "Pigeons in mo-cap gear show how attention spreads predator alerts",
    "l": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
    "f": "Ars Technica",
    "d": "2026-12-28",
    "r": "A flock of pigeons pecks at grain scattered on the floor of a large room. The scene would look downright bucolic if each bird weren't wearing a cluster of reflective markers on its head and back, as if it were about to play a small, feathery version of Gollum in The Lord of the Rings . At some point, the shadow of an approaching raptor looms on a..."
-  },
-  {
-   "t": "2026 was the year that AI changed security forever",
-   "l": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-   "f": "Ars Technica",
-   "d": "2026-12-28",
-   "r": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen..."
   },
   {
    "t": "I’m ready to hand my inbox over to AI",
@@ -30,20 +121,6 @@
    "r": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large..."
   },
   {
-   "t": "TV Technica: Our picks for best 2026 shows",
-   "l": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
-   "f": "Ars Technica",
-   "d": "2026-12-28",
-   "r": "Editor’s note : Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there's one major spoiler for Daredevil: Born Again . We'll give you a heads-up when we get there. Streaming television still reigns..."
-  },
-  {
-   "t": "The AI race to where?",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "f": "The Verge",
-   "d": "2026-12-28",
-   "r": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]"
-  },
-  {
    "t": "This invisible light could make indoor air safer",
    "l": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
    "f": "MIT Technology Review",
@@ -58,7 +135,7 @@
    "r": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only about three months. Fittingly for..."
   },
   {
-   "t": "Como o smartwatch sabe que estou dormindo?",
+   "t": "Como o smartwatch descobre quando você dorme e acorda",
    "l": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/sono-como-smartwatch-sabe-que-estou-dormindo-1.ghtml",
    "f": "G1",
    "d": "2026-12-28",
@@ -100,13 +177,6 @@
    "r": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
   },
   {
-   "t": "Asia-Pacific ends 2026 on high cyber alert",
-   "l": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "f": "TechCrunch",
-   "d": "2026-12-27",
-   "r": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
-  },
-  {
    "t": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
    "l": "https://spectrum.ieee.org/jetzero-blended-wing-body",
    "f": "IEEE Spectrum",
@@ -121,372 +191,568 @@
    "r": "A gerontóloga Keren Etkin é autora de The AgeTech Revolution, um livro sobre a interseção entre tecnologia e envelhecimento, e criadora da AgeTech Academy, onde trabalha com empresas de tecnologia, aceleradoras de startups e organizações de cuidados para idosos. Ela acaba de fazer um balanço do ano com projeções para 2027, e seu mapa desse mercado..."
   },
   {
-   "t": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-   "l": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-   "f": "TechCrunch",
-   "d": "2026-12-26",
-   "r": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
-  },
-  {
-   "t": "Study finds AI chatbots abandon safe medical advice when users push back",
-   "l": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-   "f": "TechCrunch",
-   "d": "2026-12-26",
-   "r": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-  },
-  {
    "t": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
    "l": "https://spectrum.ieee.org/analog-ai-chips",
    "f": "IEEE Spectrum",
    "d": "2026-12-26",
    "r": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the..."
-  },
-  {
-   "t": "Jensen Huang and the dark side of the founder myth",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "f": "The Verge",
-   "d": "2026-12-25",
-   "r": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
-  },
-  {
-   "t": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-   "l": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-   "f": "Ars Technica",
-   "d": "2026-12-25",
-   "r": "This holiday season, many of us will buy electronics for the people we love. Before you do, let me tell you about my smoke alarm. In September, my smoke alarm announced through its speaker that it was about to expire. I had never thought about a smoke alarm perishing like a carton of milk. The alarm was a Google Nest Protect, and Google explains..."
-  },
-  {
-   "t": "Tiny trackers are unlocking the lives of insects",
-   "l": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-   "f": "MIT Technology Review",
-   "d": "2026-12-25",
-   "r": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,..."
-  },
-  {
-   "t": "IEEE Commemorates 150 Years of the Telephone",
-   "l": "https://spectrum.ieee.org/ieee-150-years-telephone",
-   "f": "IEEE Spectrum",
-   "d": "2026-12-24",
-   "r": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his..."
-  },
-  {
-   "t": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-   "l": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-   "f": "Ars Technica",
-   "d": "2026-12-24",
-   "r": "One of the best animal documentaries last year was National Geographic's Underdogs . Narrated with hilarious irreverence by Ryan Reynolds—the anti-David Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory..."
-  },
-  {
-   "t": "MIT at COP31: Progress beyond the negotiating table",
-   "l": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-   "f": "MIT News",
-   "d": "2026-12-24",
-   "r": "Delegates from nearly 200 countries gathered in Antalya, Türkiye, for COP31, the United Nations Climate Change Conference, and this year’s attendance record hit an all-time high. More than 92,000 people registered to attend in person, with another 3,335 signed up for virtual participation, surpassing the record set by COP28 in Dubai, previously..."
   }
  ],
  "brasil": [
   {
-   "t": "Moraes reduz pena de outros 47 condenados pelo 8/1; mais de 380 foram beneficiados por dosimetria",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-outros-47-condenados-pelo-81-mais-de-380-foram-beneficiados-por-dosimetria.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "O ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), reduziu a pena de mais 47 condenados pelos atos de 8 de janeiro de 2023. Leia mais (12/28/2026 - 11h48)"
-  },
-  {
-   "t": "Fachin propõe choque de República para reorganizar os Poderes",
-   "l": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fachin-propoe-choque-de-republica-para-reorganizar-os-poderes.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "Numa velocidade da luz, o ano de 2026 termina e os desafios de 2027 se impõem aos três Poderes, mas é no Judiciário que as providências são mais urgentes e complexas. Leia mais (12/28/2026 - 11h44)"
-  },
-  {
-   "t": "Após ataque a Cuba, Brasil busca meios de constranger politicamente os EUA",
-   "l": "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/28/cuba-brasil-eua-reacao.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Os presidentes Lula e Donald Trump Reuters O governo brasileiro busca meios de constranger politicamente os Estados Unidos após o ataque militar a Cuba anunciado nesta segunda-feira (28) pelo presidente americano, Donald Trump, apurou o blog. Em conversas internas, o presidente Lula (PT) disse considerar inaceitável a ação dos EUA em Cuba e demonstrou indignação com a operação. A avaliação no..."
-  },
-  {
-   "t": "Moraes vê finalidade política e veta visita de Silas Malafaia a Jair Bolsonaro",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/28/moraes-ve-finalidade-politica-e-veta-visita-de-silas-malafaia-a-jair-bolsonaro.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), barrou uma visita do pastor Silas Malafaia ao ex-presidente Jair Bolsonaro, que está em prisão domiciliar. Moraes entendeu que o encontro teria finalidade política e destacou que Bolsonaro está com os direitos políticos suspensos em razão da condenação a 27 anos e três meses de prisão por liderar atos golpistas. O ministro afirmou..."
-  },
-  {
-   "t": "Presidente do PT cobra reação internacional contra ataque dos EUA a Cuba",
-   "l": "https://www.gazetadopovo.com.br/republica/presidente-do-pt-cobra-reacao-internacional-contra-ataque-dos-eua-a-cuba/",
+   "t": "Filha de Fidel Castro vê “esperança” em ataque dos EUA à ditadura cubana",
+   "l": "https://www.gazetadopovo.com.br/republica/filha-de-fidel-castro-ve-esperanca-em-ataque-dos-eua-a-ditadura-cubana/",
    "f": "Gazeta do Povo",
-   "d": "2026-12-28",
-   "r": "O presidente do PT acusou Trump de violar o direito internacional e criticou o embargo econômico imposto pelos EUA a Cuba."
+   "d": "2026-12-29",
+   "r": "A filha de Fidel Castro rejeitou a tese de que o embargo dos EUA seja o único responsável pela crise em Cuba."
   },
   {
-   "t": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "Uma nova lei institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e estabelece regras para sua utilização em espaços públicos e privados. A Lei 15.597, de 2026, foi promulgada pelo presidente da República em 23 de dezembro e entrou em vigor na data de sua publicação. A norma determina que o símbolo deverá ficar em local visível ao público em espaços acessíveis a pessoas com deficiência e em serviços que possam ser por elas utilizados. A legislação também proíbe alterações no desenho oficial ou a inclusão de outros elementos. A lei restringe o uso do símbolo à identificação de locais e serviços habilitados ao uso por pessoas com deficiência ou à indicação de prioridade no atendimento. A medida busca padronizar a identificação dos espaços e serviços destinados a esse público. Criado em 2017 pelo Instituto Nacional da Pessoa com Visão Monocular, o símbolo mostra uma pessoa com a mão sobre o olho cego. Embora nem sempre seja perceptível a outras pessoas, a visão monocular pode comprometer a percepção de distância, profundidade e espaço, além de prejudicar a..."
+   "t": "Para 2027, vale a pena reavaliar os gostos e preferências",
+   "l": "https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/para-2027-vale-a-pena-reavaliar-os-gostos-e-preferencias.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Para quem já fez o balanço das metas e resoluções cumpridas neste ano e decidiu quais renovar para o próximo, gostaria de propor um exercício adicional. Ao refletir sobre lazer, considere há quanto tempo decidiu que algumas das alternativas à sua disposição não lhe agradavam. Leia mais (12/29/2026 - 07h00)"
   },
   {
-   "t": "Fachin propõe a todos os ministros do STF ‘fortalecimento da colegialidade’ na Corte",
-   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-propoe-a-todos-os-ministros-do-stf-fortalecimento-da-colegialidade-na-corte/",
+   "t": "PF acha 78 relógios de grife e R$ 27 milhões na conta de ex-consultor-geral do TCE de Mato Grosso",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-acha-78-relogios-de-grife-e-r-27-milhoes-na-conta-de-ex-consultor-geral-do-tce-de-mato-grosso/",
+   "f": "Estadão",
+   "d": "2026-12-29",
+   "r": "A Polícia Federal descobriu um fantástico mundo de luxos e riquezas do ex-consultor jurídico-geral do Tribunal de Contas do Estado de Mato Grosso , Grhegory Paiva Pires Moreira Maia, alvo de investigação sobre corrupção e desvios de recursos públicos via contratos administrativos da própria Corte fiscal em suposta violação à Lei de Licitações. Relatório de 1.383 páginas ao qual o Estadão teve..."
+  },
+  {
+   "t": "Prefeitura de Macapá paga cachê 62% maior para show de Arlindinho, que fará Réveillon no RJ",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeitura-de-macapa-paga-cache-62-maior-para-show-de-arlindinho-que-fara-reveillon-no-rj.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "A prefeitura de Macapá vai pagar R$ 260 mil pelo show do sambista Arlindinho para o dia 1º de janeiro na capital. O valor é 62,5% maior que o pago ao cantor para um show em Arraial do Cabo (RJ), que será na virada do ano. Leia mais (12/29/2026 - 06h00)"
+  },
+  {
+   "t": "Candidato à reeleição, Motta lidará com Câmara mais à direita e disputa sobre emendas",
+   "l": "https://www.estadao.com.br/politica/candidato-a-reeleicao-motta-lidara-com-camara-mais-a-direita-e-disputa-sobre-emendas/",
+   "f": "Estadão",
+   "d": "2026-12-29",
+   "r": "BRASÍLIA - “Nós, em muitos momentos, nos dividimos. É natural da democracia. Mas até aqueles que não estão hoje aqui, compondo este bloco, não podem dizer que não foram ouvidos e tratados com respeito pela Presidência da Câmara, porque penso que presidir a nossa Casa é agir dessa maneira. E, se eu tiver a oportunidade de mais uma vez ser presidente da Câmara, continuarei agindo da mesma forma.”..."
+  },
+  {
+   "t": "Ataque a Cuba municia guinada ideológica no Itamaraty e retórica de Lula de olho no Nobel da Paz",
+   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/ataque-a-cuba-reforca-guinada-ideologica-no-itamaraty-e-retorica-de-lula-de-olho-no-nobel-da-paz/",
+   "f": "Estadão",
+   "d": "2026-12-29",
+   "r": "O ataque militar do governo de Donald Trump contra Cuba nesta segunda-feira, 28, caiu como um presente para o discurso político do PT e do presidente Luiz Inácio Lula da Silva às vésperas da posse do quarto mandato. A nova gestão terá mudanças nas relações exteriores, adotará tom mais ideológico e deverá firmar o antagonismo de Lula ao presidente norte-americano. O movimento reflete o anseio do..."
+  },
+  {
+   "t": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+   "l": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Licença-paternidade ampliada: veja o que muda A lei que amplia a licença-paternidade no Brasil, sancionada pelo presidente Luiz Inácio Lula da Silva (PT) em março, começa a valer nesta sexta-feira (1º). Com a mudança, pais de recém-nascidos, de crianças adotadas ou sob guarda judicial para fins de adoção terão direito a 10 dias de licença, em vez dos cinco atuais, sem redução salarial. 🗒️ Tem..."
+  },
+  {
+   "t": "De Janones a Henrique Vieira: quem são os sete deputados evangélicos eleitos pela esquerda",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/de-janones-a-henrique-vieira-quem-sao-os-sete-deputados-evangelicos-eleitos-pela-esquerda.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "A associação entre evangélicos e direita se tornou tão frequente no debate político que a presença de parlamentares dessa religião em partidos de esquerda pode parecer uma contradição. Não é. Nem todo evangélico no Congresso está do lado da bancada evangélica. Leia mais (12/29/2026 - 04h03)"
+  },
+  {
+   "t": "Parlamentares disputam gabinetes por prestígio e influência política no Congresso",
+   "l": "https://www.gazetadopovo.com.br/republica/parlamentares-disputam-gabinetes-por-prestigio-e-influencia-politica-no-congresso/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-29",
+   "r": "Entenda por que a escolha de gabinetes no Congresso Nacional gera disputas intensas e como essas salas funcionam como moeda de troca e símbolo de poder político."
+  },
+  {
+   "t": "Malafaia critica Moraes após veto a visita a Bolsonaro e rebate filhos do ex-presidente",
+   "l": "https://www.gazetadopovo.com.br/republica/malafaia-critica-moraes-apos-veto-a-visita-a-bolsonaro-e-rebate-filhos-do-ex-presidente/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-29",
+   "r": "Malafaia chama decisão de Moraes de \"aberração\" e rebate indiretas de filhos de Bolsonaro. Leia na Gazeta do Povo."
+  },
+  {
+   "t": "Apreço da esquerda por Cuba vai de amizade de Lula e Fidel a sentimento anti-EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/apreco-da-esquerda-por-cuba-vai-de-amizade-de-lula-e-fidel-a-sentimento-anti-eua.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Em março de 1990, Lula (PT) e sua mulher, Marisa Letícia, receberam Fidel Castro para almoçar em São Bernardo do Campo (SP). Uma reportagem publicada pela Folha no dia seguinte relata que o líder cubano elogiou o frango com polenta servido. Do lado de fora, uma pequena multidão. Alguém protestou jogando dois ovos contra a casa, e muito mais gente aplaudiu quando os dois políticos saíram à sacada...."
+  },
+  {
+   "t": "Embate geracional tensiona esquerda, direita e centrão e antecipa desafios para 2030",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/embate-geracional-tensiona-esquerda-direita-e-centrao-e-antecipa-desafios-para-2030.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Na noite de 4 de dezembro, o deputado federal André Janones (Rede-MG), 42, foi recebido aos gritos de \"general\" na festa de fim de ano do coletivo jurídico de esquerda Prerrogativas, que contou com a presença do presidente Lula (PT), 81. Com um megafone nas mãos, o parlamentar encerrou seu discurso com o bordão que o marcou nas redes sociais nas últimas eleições: \"Explode!\". Leia mais (12/28/2026..."
+  },
+  {
+   "t": "Ex-presidente do BRB lê '1984' na Papudinha",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-presidente-do-brb-le-1984-na-papudinha.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Preso preventivamente desde abril , o ex-presidente do BRB (Banco de Brasília) Paulo Henrique Costa comprovou ter lido um novo livro no programa de remição de pena: \"1984\", romance distópico do escritor inglês George Orwell . Leia mais (12/28/2026 - 23h00)"
+  },
+  {
+   "t": "Embaixador de Cuba no Brasil chama EUA de “Estado delinquente” e promete resistência",
+   "l": "https://www.gazetadopovo.com.br/republica/embaixador-de-cuba-no-brasil-chama-eua-de-estado-delinquente-e-promete-resistencia/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-29",
+   "r": "Embaixador Víctor Manuel Cairo afirmou que Cuba é “amante da paz”, mas “não renunciará ao seu direito soberano de se defender”."
+  },
+  {
+   "t": "Sérgio Cabral e ex-mulher são absolvidos em ação por lavagem de dinheiro com compra de joias",
+   "l": "https://www.estadao.com.br/politica/sergio-cabral-ex-mulher-absolvidos-acao-lavagem-dinheiro-compra-joias-nprp/",
+   "f": "Estadão",
+   "d": "2026-12-29",
+   "r": "O Tribunal Regional Federal da 2ª Região (TRF-2) absolveu o ex-governador do Rio de Janeiro Sérgio Cabral e sua ex-mulher, Adriana Ancelmo , da acusação de lavagem de dinheiro de origem ilícita por meio da compra de joias. A maioria dos magistrados acompanhou o entendimento da relatora, desembargadora Simone Schreiber, de que houve insuficiência de provas independentes das delações premiadas. O..."
+  },
+  {
+   "t": "Lula critica ofensiva dos EUA contra Cuba para pautar defesa da soberania",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-critica-ofensiva-dos-eua-contra-cuba-para-pautar-defesa-da-soberania/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-29",
+   "r": "Lula utiliza o ataque dos EUA a Cuba para criticar a ingerência americana e reforçar a narrativa de defesa da soberania regional na América Latina."
+  },
+  {
+   "t": "Como são os gabinetes mais disputados do Congresso por deputados e senadores",
+   "l": "https://www.gazetadopovo.com.br/republica/como-sao-os-gabinetes-mais-disputados-do-congresso-por-deputados-e-senadores/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-29",
+   "r": "Saiba como são os gabinetes mais disputados do Congresso e por que as salas viram moeda de troca em Brasília. Leia na Gazeta do Povo."
+  },
+  {
+   "t": "Lula sobe o tom e cobra reação urgente da ONU sobre ataque dos EUA contra Cuba",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-sobe-o-tom-e-cobra-reacao-urgente-da-onu-sobre-ataque-dos-eua-contra-cuba/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-29",
+   "r": "Em carta ao Conselho de Segurança da ONU, Lula classifica como \"inaceitável\" a operação militar dos EUA contra Cuba."
+  },
+  {
+   "t": "OAB diz apoiar 'toda medida contra decisões individuais' em resposta à proposta de Fachin",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "A OAB (Ordem dos Advogados do Brasil) se manifestou sobre a proposta apresentada pelo presidente do STF (Supremo Tribunal Federal), Edson Fachin , e disse que a advocacia irá apoiar toda medida que limite as decisões individuais dos ministros. Leia mais (12/28/2026 - 21h00)"
+  },
+  {
+   "t": "Procuradores espreitam descapitalização e asfixia financeira do crime organizado em 2027",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/procuradores-planejam-reforcar-descapitalizacao-e-asfixia-financeira-do-crime-organizado-em-2027/",
    "f": "Estadão",
    "d": "2026-12-28",
-   "r": "Em meio à guerra de liminares no Supremo Tribunal Federal , o presidente da Corte, Edson Fachin , encaminhou nesta segunda-feira, 28, a todos os ministros uma proposta preliminar de debate para fortalecer a colegialidade no tribunal. Segundo Fachin, o objetivo é colher sugestões e identificar pontos de consenso antes de eventual encaminhamento do texto à Comissão de Regimento do STF. A proposta..."
+   "r": "O Ministério Público Federal divulgou nesta segunda, 28, que, ao longo de 2026, deflagrou 63 operações contra o crime organizado e requereu à Justiça Federal o bloqueio de um total de R$ 17 bilhões do tráfico internacional de drogas e de armas, crimes financeiros, sonegação fiscal , contrabando , corrupção , fraudes contra programas federais e crimes ambientais. As operações foram conduzidas por..."
   },
   {
-   "t": "Fachin propõe regra para tentar restringir guerra de liminares entre ministros do STF",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-propoe-regra-para-tentar-restringir-guerra-de-liminares-entre-ministros-do-stf.shtml",
-   "f": "Folha",
+   "t": "Malafaia se queixa de visita negada a Bolsonaro e critica filhos do ex-presidente",
+   "l": "https://www.estadao.com.br/politica/malafaia-se-queixa-visita-negada-bolsonaro-critica-filhos-ex-presidente-nprp/",
+   "f": "Estadão",
    "d": "2026-12-28",
-   "r": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin , apresentou nesta segunda-feira (28) uma proposta para alterar o regimento interno da corte e tentar fechar o cerco à guerra de liminares entre os ministros da corte. Leia mais (12/28/2026 - 11h10)"
+   "r": "O pastor Silas Malafaia se pronunciou nas redes sociais após ter visita ao ex-presidente Jair Bolsonaro (PL) negada pelo ministro Alexandre de Moraes , do Supremo Tribunal Federal (STF) . Ele fez críticas aos filhos do ex-mandatário e rebateu questionamentos do senador eleito Carlos Bolsonaro (PL-SC) sobre sua tentativa de encontrá-lo. “Quando Bolsonaro estava isolado e chorando em Mambucaba..."
   },
   {
-   "t": "Comissão aprova porte de arma para profissionais de segurança digital",
-   "l": "https://www.camara.leg.br/noticias/1332474-comissao-aprova-porte-de-arma-para-profissionais-de-seguranca-digital",
+   "t": "Em comunicado, Brasil, Canadá e México defendem a soberania e a integridade territorial de Cuba",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/28/em-comunicado-brasil-canada-e-mexico-defendem-a-soberania-e-a-integridade-territorial-de-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-28",
+   "r": "Milhares de pessoas foram às ruas de Havana em protesto contra o bombardeio dos EUA Reprodução/TV Globo Os governos do Brasil, Canadá e México divulgaram nesta segunda-feira (28) comunicado conjunto em que expressaram \"profunda preocupação com a situação em Cuba\" após os ataques militares dos Estados Unidos e defenderam o respeito à soberania e à integridade territorial da ilha. \"Reafirmamos a..."
+  },
+  {
+   "t": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-28",
+   "r": "Lula divulga carta ao Conselho de Segurança da ONU O presidente Luiz Inácio Lula da Silva (PT) condenou, nesta segunda-feira (28), o ataque dos Estados Unidos contra Cuba. Em carta aos membros do Conselho de Segurança das Nações Unidas (ONU), Lula classificou a ofensiva americana como \"inaceitável\" e afirmou que ela representa uma ameaça à preservação da América Latina e do Caribe como uma zona..."
+  },
+  {
+   "t": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
+   "l": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
    "f": "Agência Câmara",
    "d": "2026-12-28",
-   "r": "Renato Araújo / Câmara dos Deputados Capitão Alden recomendou a aprovação do projeto A Comissão de Segurança Pública da Câmara dos Deputados aprovou, no dia 15 de dezembro, o Projeto de Lei 6049/25, que permite a concessão do porte de arma de fogo para defesa pessoal a profissionais que atuam nas áreas de segurança digital, segurança da informação e cibersegurança. A medida abrange analistas, engenheiros, consultores e especialistas em resposta a incidentes cibernéticos, entre outras categorias. Pré-requisitos Para pedir a autorização, os interessados deverão: comprovar o exercício da atividade profissional; apresentar certidões negativas criminais; passar por avaliação psicológica com profissional credenciado pela Polícia Federal; comprovar capacidade técnica para o manuseio da arma por meio de curso com instrutor credenciado; e comprovar residência fixa. A autorização será concedida pela Polícia Federal, terá validade de cinco anos, abrangência nacional e poderá ser renovada se os requisitos forem novamente atendidos. O porte será pessoal e intransferível. Perda do porte A..."
+   "r": "Tony Winston/Agência Brasília Na área da reciclagem, a norma adia o recolhimento do IBS e da CBS Os incentivos fiscais à cultura, ao audiovisual e ao esporte não serão afetados pela redução de benefícios tributários prevista na Lei Complementar 224/25 . A partir de 1º de janeiro de 2027, recursos destinados ao financiamento de projetos culturais também ficarão livres da cobrança do Imposto de Renda e da Contribuição Social sobre o Lucro Líquido ( CSLL ). As mudanças estão previstas na Lei Complementar 242/26 , sancionada pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) na sexta-feira (18). A norma também exclui esses recursos do cálculo da receita bruta para fins do Simples Nacional . O benefício se estende aos rendimentos de aplicações financeiras integralmente destinados à execução dos projetos. A remuneração dos responsáveis pelas atividades, no entanto, continua sujeita à tributação. Transporte aéreo No transporte aéreo regular de passageiros, as alíquotas do Imposto sobre Bens e Serviços (IBS) e da..."
   },
   {
-   "t": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/28/fachin-propoe-regra-para-impedir-que-ministros-do-stf-derrubem-ou-suspendam-decisoes-de-colegas.ghtml",
+   "t": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml",
    "f": "G1",
    "d": "2026-12-28",
-   "r": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, apresentou nesta segunda-feira (28) uma proposta para alterar o regimento interno da Corte e evitar uma nova guerra de liminares, como são chamadas as decisões individuais. O texto, enviado por Fachin aos demais integrantes do Supremo, também busca evitar que um ministro derrube ou suspenda uma decisão de um colega, como propôs o..."
+   "r": "Cuba acusa EUA de violar direito internacional O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, afirmou nesta segunda-feira (28) que o ataque dos Estados Unidos ao país foi uma \"violação injustificada\". \"O pretexto usado pelo governo dos EUA é totalmente calunioso e falso. Cuba não adquiriu nem desenvolveu armamento ofensivo para atacar o território estado-unidense e não fará no futuro..."
   },
   {
-   "t": "Em ano de eleições e tarifaço, Senado vota medidas para a economia",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia",
-   "f": "Agência Senado",
+   "t": "STJ: 78 desembargadores estaduais disputam três vagas para ministros do tribunal; veja lista",
+   "l": "https://www.estadao.com.br/politica/stj-78-desembargadores-estaduais-disputam-tres-vagas-para-ministros-do-tribunal-veja-lista-nprp/",
+   "f": "Estadão",
    "d": "2026-12-28",
-   "r": "O Senado Federal foi protagonista de votações e decisões importantes para a estabilidade econômica brasileira em 2026. Mesmo com os efeitos das guerras na Ucrânia e no Irã, que desestabilizaram a economia mundial, do tarifaço dos Estados Unidos, das eleições gerais e de um dos maiores juros do planeta, o Senado respondeu com a aprovação de matérias estruturais e emergenciais para a economia do país. Ao longo do ano, os senadores aprovaram matérias de incentivo à produção e à inovação, de apoio aos pequenos negócios e de proteção do poder de compra das famílias de baixa renda. O microempreendedor individual (MEI) ganhou um novo teto de faturamento, a chamada taxa das blusinhas foi zerada e os datacenters nacionais ganharam incentivos. Contas públicas No fim do ano, o Orçamento de 2027 foi aprovado junto com medidas de ajuste fiscal, de consolidação da reforma tributária e de garantia de ampliação dos programas sociais do governo federal. Em dezembro, foi aprovado o PL 6.155/2026, que cria uma contribuição sobre as receitas das grandes empresas de tecnologia e eleva a tributação sobre..."
+   "r": "Setenta e oito desembargadores estaduais estão na disputa para ocupar três cadeiras de ministro no Superior Tribunal de Justiça (STJ) destinadas à magistratura estadual. A lista contém nomes enviados pelos Tribunais de Justiça de 22 estados e Distrito Federal e será avaliada pelo Pleno do tribunal até abril de 2027. Duas das vagas foram abertas pelas aposentadorias dos ministros Antonio Saldanha..."
   },
   {
-   "t": "Brasil espera forte reação mundial a ataque dos EUA a Cuba para frear Trump",
-   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/28/brasil-espera-forte-reacao-mundial-a-ataque-dos-eua-a-cuba-para-frear-trump.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "O governo do presidente Luiz Inácio Lula da Silva (PT) condenou a ação militar dos Estados Unidos contra Cuba e espera, principalmente, uma forte reação da comunidade internacional para frear as ações militares de Donald Trump ao redor do mundo. A expectativa é também de uma reação interna, não apenas dos democratas, mas também dos republicanos, para impor limites às ações do presidente..."
-  },
-  {
-   "t": "Medida provisória abre crédito de R$ 3 bilhões para precatórios do Fundef",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/medida-provisoria-abre-credito-de-r-3-bilhoes-para-precatorios-do-fundef",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "Foi publicada no Diário Oficial da União (DOU) a Medida Provisória 1.409/2026, que abre crédito extraordinário de R$ 3.02 bilhões para antecipação da última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério (Fundef). Esses precatórios decorrem de dívidas reconhecidas pela Justiça por diferenças na complementação federal ao antigo fundo de ensino. Publicada em edição extra do DOU na quinta-feira (24), a MP libera um crédito total de R$ 3.023.168.294,00 para o cumprimento de sentenças judiciais ligadas ao termo de acordo que antecipa, para 2026, o pagamento dessas parcelas. Assinada pelo presidente Luiz Inácio Lula da Silva, a MP tem três artigos: o primeiro abre o crédito, o segundo informa que os recursos vêm da anulação de dotações orçamentárias do Fundo Nacional de Saúde e o terceiro coloca a medida em vigor na data da publicação. Embora tenha força de lei desde sua publicação, o texto ainda precisará ser submetido ao Congresso Nacional."
-  },
-  {
-   "t": "Comissão aprova projeto que cria cadastro nacional de torcedores",
-   "l": "https://www.camara.leg.br/noticias/1332452-comissao-aprova-projeto-que-cria-cadastro-nacional-de-torcedores",
+   "t": "Lei permite usar vale-cultura em eventos esportivos",
+   "l": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos",
    "f": "Agência Câmara",
    "d": "2026-12-28",
-   "r": "Kayo Magalhães / Câmara dos Deputados Coronel Ulysses apresentou parecer favorável ao projeto A Comissão de Segurança Pública da Câmara dos Deputados aprovou, no dia 16 de dezembro, o Projeto de Lei 6014/25 , que institui o Programa Nacional de Segurança nos Estádios, denominado “Estádio Seguro”, com medidas para prevenir e combater a violência em eventos esportivos. A proposta prevê a criação do Cadastro Nacional de Torcedores (CNT), que será utilizado para identificar os torcedores e vincular a compra de ingressos ao registro individual. Pelo texto, a inscrição no cadastro será exigida para a aquisição de ingressos e o acesso a estádios e arenas em competições oficiais, de forma progressiva. Para isso, serão solicitados documento oficial com foto, CPF e dados biométricos faciais. As informações deverão ser tratadas conforme a Lei Geral de Proteção de Dados Pessoais (LGPD) . O relator, deputado Coronel Ulysses (União-AC), apresentou parecer favorável ao projeto, de autoria do deputado Prof. Reginaldo Veras (PV-DF). Coronel Ulysses afirmou que a violência em eventos esportivos exige..."
+   "r": "Thiago Cristino / Câmara dos Deputados Afonso Hamm, autor do projeto que deu origem à nova lei O vale-cultura já pode ser usado em eventos esportivos. É o que prevê a Lei 15.596/26 , promulgada na quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinco salários mínimos. Antes, o valor só podia ser usado na compra de produtos e serviços culturais. Com a publicação da nova lei, o vale também poderá ser usado em eventos esportivos. O Projeto de Lei 5979/19 , de autoria do deputado Afonso Hamm (PP-RS), deu origem à norma. A Comissão de Constituição e Justiça e de Cidadania aprovou o parecer sobre o projeto em setembro de 2019. A redação final foi aprovada em outubro do mesmo ano. Na justificativa, o autor afirmou: “O esporte é uma das formas de expressão cultural.” A proposta foi aprovada pelo Senado em julho de 2024 e vetada em seguida. O Executivo argumentou que a medida prejudicaria o cumprimento dos objetivos constitucionais referentes ao acesso e à valorização da cultura. Em 17 de dezembro, senadores..."
   },
   {
-   "t": "Motéis, postos e imóveis: os segredos do chefão do tráfico do PCC e do luxo da Turma do Tatuapé",
-   "l": "https://www.estadao.com.br/politica/marcelo-godoy/moteis-postos-e-imoveis-os-segredos-do-chefao-do-trafico-do-pcc-e-do-luxo-da-turma-do-tatuape/",
-   "f": "Estadão",
-   "d": "2026-12-28",
-   "r": "Quando alguém se dispor a escrever a história de como o Primeiro Comando da Capital (PCC) estendeu seus tentáculos pelo Tatuapé e pelo Jardim Anália Franco, as áreas mais ricas da zona leste de São Paulo, será necessário se debruçar sobre as 77 páginas do pedido de prisão que deu origem à Operação Pegasus , deflagrada no último dia 22 pelo Grupo de Atuação Especial de Combate ao Crime Organizado..."
-  },
-  {
-   "t": "Áudio: Integração de prontuários das redes pública e privada vai à sanção",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/integracao-de-prontuarios-das-redes-publica-e-privada-vai-a-sancao",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "Seguiu para sanção presidencial o projeto aprovado pelo Senado que regulamenta a chamada Rede Nacional de Dados em Saúde e unifica, de forma gradual, prontuários das redes pública e privada nas plataformas SUS Digital (PL 6.285/2026 – substitutivo da Câmara dos Deputados). O objetivo da integração é evitar que o paciente tenha problemas ao perder exames ou precise repetir o histórico médico a cada consulta. Isso possibilitará aos médicos e demais profissionais de saúde dar continuidade ao tratamento de seus pacientes sem perda de tempo, de recursos e, muitas vezes, de oportunidades terapêuticas."
-  },
-  {
-   "t": "Áudio: Derrubada de vetos garante recursos do Fust para inclusão digital",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/derrubada-de-vetos-garante-recursos-do-fust-para-inclusao-digital",
-   "f": "Agência Senado",
-   "d": "2026-12-28",
-   "r": "Os recursos do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão ser bloqueados para atender a emergências financeiras. Com a derrubada dos vetos da Presidência da República ao PLP 230/2025, o Congresso Nacional garantiu que esses recursos sejam usados para melhorar o acesso à internet nas escolas públicas, especialmente em áreas rurais e periferias. Volta a valer, também, a prorrogação até 2031 da redução em até 50% da contribuição ao Fust pelas operadoras que investirem recursos próprios em programas do fundo."
-  },
-  {
-   "t": "PT diz que ataque dos EUA a Cuba é criminoso e cobra reação da comunidade internacional",
-   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/pt-diz-que-ataque-dos-eua-a-cuba-e-criminoso-e-cobra-reacao-da-comunidade-internacional/",
-   "f": "Estadão",
-   "d": "2026-12-28",
-   "r": "O Partido dos Trabalhadores (PT) condenou a ofensiva militar dos Estados Unidos contra Cuba e cobrou uma resposta da comunidade internacional. Em nota, o presidente nacional da sigla, Edinho Silva , classificou a ação como “criminosa” e acusou o governo de Donald Trump de violar o direito internacional e a soberania da ilha. Para o partido, a ofensiva integra uma política de tentativa de Trump de..."
-  },
-  {
-   "t": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
-   "l": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "A taxa de inadimplência nas operações de crédito bateu recorde, assim como o indicador de endividamento das famílias. Os números foram divulgados nesta segunda-feira (28) pelo Banco Central (BC). Ao mesmo tempo, o uso do cartão de crédito rotativo atingiu a marca inédita de R$ 425 bilhões até novembro, já superando todo ano passado (recorde anterior). O aumento da inadimplência, do endividamento..."
-  },
-  {
-   "t": "Comissão aprova projeto que institui política de proteção a mulheres ribeirinhas",
-   "l": "https://www.camara.leg.br/noticias/1332443-comissao-aprova-projeto-que-institui-politica-de-protecao-a-mulheres-ribeirinhas",
+   "t": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
+   "l": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
    "f": "Agência Câmara",
    "d": "2026-12-28",
-   "r": "Kayo Magalhães / Câmara dos Deputados Airton Faleiro recomendou a aprovação do projeto A Comissão da Amazônia e dos Povos Originários e Tradicionais da Câmara dos Deputados aprovou, no dia 15 de dezembro, o Projeto de Lei 2462/26 , que institui a Política Nacional de Proteção, Promoção e Garantia de Direitos das Mulheres Ribeirinhas. A proposta tem o objetivo de assegurar a inclusão social, a justiça territorial e o desenvolvimento sustentável das comunidades ribeirinhas brasileiras. O texto considera mulher ribeirinha aquela que habita áreas rurais ou de difícil acesso às margens de rios, lagos, igarapés e várzeas, tendo sua subsistência, cultura e organização social vinculadas ao ambiente aquático e florestal. O relator, deputado Airton Faleiro (PT-PA), recomendou a aprovação do projeto, de autoria da deputada Dilvanda Faro (PT-PA). “As comunidades ribeirinhas são populações tradicionais não indígenas que vivem às margens dos rios, lagos e igarapés, com forte presença na Região Amazônica. O modo de vida dessas populações é ditado diretamente pela sua relação com as águas e pela..."
+   "r": "Jaelson Lucas/AEN Dinheiro será usado para pagar dívidas com o antigo Fundef A Medida Provisória (MP) 1409/26 abre crédito extraordinário de R$ 3,02 bilhões para antecipar a última parcela dos precatórios do antigo Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério (Fundef). Esses precatórios pagam dívidas reconhecidas pela Justiça por diferenças na complementação federal ao antigo fundo de ensino. A MP, publicada em edição extra do Diário Oficial da União na quinta-feira (24), libera um crédito total de R$ 3.023.168.294,00 para cumprir as sentenças judiciais ligadas ao acordo que antecipa, para 2026, o pagamento dessas parcelas. Os recursos vêm da anulação de dotações orçamentárias do Fundo Nacional de Saúde. Próximos passos A MP já está em vigor, mas precisa ser aprovada por deputados e senadores para virar lei. O texto será analisado por uma comissão mista e, depois, pelos plenários da Câmara e do Senado. Saiba mais sobre a tramitação de medidas provisórias *Com informações da Agência Senado"
   },
   {
-   "t": "Governo Lula condena ataques dos EUA a Cuba e cobra fim do bloqueio econômico",
-   "l": "https://www.gazetadopovo.com.br/republica/governo-lula-condena-ataques-dos-eua-a-cuba-e-cobra-fim-do-bloqueio-economico/",
-   "f": "Gazeta do Povo",
+   "t": "Comissão aprova criação de programa para valorizar orientadores na residência médica",
+   "l": "https://www.camara.leg.br/noticias/1332436-comissao-aprova-criacao-de-programa-para-valorizar-orientadores-na-residencia-medica",
+   "f": "Agência Câmara",
    "d": "2026-12-28",
-   "r": "O Itamaraty classificou a ofensiva americana contra Cuba como uma violação do direito internacional e pediu a cessação das hostilidades."
+   "r": "Kayo Magalhães / Câmara dos Deputados Beto Preto: a iniciativa contribui para a fixação de profissionais qualificados nos programas de residência A Comissão de Saúde da Câmara dos Deputados aprovou, no dia 9 de dezembro, o Projeto de Lei 967/26 , que institui a Política Nacional de Qualificação e Valorização da Preceptoria na Residência Médica. A proposta estabelece regras e padrões mínimos para os médicos responsáveis pela supervisão e orientação dos residentes durante a prática clínica (preceptores). Regras De acordo com o projeto, para atuar como preceptor, o profissional deve ter registro no conselho regional, título de especialista e pelo menos três anos de experiência na área. O texto também exige que os programas de residência garantam carga horária exclusiva para a supervisão e mantenham uma proporção adequada entre alunos e orientadores. As instituições que descumprirem as normas estarão sujeitas a penalidades como advertência, suspensão de novas vagas ou descredenciamento do programa. A fiscalização e a regulamentação dessas regras caberão à Comissão Nacional de Residência..."
   },
   {
-   "t": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias da ofensiva de Trump",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/28/nota-itamaraty-ataque-dos-eua-a-cuba.ghtml",
-   "f": "G1",
+   "t": "Lei fixa idade máxima para ingresso nas polícias e nos bombeiros militares",
+   "l": "https://www.camara.leg.br/noticias/1332844-lei-fixa-idade-maxima-para-ingresso-nas-policias-e-nos-bombeiros-militares",
+   "f": "Agência Câmara",
    "d": "2026-12-28",
-   "r": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias O governo brasileiro condenou \"nos mais veementes termos\", nesta segunda-feira (28), os ataques militares realizados pelos Estados Unidos contra Cuba. Em nota oficial divulgada pelo Ministério das Relações Exteriores, o Brasil classificou a ofensiva ordenada pelo presidente norte-americano Donald Trump..."
+   "r": "Chico Valdiner/Governo de Mato Grosso A norma alterou a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares A idade máxima para concorrer a uma vaga nas polícias militares e nos corpos de bombeiros militares dos estados e do Distrito Federal será de 35 anos. No caso dos oficiais médicos, de saúde ou de outras especialidades, o limite será de 40 anos. A Lei 15.598/26 , que estabelece esses limites, foi promulgada e publicada em edição extra do Diário Oficial da União de quarta-feira (23). A norma alterou a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares. Antes, os estados definiam os limites de idade para ingresso nessas corporações, geralmente entre 25 e 35 anos. Com a nova lei, valerá a idade do candidato na data de publicação do edital do concurso público, e não na data de inscrição. Veto A norma teve origem no Projeto de Lei 1469/20, do deputado Guilherme Derrite (PP-SP). \"Nos dias atuais, a lei orgânica revela-se totalmente anacrônica e, em última análise, inconstitucional”, defendeu Derrite na justificativa da..."
   },
   {
-   "t": "Ministro de Lula condena ataque dos EUA a instalações militares em Cuba",
-   "l": "https://www.gazetadopovo.com.br/republica/ministro-de-lula-condena-ataque-dos-eua-a-instalacoes-militares-em-cuba/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-28",
-   "r": "José Guimarães afirmou que o ataque dos EUA a Cuba ameaça a estabilidade da América Latina e defendeu a soberania da ilha."
-  },
-  {
-   "t": "Amorim diz que ataque militar dos EUA a Cuba viola direito internacional e pode gerar 'consequências graves'",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/28/amorim-diz-que-ataque-militar-dos-eua-a-cuba-viola-direito-internacional-e-pode-gerar-consequencias-graves.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Celso Amorim condena ação dos EUA O assessor especial da Presidência para assuntos internacionais, Celso Amorim, afirmou nesta segunda-feira (28) que o ataque militar dos Estados Unidos contra Cuba viola a Carta das Nações Unidas (ONU) e representa uma \"séria ameaça à paz na região\". Ao comentar a ofensiva anunciada pelo presidente norte-americano Donald Trump, Amorim avaliou o cenário como o..."
-  },
-  {
-   "t": "Lula busca equilibrar alas rivais do PT de SP e do Nordeste em novo governo",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-mantem-equilibrio-entre-alas-rivais-do-pt-e-do-nordeste-em-novo-governo.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "Apesar do fortalecimento do PT no Nordeste e de nova derrota em São Paulo, a correlação de forças entre os dois campos rivais deve se manter praticamente igual no próximo governo Lula. Leia mais (12/28/2026 - 06h00)"
-  },
-  {
-   "t": "Polícia descarta elo de ex-funcionário da Transwolff com furto a escritório de Milton Leite",
-   "l": "https://www.estadao.com.br/politica/policia-descarta-elo-de-ex-funcionario-da-transwolff-com-furto-a-escritorio-de-milton-leite/",
-   "f": "Estadão",
-   "d": "2026-12-28",
-   "r": "A Polícia Civil de São Paulo descartou o envolvimento de um ex-funcionário da Transwolff no furto ao escritório do ex-presidente da Câmara Municipal Milton Leite , preso por suspeita de envolvimento com o Primeiro Comando da Capital (PCC) e apontado como “verdadeiro dono” da empresa de ônibus. O ex-funcionário da Transwolff chegou a ser alvo de um mandado de busca no último mês, e o carro de seu..."
-  },
-  {
-   "t": "Processos sobre facções criminosas no Brasil batem recorde em 2026",
-   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/processos-sobre-faccoes-criminosas-no-brasil-batem-recorde-em-2026/",
-   "f": "Estadão",
-   "d": "2026-12-28",
-   "r": "O número de novas ações judiciais sobre organizações criminosas bateu recorde em 2026 com uma média de 72 por dia, segundo dados do Conselho Nacional de Justiça ( CNJ ). De janeiro a novembro deste ano, 24,2 mil casos chegaram aos tribunais do País, 11% a mais do que em 2025 inteiro. Se o ritmo de 2026 se mantiver, o ano se encerrará com 26,4 mil novos processos envolvendo facções como o PCC e o..."
-  },
-  {
-   "t": "Governo Trump pode ter algo a esconder sobre fuga de Flávio, diz deputada dos EUA",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-pode-ter-algo-a-esconder-sobre-fuga-de-flavio-diz-deputada-dos-eua.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "Há mais de um mês, um grupo de 25 deputados democratas dos Estados Unidos espera que o governo Donald Trump responda se ajudou o senador Flávio Bolsonaro (PL-RJ) a deixar o Brasil e a entrar no país após a derrota para Lula (PT) no segundo turno da eleição presidencial deste ano. Leia mais (12/28/2026 - 04h00)"
-  },
-  {
-   "t": "Lula chega ao quarto mandato com militância mobilizada e pressão na economia",
-   "l": "https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/lula-chega-ao-quarto-mandato-com-militancia-mobilizada-e-pressao-na-economia.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "Lula chega ao final de 2026 pensando em seu próximo e último mandato, ao mesmo tempo em que precisa lidar com questões inerciais trazidas dos últimos anos. No pronunciamento oficial de Natal , o presidente celebrou o fim da escala 6x1 e a proibição das bets, prometeu tarifa zero no transporte público aos fins de semana e admitiu que o custo de vida ainda está alto. Lula dará início ao novo..."
-  },
-  {
-   "t": "Ministro Fachin encerra inquérito das fake news mas mantém investigações abertas",
-   "l": "https://www.gazetadopovo.com.br/republica/ministro-fachin-encerra-inquerito-das-fake-news-mas-mantem-investigacoes-abertas/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-28",
-   "r": "Ministro Edson Fachin arquiva o inquérito das fake news, mas legado de Moraes segue em 104 desdobramentos que serão analisados individualmente pelo STF."
-  },
-  {
-   "t": "Filha humaniza Temer em documentário laudatório sobre seu governo dirigido por Bruno Barreto",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/filha-humaniza-temer-em-documentario-laudatorio-sobre-seu-governo-dirigido-por-bruno-barreto.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "\"Por incrível que pareça, a ideia foi minha\", conta Bruno Barreto, sobre a gênese de \"963 Dias\", o documentário que dirigiu a respeito do governo Michel Temer , que estreia nesta segunda (28) no UOL Play. O título faz alusão à duração da gestão, de 12 de maio de 2016 a 1º de janeiro de 2019. Leia mais (12/27/2026 - 23h00)"
-  },
-  {
-   "t": "Inquérito das fake news acaba, mas deixa legado de Moraes em mais de 100 procedimentos para 2027",
-   "l": "https://www.gazetadopovo.com.br/republica/inquerito-das-fake-news-acaba-mas-deixa-legado-de-moraes-em-mais-de-100-procedimentos-para-2027/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-28",
-   "r": "Arquivamento da investigação conhecida como “inquérito do fim do mundo”, encerra procedimento original, mas não elimina desdobramentos."
-  },
-  {
-   "t": "Carlos fica de fora da ceia de Natal na casa de Bolsonaro e se queixa nas redes",
-   "l": "https://www.gazetadopovo.com.br/republica/carlos-fica-de-fora-da-ceia-de-natal-na-casa-de-bolsonaro-e-se-queixa-nas-redes/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-27",
-   "r": "Carlos Bolsonaro postou que pedidos de visita nem sempre passam por Jair Bolsonaro e Renan contou que convites partiram de Michelle."
-  },
-  {
-   "t": "Rússia liberta jogadora e mais 5 brasileiros em troca de espião preso no Brasil",
-   "l": "https://www.gazetadopovo.com.br/republica/russia-liberta-jogadora-e-mais-5-brasileiros-em-troca-de-espiao-preso-no-brasil/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-27",
-   "r": "Letícia Villar, a Lelê, chegou ao Brasil com mais cinco brasileiros em avião russo que levou de volta o espião Sergey Cherkasov."
-  },
-  {
-   "t": "Lula 4 deve chegar a 41 ministérios e caminha para bater recorde da gestão Dilma Rousseff",
-   "l": "https://www.estadao.com.br/politica/lula-4-deve-chegar-a-41-ministerios-e-caminha-para-bater-recorde-da-gestao-dilma-rousseff/",
-   "f": "Estadão",
-   "d": "2026-12-27",
-   "r": "O quarto mandato do presidente Luiz Inácio Lula da Silva (PT) deve bater o recorde do número de ministérios desde a redemocratização. A criação de três novas pastas já anunciadas pelo petista elevará o número de ministros para 41, superando os 39 registrados nos dois governos de Dilma Rousseff (PT). Lula anunciou na quarta-feira , 23, a criação do Ministério dos Direitos e Proteção à Pessoa Idosa..."
-  },
-  {
-   "t": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+   "t": "Presidente da CRE prega diálogo após ataque dos EUA a Cuba",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
    "f": "Agência Senado",
-   "d": "2026-12-27",
-   "r": "A Secretaria de Relações Públicas do Senado realizou, na manhã deste domingo (27), no Congresso Nacional, o ensaio geral para a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. Responsável pela organização da cerimônia, a equipe simulou roteiros para dias de sol e de chuva e fez ajustes no posicionamento e na movimentação das autoridades. Pela primeira vez, a posse presidencial será realizada em 5 de janeiro. A sessão solene do Congresso está prevista para as 9h30. A expectativa da organização do evento e do governo do Distrito Federal é que entre 500 mil e 1 milhão de pessoas compareçam à Esplanada dos Ministérios para acompanhar a posse de Lula, que iniciará seu quarto mandato, além das apresentações culturais previstas ao longo do dia. A diretora-geral do Senado, Ilana Trombka, acompanhou o ensaio, que contou com a participação de representantes do Palácio do Planalto, do Itamaraty, da Polícia Federal e das Forças Armadas. O analista legislativo Clóvis Sabino, da Secretaria de Relações Públicas, representou o presidente da República durante o..."
+   "d": "2026-12-28",
+   "r": "Diante do ataque aéreo dos Estados Unidos a Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informações. Ele disse que há espaço para a diplomacia parlamentar contribuir para a defesa da paz e da estabilidade regional. — Pretendo recorrer aos canais de diálogo que estabelecemos durante nossa missão do Tarifaço em Washington, especialmente com o senador Chris Coons, futuro presidente da comissão de relações exteriores do Senado americano — disse Nelsinho Trad. O senador disse que buscará entender como o Congresso dos EUA atuará diante da nova crise, quais as perspectivas de contenção do conflito e os possíveis efeitos para os países da América Latina. Outros senadores reagiram pelas redes sociais. O senador Randolfe Rodrigues (PT-AP) classificou como “covardia” o ataque a Cuba e disse que o direito internacional foi “ofendido e rasgado” pelo presidente norte-americano, Donald Trump. O senador lembrou que Cuba sempre foi..."
   },
   {
-   "t": "Lula diz que ‘homem verdadeiro’ não deixa mulher pagar conta",
-   "l": "https://www.estadao.com.br/politica/lula-diz-que-homem-verdadeiro-nao-deixa-mulher-pagar-conta-npr/",
-   "f": "Estadão",
-   "d": "2026-12-27",
-   "r": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva (PT) disse, em uma transmissão ao vivo no sábado, 26, que “um homem verdadeiro não deixa a mulher pagar uma conta”. O petista fez o comentário ao recomendar a casais o restaurante de um amigo, durante uma live com o deputado André Janones (Rede-MG). Lula sugeriu que os homens levassem as companheiras no Casa do Saulo, restaurante do chef Saulo..."
+   "t": "Áudio: CCT analisa projeto de combate à violência digital contra mulheres",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/cct-analisa-projeto-de-combate-a-violencia-digital-contra-mulheres",
+   "f": "Agência Senado",
+   "d": "2026-12-28",
+   "r": "Aguarda votação na Comissão de Ciência e Tecnologia do Senado (CCT) um projeto de lei que tem o objetivo de combater a violência contra meninas e mulheres na internet (PL 2/2026). Ouça o áudio."
   },
   {
-   "t": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
-   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
-   "f": "Agência Brasil",
-   "d": "2026-12-26",
-   "r": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027. Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (PT), governadora do Rio Grande Norte em fim de mandato, indicada para o Ministério das Mulheres. Notícias relacionadas: Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros. Com mais esses dois nomes, até o momento, já estão confirmadas 20 indicações para o primeiro escalão do quarto mandato de Lula, que começa no dia 5 de janeiro. Durante a live apresentada ao lado do deputado federal André Janones (Rede-MG), o presidente destacou que está com quase todos os nomes definidos para assumir os ministérios, mas que deixará os próximos anúncios para o dia 30 de dezembro, às vésperas o Ano Novo, em uma provável nova live . \"Eu não posso começar o ano novo com notícia velha\", brincou. Embora o número final de pastas não esteja oficialmente definido, elas podem..."
+   "t": "Vale-cultura já pode ser usado em eventos esportivos",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
+   "f": "Agência Senado",
+   "d": "2026-12-28",
+   "r": "O uso do vale-cultura em eventos esportivos já está valendo. É o que determina a Lei 15.596, de 2026, promulgada na última quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinco salários mínimos. Antes, o valor só poderia ser usado na compra de produtos e serviços culturais. Com a publicação da nova lei, também será possível usar o vale para eventos esportivos. O PL 5.979/2019, que originou a norma, foi aprovado pelo Senado em julho de 2024 e vetado em seguida. O Executivo argumentou que a medida prejudicaria o cumprimento dos objetivos constitucionais referentes ao acesso e à valorização da cultura. No dia 17 de dezembro, em sessão do Congresso, senadores e deputados derrubaram o veto, retomando a mudança prevista no projeto. Como funciona O vale-cultura é um benefício facultativo pago pelas empresas. O valor é depositado mensalmente em cartão magnético do trabalhador para aquisição de produtos e serviços culturais (e agora também esportivos). O benefício é cumulativo e não tem prazo de validade...."
+  },
+  {
+   "t": "Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica",
+   "l": "https://www.camara.leg.br/noticias/1332856-hugo-motta-condena-ataques-dos-estados-unidos-contra-cuba-e-defende-solucao-pacifica",
+   "f": "Agência Câmara",
+   "d": "2026-12-28",
+   "r": "Kayo Magalhães / Câmara dos Deputados O presidente da Câmara, Hugo Motta O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), condenou, em nota, os ataques militares dos Estados Unidos contra Cuba. Ele afirmou que as ações são injustificadas, contrariam tratados internacionais e ferem os princípios da Carta das Nações Unidas para a preservação da paz. Motta disse que a Câmara reafirma seu compromisso com o direito internacional, a soberania das nações e a autodeterminação dos povos. Segundo ele, a América Latina e o Caribe devem permanecer uma zona de paz, com controvérsias resolvidas pelo diálogo. O presidente da Câmara também manifestou confiança na atuação da diplomacia brasileira para ajudar a encerrar as hostilidades e construir uma solução pacífica."
+  },
+  {
+   "t": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim",
+   "l": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml",
+   "f": "G1",
+   "d": "2026-12-28",
+   "r": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba O assessor especial da Presidência para assuntos internacionais, Celso Amorim, disse que o presidente Luiz Inácio Lula da Silva (PT) planeja divulgar uma carta aberta aos membros do Conselho de Segurança das Nações Unidas (ONU) após o ataque militar dos Estados Unidos contra Cuba. A informação foi dada em..."
+  },
+  {
+   "t": "Áudio: Projeto cria campanha de conscientização sobre alergias alimentares",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/projeto-cria-campanha-de-conscientizacao-sobre-alergias-alimentares",
+   "f": "Agência Senado",
+   "d": "2026-12-28",
+   "r": "Está pronto para votação no Plenário do Senado o projeto de lei que cria a Campanha de Conscientização sobre Alergias Alimentares, a ser realizada anualmente no mês de maio. O projeto (PL 6.045/2023) recebeu parecer favorável da senadora Mara Gabrilli (PSD-SP). Ouça o áudio."
+  },
+  {
+   "t": "'É patético', diz Guga Chacra sobre justificativa de Trump para atacar Cuba",
+   "l": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/patetico-esse-argumento-diz-guga-chacra-sobre-justificativa-de-trump-para-atacar-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-28",
+   "r": "Guga Chacra: 'Absolutamente ninguém acredita que Cuba oferecesse ameaça aos EUA' O argumento do presidente dos Estados Unidos, Donald Trump, de que Cuba representa uma ameaça militar ao país não se sustenta, avalia o comentarista de política internacional da GloboNews Guga Chacra. Em análise no Estúdio i, desta segunda-feira (28), Chacra afirmou que Cuba não tem capacidade militar nem intenção de..."
+  },
+  {
+   "t": "Salário mínimo será de R$ 1.743 em 2027",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
+   "f": "Agência Senado",
+   "d": "2026-12-28",
+   "r": "A partir de 1º de janeiro de 2027, o salário mínimo será de R$ 1.743,00. O decreto com o novo valor foi publicado em edição extra do Diário oficial da União, na quarta-feira (23). O valor corresponde a 7,53% de aumento em relação ao salário mínimo atual, de R$ 1.621,00. Além de beneficiar trabalhadores com carteira assinada, o aumento alcança aposentadorias, pensões e auxílios do INSS. As projeções para 2026 mostram uma inflação em torno de 5%."
+  },
+  {
+   "t": "Ataque dos EUA a Cuba: Itamaraty diz que não há registros de brasileiros feridos e que embaixada em Havana funciona normalmente",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-embaixada-do-brasil-em-havana-diz-nao-haver-registros-de-brasileiros-feridos.ghtml",
+   "f": "G1",
+   "d": "2026-12-28",
+   "r": "O Ministério das Relações Exteriores informou nesta segunda-feira (28) que não há registros de cidadãos brasileiros atingidos pelo ataque militar realizado pelos Estados Unidos contra alvos em Havana, capital de Cuba. À GloboNews, o Itamaraty disse ainda que a representação diplomática do país na ilha caribenha não sofreu impactos em sua rotina e funciona normalmente. Segundo o embaixador..."
+  },
+  {
+   "t": "Áudio: Votação de recursos da segurança pública para guardas municipais fica para 2027",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/votacao-de-recursos-da-seguranca-publica-para-guardas-municipais-fica-para-2027",
+   "f": "Agência Senado",
+   "d": "2026-12-28",
+   "r": "A Comissão de Segurança Pública (CSP) adiou a votação de dois projetos de lei que buscam destinar parte dos recursos do Fundo Nacional de Segurança Pública para a criação ou reestruturação de guardas municipais (PL 2.380/2025 e PL 2.413/2025). O texto que engloba as propostas deve ser votado em 2027 e determina que a verba será voltada ao policiamento comunitário, à mediação de conflitos, à justiça restaurativa e à cultura da paz."
   }
  ],
  "mundo": [
   {
-   "t": "Trump diz que ataque dos EUA a Cuba foi um completo sucesso; AO VIVO",
-   "l": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Trump diz que ataque dos EUA a Cuba foi um completo sucesso; AO VIVO Mais cedo, Trump anunciou que ofensiva destruiu instalações militares em Havana. Governo cubano nega que houvesse armas ofensivas no local e diz que uma pessoa ficou ferida. Não há indícios de invasão terrestre. Os Estados Unidos lançaram um ataque militar contra Cuba nesta segunda-feira (28). Fotos mostraram colunas de fumaça..."
-  },
-  {
-   "t": "Trump diz que ataque contra Cuba foi um 'completo sucesso'",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-coletiva-ataque-eua-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Trump anuncia ataque militar dos EUA contra Cuba O presidente dos Estados Unidos, Donald Trump, fez nesta segunda-feira (28) um pronunciamento sobre o ataque militar lançado contra Cuba durante a madrugada. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp AO VIVO: tudo sobre o ataque dos EUA contra Cuba Trump poderia ter atacado Cuba? O que diz o direito internacional Trump afirmou que..."
-  },
-  {
-   "t": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-   "l": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+   "t": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "l": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
-   "d": "2026-12-28",
-   "r": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared."
+   "d": "2026-12-29",
+   "r": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border."
   },
   {
-   "t": "Manifestantes fazem ato em apoio a Cuba em frente ao Consulado dos EUA em SP",
-   "l": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/manifestantes-fazem-ato-em-apoio-a-cuba-em-frente-ao-consulado-dos-eua-em-sp.ghtml",
+   "t": "Brasil, México e Canadá pedem moderação após ataque dos EUA a Cuba",
+   "l": "https://www.dw.com/pt-br/brasil-méxico-e-canadá-pedem-moderação-após-ataque-dos-eua-a-cuba/a-80312650?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-29",
+   "r": "Em declaração conjunta, os três países também se mostram dispostos a apoiar e facilitar o diálogo e defendem desescalada das ações."
+  },
+  {
+   "t": "Rússia e Ucrânia devem trocar 700 prisioneiros de guerra em meio a alerta de novo ataque russo",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml",
    "f": "G1",
-   "d": "2026-12-28",
-   "r": "PM acompanha manifestação em apoio a Cuba em frente ao Consulado dos Estados Unidos. Reprodução/PM Um grupo de manifestantes faz um protesto em apoio a Cuba na manhã desta segunda-feira (28), em frente ao Consulado dos Estados Unidos, na Rua Henri Dunant, em Santo Amaro, na Zona Sul de São Paulo. A manifestação ocorre após os Estados Unidos realizarem um ataque militar contra Cuba nesta..."
+   "d": "2026-12-29",
+   "r": "Rússia retoma bombardeios contra a Ucrânia após trégua de Natal; ataques deixam mortos Jornal Nacional/ Reprodução A Rússia e a Ucrânia devem trocar 700 prisioneiros de guerra afirmou Davyd Arakhamia, líder do partido governista no Parlamento ucraniano, nesta terça-feira (29). A troca está prevista para ocorrer um dia antes do início de uma trégua de Ano Novo e em meio a um alerta do governo..."
   },
   {
-   "t": "EUA atacam Cuba e ameaçam com novas ações militares",
-   "l": "https://www.dw.com/pt-br/eua-atacam-cuba-e-ameaçam-com-novas-ações-militares/live-80303215?maca=bra-rss-br-all-1030-rdf",
+   "t": "Vaticano diz que papa Leão XIV ganhou cão de presente e divulga FOTOS",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/vaticano-se-pronuncia-cao-papa-leao-xiv-divulga-fotos.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Max, cão presenteado ao papa Leão XIV. Divulgação/Vaticano O Vaticano afirmou nesta terça-feira (29) que o papa Leão XIV ganhou um cão de presente nas últimas semanas e divulgou novas imagens do animal, um filhote da raça chow chow que tem seis meses de idade. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A Santa Sé afirmou que o cão foi um presente anônimo destinado a Leão XIV e..."
+  },
+  {
+   "t": "VÍDEO: câmera de segurança flagra momento de ataque dos EUA em Cuba",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/video-flagra-momento-ataque-eua-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Câmera de segurança flagra momento do bombardeio dos EUA em Cuba Imagens de câmeras de segurança de uma academia nas proximidades do Porto de Havana flagraram o momento do ataque militar dos Estados Unidos contra Cuba na madrugada de na segunda-feira (28). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O vídeo mostra diversos clarões e é possível ouvir o barulho de várias explosões...."
+  },
+  {
+   "t": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "l": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "One survivor was recovered after the plane came down on Monday, authorities say."
+  },
+  {
+   "t": "Como Rússia e China podem se beneficiar de ataque dos EUA a Cuba",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/como-russia-e-china-podem-se-beneficiar-de-ataque-dos-eua-a-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Ataque a Cuba teve interesses estratégicos, políticos e econômicos, dizem especialistas A ofensiva militar contra Cuba — que teve, segundo o governo Trump, o objetivo de neutralizar um suposto programa cubano de drones e mísseis que representaria uma ameaça à segurança nacional dos Estados Unidos — pode acabar favorecendo os interesses geopolíticos de Rússia e China, mesmo que as duas potências..."
+  },
+  {
+   "t": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia; VÍDEO",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/menino-de-11-anos-novo-lider-espiritual-mongolia.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia A Mongólia reconheceu nesta terça-feira (29) um menino de 11 anos como novo líder espiritual do país, identificando-o como a 10ª reencarnação de uma figura conhecida como Jebtsundamba Khutuktu, ou Bogd Gegeen, em um ritual secular que pode provocar tensões com a China. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp..."
+  },
+  {
+   "t": "Conselho de Segurança fará reunião de emergência sobre Cuba",
+   "l": "https://www.dw.com/pt-br/conselho-de-segurança-fará-reunião-de-emergência-sobre-cuba/live-80303215?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-29",
+   "r": "China e Rússia, dois membros permanentes do Conselho, solicitaram a reunião devido ao \"uso ilegal da força pelos EUA contra Cuba\"."
+  },
+  {
+   "t": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/o-que-o-inedito-ataque-direto-dos-eua-a-cuba-representa-para-o-brasil-e-a-america-latina.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Departamento de Estado divulga alertas para embaixadas americanas por causa de protestos contra ataque a Cuba nos próximos dias Ao anunciar, nesta segunda-feira (28), que os Estados Unidos lançaram um ataque militar contra Cuba, o presidente Donald Trump deu um passo que seus antecessores na Casa Branca evitaram por quase sete décadas. Acompanhe ao vivo a cobertura dos ataques dos EUA em Cuba Nas..."
+  },
+  {
+   "t": "Trump pode atacar Cuba sem autorização do Congresso? Entenda o que diz a lei nos EUA",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/trump-pode-atacar-cuba-sem-autorizacao-do-congresso-entenda-o-que-diz-a-lei-nos-eua.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Ataque à Cuba: parlamentares democratas e republicanos se uniram em críticas a Trump De acordo com a separação de Poderes prevista na Constituição dos EUA, é o Congresso — e não a Casa Branca — que tem o poder de declarar guerra contra uma força inimiga. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Isso não parece ser um problema, contudo, para o presidente dos EUA, Donald Trump,..."
+  },
+  {
+   "t": "O que esperar da agenda cultural de 2027 na Europa",
+   "l": "https://www.dw.com/pt-br/o-que-esperar-da-agenda-cultural-de-2027-na-europa/a-80230517?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-29",
+   "r": "Ano será especial para fãs de David Bowie e da música clássica. Em Berlim, o famoso Museu de Pérgamo reabrirá algumas de suas alas após anos de reformas."
+  },
+  {
+   "t": "EUA elevam alerta de viagem para Cuba, citando risco de distúrbios",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/eua-elevam-alerta-de-viagem-para-cuba-citando-risco-de-disturbios.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Os Estados Unidos elevaram nesta segunda-feira (28) seu alerta de viagem para Cuba , advertindo os cidadãos sobre o risco de distúrbios no país caribenho após o bombardeio americano a uma instalação militar em Havana. Leia mais (12/29/2026 - 04h12)"
+  },
+  {
+   "t": "Frei Betto diz que Cuba tem direito a governo autoritário como defesa contra EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/frei-betto-diz-que-cuba-tem-direito-a-governo-autoritario-como-defesa-contra-eua.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Cuba tem direito de ter um governo autoritário. A afirmação é de Frei Betto , frade dominicano e escritor que há 46 anos mantém uma relação estreita com a ilha. Ele defende que o regime de partido único, ainda que problemático, é justificável diante do bloqueio econômico permanente imposto pelos Estados Unidos . Leia mais (12/29/2026 - 04h00)"
+  },
+  {
+   "t": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml",
+   "f": "G1",
+   "d": "2026-12-29",
+   "r": "Drone russo atinge a Ucrânia; três pessoas morreram Reuters Bombardeios russos mataram sete pessoas na Ucrânia e deixaram a capital, Kiev, sem energia elétrica, disseram representantes locais nesta segunda-feira (28). Autoridades ucranianas disseram também que Moscou está preparando um grande ataque com mísseis antes que o segundo de três cessar-fogos temporários durante o período de festas entre..."
+  },
+  {
+   "t": "Why has the US struck Cuba and what do we know so far?",
+   "l": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+  },
+  {
+   "t": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "l": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland."
+  },
+  {
+   "t": "Putin admite que míssil da Rússia invadiu espaço aéreo da Finlândia",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "O presidente da Rússia , Vladimir Putin , reconheceu nesta segunda-feira (28) a responsabilidade de seu país pela entrada de um míssil de cruzeiro no espaço aéreo da Finlândia na semana passada. Em conversa por telefone com o presidente finlandês, Alexander Stubb, o russo atribuiu o episódio a uma falha técnica. Leia mais (12/28/2026 - 23h06)"
+  },
+  {
+   "t": "Ataque a Cuba mostra à América Latina que não se pode confiar nos EUA, diz ex-assessor de Obama",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-a-cuba-mostra-a-america-latina-que-nao-se-pode-confiar-nos-eua-diz-ex-assessor-de-obama.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Há 12 anos, o diplomata americano Ricardo Zúñiga participava das negociações secretas que culminaram no anúncio da histórica reaproximação entre os Estados Unidos e Cuba , sob os governos de Barack Obama e Raúl Castro. Questionado sobre o que sentiu ao acordar nesta segunda-feira (28) com a notícia de que os Estados Unidos bombardearam Havana, descreveu em uma palavra: \"deprimente\". Leia mais..."
+  },
+  {
+   "t": "Apreço da esquerda por Cuba vai de amizade de Lula e Fidel a sentimento anti-EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/apreco-da-esquerda-por-cuba-vai-de-amizade-de-lula-e-fidel-a-sentimento-anti-eua.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Em março de 1990, Lula (PT) e sua mulher, Marisa Letícia, receberam Fidel Castro para almoçar em São Bernardo do Campo (SP). Uma reportagem publicada pela Folha no dia seguinte relata que o líder cubano elogiou o frango com polenta servido. Do lado de fora, uma pequena multidão. Alguém protestou jogando dois ovos contra a casa, e muito mais gente aplaudiu quando os dois políticos saíram à sacada...."
+  },
+  {
+   "t": "Memórias de Sonia Gandhi aproximam drama familiar e história política da Índia",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/memorias-de-sonia-gandhi-aproximam-drama-familiar-e-historia-politica-da-india.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Em 1965, Sonia Maino tinha 19 anos e estudava inglês em Cambridge quando conheceu Rajiv Gandhi, um jovem indiano de família influente. Apaixonaram-se, casaram-se três anos depois e foram viver em Nova Déli . Para ela, significava deixar a Itália , aprender uma nova língua, adaptar-se a costumes desconhecidos e construir uma vida longe de casa. Leia mais (12/28/2026 - 23h00)"
+  },
+  {
+   "t": "Documentário da Folha mostra Cuba em crise por falta de comida, água e luz; assista",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/documentario-da-folha-mostra-cuba-em-crise-por-falta-de-comida-agua-e-luz-assista.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "Organismos internacionais alertam que Cuba está se transformando em uma Gaza silenciosa . Um país sob um ataque feroz e implacável da maior potência do mundo, os Estados Unidos , onde as bombas explodem na forma de falta de energia, água, remédios, comida e esperança. Leia mais (12/28/2026 - 23h00)"
+  },
+  {
+   "t": "Saiba quem são os nomes mais influentes do regime de Cuba",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/saiba-quem-sao-os-nomes-mais-influentes-do-regime-de-cuba.shtml",
+   "f": "Folha",
+   "d": "2026-12-29",
+   "r": "O bombardeio dos Estados Unidos a Cuba nesta segunda-feira (28) foi ápice de uma escalada que, ao longo de 2026, incluiu o bloqueio ao fornecimento de petróleo e o indiciamento, pelo presidente americano Donald Trump , do ex-líder cubano Raúl Castro , que segue um dos mais importantes símbolos da revolução na ilha. Leia mais (12/28/2026 - 23h00)"
+  },
+  {
+   "t": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "l": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding."
+  },
+  {
+   "t": "Bombs and severed ties: What's next after US strikes on Cuba?",
+   "l": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning."
+  },
+  {
+   "t": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-29",
+   "r": "O presidente Luiz Inácio Lula da Silva fez um apelo aos membros do Conselho de Segurança das Nações Unidas (ONU) para que intervenham na busca pela paz e pelo multilateralismo. A declaração ocorre após os ataques dos Estados Unidos contra Cuba na manhã desta segunda-feira (28). Em uma carta aberta endereçada aos membros permanentes do Conselho, Lula afirmou que “as ações militares dos Estados Unidos contra Cuba afrontam a preservação da América Latina e do Caribe como zona de paz e desafiam novamente o Conselho de Segurança da ONU”. >> Siga o canal da Agência Brasil no WhatsApp O presidente afirmou ainda que “o Conselho tem a obrigação de resgatar a força do multilateralismo e a credibilidade da ONU, citou o embargo contra a ilha e criticou o poder de veto dos países permanentes. Para ele, esse poder é usado de forma abusiva e “só beneficia aqueles que desejam dividir o mundo em zonas de influência”. Lula também pediu, na carta, que o Conselho se reúna urgentemente. Há uma reunião do Conselho marcada para esta terça-feira (29) às 10h no horário de Nova York, 12h no horário de..."
+  },
+  {
+   "t": "How Canada is turning its cultural hits into a soft power play",
+   "l": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty."
+  },
+  {
+   "t": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "l": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-29",
+   "r": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka."
+  },
+  {
+   "t": "Entidades de comunicação do Brasil condenam ataques dos EUA a Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/entidades-de-comunicacao-do-brasil-condenam-ataques-dos-eua-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-28",
+   "r": "Entidades de jornalismo e de comunicação brasileiras condenaram, nesta segunda-feira (28), o ataque feito pelos Estados Unidos à Cuba, na última noite. A Associação Brasileira de Imprensa (ABI) classificou a agressão como “ação covarde e injustificável”. Notícias relacionadas: Embaixador apela para países deterem guerra de Trump contra Cuba. Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba. Oposição quer restringir poder de guerra de Trump após agressão a Cuba. “Sob o pretexto de destruir drones e equipamentos militares cubanos, constitui flagrante violação do direito internacional, da Carta das Nações Unidas e da soberania do povo cubano. A ABI condena com veemência essa nova investida militar do governo Trump contra Cuba, que vem se somar ao bloqueio econômico, comercial e financeiro imposto unilateralmente pelos Estados Unidos”, disse a entidade, em nota. >> Siga o canal da Agência Brasil no WhatsApp A ABI ressaltou as severas restrições de acesso a combustíveis, alimentos e até mesmo medicamentos, causadas pelo bloqueio, levaram o povo cubano a uma grave crise..."
+  },
+  {
+   "t": "Embaixador apela para países deterem guerra de Trump contra Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-28",
+   "r": "O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, apelou, nesta segunda-feira (28), para que a Organização das Nações Unidas (ONU) e os países mais influentes do mundo atuem para deter a guerra do presidente dos Estados Unidos (EUA), Donald Trump, contra Cuba. “A comunidade internacional tem o dever de pôr fim a esse crime contra Cuba”, disse o diplomata, destacando a importância do Brics e do Conselho de Segurança da ONU para barrar uma guerra no Caribe. Notícias relacionadas: Cubanos fazem ato em Havana contra ataques dos Estados Unidos. Oposição quer restringir poder de guerra de Trump após agressão a Cuba. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. “A comunidade internacional, em especial os países do Brics, do Conselho de Segurança e outros muito influentes, pode desempenhar um papel fundamental em deter os planos de guerra contra Cuba”, afirmou Víctor Palomo. >> Siga o canal da Agência Brasil no WhatsApp Em coletiva de imprensa, em Brasília, o diplomata cubano chamou a justificativa dos EUA de que Cuba seria uma ameaça à segurança dos..."
+  },
+  {
+   "t": "Cubanos fazem ato em Havana contra ataques dos Estados Unidos",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
+   "f": "Agência Brasil",
+   "d": "2026-12-28",
+   "r": "Milhares de cubanos se reuniram na noite desta segunda-feira (28) na praça da Dignidade, em Havana, em protesto contra os ataques dos Estados Unidos à ilha. Durante o ato, grupos de trabalhadores, estudantes e aposentados levantaram a bandeira do país e cartazes com frases como “Aqui ninguém se rende”. E caminharam em direção à embaixada dos Estados Unidos na capital cubana. Segundo o Canal Latino-americano e Caribenho (Telesur), também houve manifestações em cidades do interior do país. Notícias relacionadas: Oposição quer restringir poder de guerra de Trump após agressão a Cuba. Cubanos tentam manter rotina após ataque dos Estados Unidos. Cuba rompe relações diplomáticas com os EUA e pede ação da ONU. Falando aos manifestantes da tribuna antiimperialista José Martí, em Havana, o presidente cubano Diáz-Canel acusou os Estados Unidos de violarem o direito internacional e negou que tivesse tentado negociar com Washington após os ataques. >> Siga o canal da Agência Brasil no WhatsApp “Não entramos em diálogo sob pressão, coação ou intimidação”, disse. Díaz-Canel também afirmou que..."
+  },
+  {
+   "t": "Número de palestinos mortos na Faixa de Gaza cruza marca de 75 mil",
+   "l": "https://www.dw.com/pt-br/número-de-palestinos-mortos-na-faixa-de-gaza-cruza-marca-de-75-mil/a-80311021?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-28",
-   "r": "Trump afirma que EUA destruíram instalação militar num \"ataque de precisão\" ao porto de Havana e ameaça com novos ataques se houver retaliação. Cuba chama ação de \"totalmente injustificada\" e rompe relações."
+   "r": "Marca foi atingida após a confirmação da morte de um profissional de saúde palestino. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, 1.849 palestinos foram mortos por Israel desde entrada em vigor de cessar-fogo"
+  },
+  {
+   "t": "Oposição quer restringir poder de guerra de Trump após agressão a Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-28",
+   "r": "A oposição nos Estados Unidos (EUA) promete apresentar resolução no Congresso do país para restringir os poderes de guerra do presidente Donald Trump após a agressão militar contra Cuba realizada na madrugada desta segunda-feira (28). Lideranças democratas criticaram a ação dizendo que o presidente Trump não apresentou motivos que justifiquem uma agressão militar à ilha caribenha. Notícias relacionadas: Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba. Trump diz que Cuba é ameaça e promete devastação caso haja retaliação. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. O líder democrata no Senado, Chuck Schumer, prometeu ações contra o governo a partir do dia 3 de janeiro, quando os parlamentares eleitos em novembro deste ano assumem o Congresso norte-americano. >> Siga o canal da Agência Brasil no WhatsApp “Os senadores democratas vão apresentar imediatamente uma resolução sobre os poderes de guerra determinando que Trump remova nossas forças de hostilidades contra Cuba. E vamos obrigar Rubio, Hegseth e outros integrantes do governo a depor em..."
+  },
+  {
+   "t": "Das sanções às bombas: o que Trump busca com seu ataque a Cuba?",
+   "l": "https://www.dw.com/pt-br/das-sanções-às-bombas-o-que-trump-busca-com-seu-ataque-a-cuba/a-80309658?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-28",
+   "r": "Ataque militar dos EUA contra Cuba abre uma nova fase no longo conflito entre Washington e Havana. O que Trump planeja para o futuro da ilha não está claro."
+  },
+  {
+   "t": "Os 8 países que foram palco de ataques dos EUA desde a volta de Trump",
+   "l": "https://www.dw.com/pt-br/os-8-países-que-foram-palco-de-ataques-dos-eua-desde-a-volta-de-trump/a-80309690?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-28",
+   "r": "Da Somália a Cuba, da Venezuela ao Irã. Presidente ampliou uso do poder militar americano desde que retornou ao poder em 2025, apesar de promessa de campanha de que não iniciaria \"novas guerras\"."
+  },
+  {
+   "t": "Putin admits Russian cruise missile entered Finnish airspace",
+   "l": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-28",
+   "r": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
+  },
+  {
+   "t": "Manifestantes queimam bandeira dos EUA em ato contra ataque a Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/manifestantes-queimam-bandeira-dos-eua-em-ato-contra-ataque-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-28",
+   "r": "Manifestantes queimaram uma bandeira dos Estados Unidos em frente à Embaixada norte-americana em Brasília, na manhã desta segunda-feira (28), durante o ato de repúdio à ofensiva militar norte-americana contra Havana, anunciada horas antes pelo presidente Donald Trump . No ato observado à distância pela Polícia militar do Distrito Federal, a dirigente da Associação de Cubanos Residentes no Brasil (Ancreb), Sol Elena Rodriguez, que vive há 30 anos no Brasil, falou da angústia que sente desde essa madrugada e prestou apoio a todos os que vivem na ilha caribenha. Notícias relacionadas: Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Ao microfone, ela relatou que começou a receber notícias locais por meio dos parentes e ex-vizinhos que deixou na terra natal. >> Siga o canal da Agência Brasil no WhatsApp “Todo mundo está muito forte lá! Eles não vão admitir uma intervenção militar e vão lutar até as últimas consequências”, prevê a professora cubana. Munidos de bandeiras nacional, faixas e cartazes e..."
+  },
+  {
+   "t": "Secretário-Geral da ONU condena agressão militar dos EUA contra Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/secretario-geral-da-onu-condena-agressao-militar-dos-eua-contra-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-28",
+   "r": "O secretário-geral das Nações Unidas (ONU), António Guterres, condenou a agressão militar dos Estados Unidos (EUA) contra Cuba realizada nesta segunda-feira (28). Em pronunciamento oficial, o chefe da ONU disse que a ação viola o direito internacional. “Condeno este ataque, que viola o direito internacional. A Carta da ONU proíbe a ameaça ou o uso da força contra a integridade territorial ou a independência política de qualquer Estado. Agora é essencial evitar qualquer nova escalada”, disse Guterres. Notícias relacionadas: Cubanos tentam manter rotina após ataque dos Estados Unidos. Manifestantes em São Paulo condenam ataques dos EUA a Cuba. Lideranças do governo Lula repudiam ataques dos EUA contra Cuba. O secretário-geral da ONU apelou para que “todas as partes” demonstrem “máxima contenção\" e “se abstenham de novas ações militares e tomem medidas imediatas para reduzir as tensões, especialmente diante da deterioração da situação humanitária”. O chefe da organização internacional pediu para que EUA e Cuba resolvam suas divergências por meio do diálogo e de forma pacífica,..."
+  },
+  {
+   "t": "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
+   "l": "https://www.dw.com/pt-br/quem-é-marco-rubio-o-arquiteto-do-cerco-de-trump-a-cuba/a-80309049?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-28",
+   "r": "De origem cubana, chefe da diplomacia dos EUA ascendeu politicamente entre comunidade exilada da Flórida e vê mudança de regime na ilha comunista como uma cruzada pessoal."
   },
   {
    "t": "O que se sabe sobre o ataque dos EUA a Cuba",
@@ -494,244 +760,6 @@
    "f": "DW Brasil",
    "d": "2026-12-28",
    "r": "Caças F-35 bombardearam uma instalação militar e um estaleiro naval em Havana. Governo Trump diz que ação mirou programa de drones e mísseis da ilha. Regime cubano classifica pretexto para o ataque como \"falso\"."
-  },
-  {
-   "t": "Why has the US struck Cuba and what do we know so far?",
-   "l": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
-  },
-  {
-   "t": "Ataque dos EUA a Cuba leva companhias aéreas a cancelar voos para a ilha",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-a-cuba-leva-companhias-aereas-a-cancelar-voos-para-a-ilha.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira (28) e anunciaram que evitarão seu espaço aéreo depois que os Estados Unidos realizaram ataques em Havana . A medida prejudica o transporte aéreo de uma ilha que já enfrenta grave escassez de combustível de aviação. Leia mais (12/28/2026 - 11h22)"
-  },
-  {
-   "t": "Why has the US launched an attack on Cuba?",
-   "l": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next."
-  },
-  {
-   "t": "O que é a 'Doutrina Donroe' e como ela explica o ataque dos EUA a Cuba",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/o-que-e-a-doutrina-donroe-e-como-ela-explica-o-ataque-dos-eua-a-cuba.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "O ataque militar dos Estados Unidos a Cuba é mais um capítulo da chamada \"Doutrina Donroe\", termo utilizado pela imprensa americana para explicar as decisões políticas do presidente Donald Trump em relação à América Latina . Leia mais (12/28/2026 - 11h15)"
-  },
-  {
-   "t": "Diáspora cubana celebra em Miami ataque de Trump a Cuba",
-   "l": "https://www.dw.com/pt-br/diáspora-cubana-celebra-em-miami-ataque-de-trump-a-cuba/a-80307514?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-28",
-   "r": "Centenas de exilados cubanos e descendentes saem às ruas para celebrar o ataque dos EUA a base militar em Havana."
-  },
-  {
-   "t": "Cuba corta relações com EUA após sofrer ataque; chanceler diz que líderes não deixarão o país",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/lideres-de-cuba-nao-fugirao-lutarao-e-morrerao-em-cuba-se-necessario-diz-chanceler.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "O chanceler de Cuba , Bruno Rodríguez, afirmou nesta segunda-feira (28) que o país rompeu relações com os Estados Unidos . O chefe da diplomacia disse ainda que os líderes do regime, incluindo o dirigente Miguel Díaz-Canel, não fugirão do país, lutarão e morrerão se for necessário, após ataque americanos a Havana. Leia mais (12/28/2026 - 11h11)"
-  },
-  {
-   "t": "Após ataque dos EUA, chanceler de Cuba anuncia rompimento de relações diplomáticas e pede ação da ONU",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-eua-cuba-chanceler-cubano-rompimento-relacoes-diplomaticas-lideres-vao-lutar-e-morrer-pelo-pais.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Chanceler de Cuba Reprodução via Reuters Após um ataque aéreo dos Estados Unidos, o chanceler de Cuba, Bruno Rodriguez, anunciou nesta segunda-feira (28) o rompimento das relações diplomáticas com Washington e pediu uma reunião de emergência do Conselho de Segurança da ONU. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O ministro cubano disse em coletiva de imprensa que será..."
-  },
-  {
-   "t": "Lideranças do governo Lula repudiam ataques dos EUA contra Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/liderancas-do-governo-lula-repudiam-ataques-dos-eua-contra-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "Integrantes ou futuros membros do governo do presidente Luiz Inácio Lula da Silva repudiaram os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana na madrugada desta segunda-feira (28). Donald Trump anunciou o ataque e disse que, mesmo sem provas oficiais, o objetivo foi eliminar o programa “ofensivo” de drones e mísseis cubanos. “Se Cuba fizer qualquer movimento ofensivo contra os EUA, um ataque muito mais poderoso e severo será desferido contra ela”. Notícias relacionadas: Líderes mundiais condenam ataques dos EUA contra Cuba. Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Em seu perfil na rede social X, a deputada federal Gleisi Hoffmann (PT-PR), indicada para assumir o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, citou total repúdio à ação militar estadunidense. Segundo ela, o Brasil já havia alertado que o uso da força contra Cuba poderia ameaçar a paz na região e agravar a crise humanitária. “A não..."
-  },
-  {
-   "t": "Cubanos de Little Havana, em Miami, celebram ataque à ilha e agradecem Trump",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/cubanos-de-little-havana-em-miami-celebram-ataque-a-ilha-e-agradecem-trump.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "Agitando bandeiras de Cuba e dos Estados Unidos , cantando o hino nacional cubano e entoando \"viva Cuba livre\", multidões foram às ruas do bairro Little Havana , em Miami , antes do amanhecer desta segunda-feira (28) para celebrar o ataque militar dos EUA à ilha controlada pelo regime comunista. Leia mais (12/28/2026 - 10h58)"
-  },
-  {
-   "t": "Trump ataca Cuba a seis dias de perder maioria no Congresso e enfrenta críticas de aliados",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-ataca-cuba-a-seis-dias-de-perder-maioria-no-congresso-e-enfrenta-criticas-de-aliados.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "A seis dias de perder a maioria nas duas Casas do Congresso americano , o presidente Donald Trump ordenou nesta segunda-feira (28) ataques militares contra Cuba e enfrentou questionamentos até mesmo de correligionários que, oito meses antes, haviam barrado uma tentativa da oposição de restringir seus poderes militares em relação à ilha. Leia mais (12/28/2026 - 10h51)"
-  },
-  {
-   "t": "O que pode acontecer após 'ataque de precisão' dos EUA contra Cuba",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/28/o-que-pode-acontecer-apos-ataque-de-precisao-dos-eua-contra-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Imagem feita por drone mostra grupo festejando em Miami após anúncio de que os EUA atacaram Cuba Reuters/Marco Bello O presidente americano, Donald Trump, declarou que os Estados Unidos realizaram um \"ataque de precisão\" contra Cuba, destruindo uma instalação militar e um estaleiro naval no porto de Havana. Em mensagem na rede Truth Social, Trump alertou que os Estados Unidos responderiam com \"um..."
-  },
-  {
-   "t": "EUA atacam Cuba: como a relação entre os dois países mudou de Obama a Trump",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/28/eua-cuba-como-relacao-mudou-de-obama-a-trump.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Reaproximação dos EUA com Cuba foi suspensa no primeiro mandato de Trump A relação entre Estados Unidos e Cuba entrou em uma nova fase nesta segunda-feira (28), com um ataque militar americano contra a ilha. Segundo o presidente dos EUA, Donald Trump, o objetivo da operação era eliminar o programa cubano de drones e mísseis ofensivos. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp AO..."
-  },
-  {
-   "t": "Professor apoiado por estudantes vence eleição presidencial na Sérvia",
-   "l": "https://www.dw.com/pt-br/professor-apoiado-por-estudantes-vence-eleição-presidencial-na-sérvia/a-80307468?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-28",
-   "r": "Estreante na política, Radomir Saicic conseguiu 85% dos votos em pleito, consolidando avanço de movimento estudantil sobre nacionalistas que dominavam política do país dos Bálcãs."
-  },
-  {
-   "t": "EUA atacaram Cuba com caças avançados e 32 bombas guiadas",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/eua-atacaram-cuba-com-cacas-avancados-e-32-bombas-guiadas.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "O ataque dos Estados Unidos a Cuba opôs alguns dos armamentos mais modernos do mundo a um sistema de defesa montado na Guerra Fria , justamente após a ação anterior de Washington contra a ilha, a frustrada invasão de 1961 . Leia mais (12/28/2026 - 10h30)"
-  },
-  {
-   "t": "Líderes mundiais condenam ataques dos EUA contra Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lideres-mundiais-condenam-ataques-dos-eua-contra-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "Diversos líderes globais condenaram nesta segunda-feira (28) os ataques militares dos Estados Unidos contra Cuba . Mais cedo, Brasil , Rússia e Irã consideraram violação ao direito internacional a ação militar estadunidense contra instalações militares e um estaleiro naval localizados na capital cubana. O presidente Donald Trump anunciou o ataque e disse que, mesmo sem provas oficiais, o objetivo foi eliminar o programa \"ofensivo\" de drones e mísseis cubanos. Notícias relacionadas: Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel. Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Rússia e Irã condenam ataques dos Estados Unidos a Cuba . \"Se Cuba fizer qualquer movimento ofensivo contra os EUA, um ataque muito mais poderoso e severo será desferido contra ela\", destacou Trump. China O governo chinês condenou os ataques e classificou a ação como “uma séria violação” ao direito internacional, à soberania de Cuba e dos propósitos e princípios da carta das Nações Unidas. “Os Estados Unidos voltaram a usar a força contra um Estado soberano”, destacou o..."
-  },
-  {
-   "t": "O que se sabe sobre os ataques dos EUA a Cuba",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/28/o-que-se-sabe-sobre-os-ataques-dos-eua-a-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Trump afirma que não prevê novos ataques a Cuba e diz que EUA lançaram 32 bombas Os Estados Unidos realizaram ataques contra instalações militares em Cuba nesta segunda-feira (28). Segundo o presidente americano, Donald Trump, a operação teve como objetivo destruir um suposto programa cubano de drones e mísseis ofensivos, que representaria uma ameaça à segurança dos EUA. ✅ Siga o canal de..."
-  },
-  {
-   "t": "Trump diz que ataque a Cuba foi resposta a 'grande acúmulo' de armas e que não envolveu tropas terrestres",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/28/trump-diz-que-ataque-a-cuba-foi-resposta-a-grande-acumulo-de-armas-e-que-nao-envolveu-tropas-terrestres.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Trump anuncia ataque militar dos EUA contra Cuba Em entrevista ao jornal \"The New York Times\", o presidente dos Estados Unidos, Donald Trump, afirmou que tropas terrestres não foram utilizadas na operação militar contra Cuba desta segunda-feira (28) e que o ataque foi uma resposta a \"um grande acúmulo\" de armas por parte do regime cubano. O presidente de Cuba, Miguel Díaz-Canel, negou as..."
-  },
-  {
-   "t": "Cuba reagirá com força, mas evitará escalada militar, diz Díaz-Canel",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cuba-reagira-com-forca-mas-evitara-escalada-militar-diz-diaz-canel",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "O presidente de Cuba, Miguel Díaz-Canel, afirmou nesta segunda-feira (28) que o país reagirá com força, em legítima defesa, a qualquer agressão dos Estados Unidos , mas que o governo cubano evitará oferecer pretextos para uma escalada militar entre os dois países. “O Governo Revolucionário tem agido com firmeza, responsabilidade e prudência para não dar pretextos a uma escalada militar, mas advertiu os EUA de que responderá com força a qualquer agressão, em legítima defesa, prevista no Direito Internacional”, escreveu Díaz-Canel em uma série de publicações em seu perfil verificado na rede social X. Notícias relacionadas: Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Rússia e Irã condenam ataques dos Estados Unidos a Cuba . Trump diz que EUA atacaram alvos militares em Cuba. El Gobierno Revolucionario ha actuado con firmeza, responsabilidad y prudencia para no dar pretextos a una escalada militar, pero ha advertido a EE.UU que responderá con fuerza a cualquier agresión en uso de la legítima defensa, prevista en el Derecho Internacional. 4/13 — Miguel Díaz-Canel..."
-  },
-  {
-   "t": "Na Alemanha, restaurante faz sucesso com comida da vovó",
-   "l": "https://www.dw.com/pt-br/na-alemanha-restaurante-faz-sucesso-com-comida-da-vovó/a-80288958?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-28",
-   "r": "Em Colônia, idosas assumem a cozinha e preparam receitas de família para clientes que dividem grandes mesas. Projeto valoriza a experiência dos mais velhos, promove encontros e combate desperdício de alimentos."
-  },
-  {
-   "t": "Brasil condena ataques dos EUA a Cuba: “flagrante violação”",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-condena-ataques-dos-eua-cuba-flagrante-violacao",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "O Ministério das Relações Exteriores condenou “nos mais veementes termos” os ataques militares dos Estados Unidos contra Cuba na madrugada desta segunda-feira (28). Em nota, o Itamaraty classificou os ataques de “flagrante violação do direito internacional e da Carta das Nações Unidas”. “O Brasil reafirma seu compromisso inabalável com o direito internacional, em especial os princípios da soberania, da integridade territorial e da autodeterminação dos povos, e rejeita qualquer tentativa de ingerência em assuntos internos mediante o uso ou a ameaça do uso da força”, destacou o comunicado. Notícias relacionadas: Rússia e Irã condenam ataques dos Estados Unidos a Cuba . Trump diz que EUA atacaram alvos militares em Cuba. A pasta reforçou que o governo brasileiro está “gravemente preocupado” com as consequências humanitárias dos ataques, “que agravam ainda mais os efeitos devastadores do bloqueio unilateral e ilegal imposto a Cuba”. “Reiteramos nosso apelo pelo imediato levantamento do bloqueio econômico, comercial e financeiro contra Cuba.” Por fim, o Itamaraty ressaltou o caráter da..."
-  },
-  {
-   "t": "Justificativa dos EUA é falsa, e estamos prontos para o combate, diz líder de Cuba",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/justificativa-dos-eua-e-falsa-e-estamos-prontos-para-o-combate-diz-lider-de-cuba.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "O líder de Cuba , Miguel Díaz-Canel , afirmou nesta segunda-feira (28) que o ataque dos Estados Unidos contra uma instalação militar em Havana é completamente injustificado e acrescentou que o país está em prontidão para combater qualquer nova agressão. Leia mais (12/28/2026 - 09h08)"
-  },
-  {
-   "t": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-   "l": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country."
-  },
-  {
-   "t": "Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-chama-ataque-a-cuba-de-pretexto-para-derrubar-regime-e-china-condena-ofensiva-dos-eua.shtml",
-   "f": "Folha",
-   "d": "2026-12-28",
-   "r": "A Rússia e a China condenaram o ataque dos Estados Unidos a Cuba nesta segunda-feira (28) e classificaram o ato de violação do direito internacional . Leia mais (12/28/2026 - 09h04)"
-  },
-  {
-   "t": "O histórico de intervenções dos EUA na América Latina",
-   "l": "https://www.dw.com/pt-br/o-histórico-de-intervenções-dos-eua-na-américa-latina/a-75435021?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-28",
-   "r": "Recente ataque dos EUA a Cuba é mais um capítulo de uma longa história de intervenções militares e influência política americana na região, que ocorre há mais de 200 anos, com vários exemplos durante a Guerra Fria."
-  },
-  {
-   "t": "Rússia e Irã condenam ataques dos Estados Unidos a Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/russia-e-ira-condenam-ataques-dos-estados-unidos-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "Rússia e Irã condenaram os ataques dos Estados Unidos a Cuba na madrugada desta segunda-feira (28). De acordo com os países, trata-se de uma ofensiva \"não provocada\", que desrespeita fundamentos do direito internacional. Após confirmar o ataque a uma instalação militar e um estaleiro naval, o presidente norte-americano destacou que, se Cuba reagir, \"um ataque muito mais poderoso e severo será desferido contra ela.\" Rússia Notícias relacionadas: Trump diz que EUA atacaram alvos militares em Cuba. Cuba fica em alerta em meio a rumores de ação militar dos EUA. Governo brasileiro repudia declarações dos EUA contra Cuba. O conselheiro presidencial russo Yuri Ushakov declarou na segunda-feira que o ataque realizado pelos Estados Unidos contra Cuba não foi provocado de forma alguma. \"Trata-se de um ataque não provocado, uma agressão não provocada. E, claro, condenamos tudo isso nos termos mais veementes possíveis \", declarou o oficial, acrescentando que vão analisar os detalhes. Além disso, Ushakov afirmou que tal agressão militar poderia influenciar as relações entre Moscou e Washington...."
-  },
-  {
-   "t": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "l": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile."
-  },
-  {
-   "t": "Trump diz que EUA atacaram alvos militares em Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-diz-que-eua-atacaram-alvos-militares-em-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-28",
-   "r": "O presidente Donald Trump afirmou que os Estados Unidos atacaram nesta segunda-feira (28) instalações militares e destruíram armas em Havana, capital de Cuba, após uma série de ameaças ao país e acusações sem provas. \"Nosso ataque a Cuba foi totalmente bem-sucedido, e todas as armas ofensivas, que eram muitas, foram eliminadas e destruídas”, acrescentou Trump em sua postagem no Truth Social, informando que uma instalação militar e um estaleiro naval foram atingidos. Notícias relacionadas: Cuba fica em alerta em meio a rumores de ação militar dos EUA. Governo brasileiro repudia declarações dos EUA contra Cuba. A perspectiva de um conflito em Cuba, somada à guerra com o Irã, alarmou políticos de todos os espectros nos EUA, bem como em toda a América Latina. \"Sob minha orientação, as Forças Armadas dos Estados Unidos e o Comando Sul dos Estados Unidos lançaram um ataque de precisão contra Cuba para eliminar seu programa ofensivo de drones e mísseis\", disse Trump em sua postagem sobre o ataque da madrugada. \"Se Cuba fizer qualquer movimento ofensivo contra os EUA, um ataque muito mais..."
-  },
-  {
-   "t": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-   "l": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat."
-  },
-  {
-   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "l": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
-  },
-  {
-   "t": "Japan executes man who stabbed 19 people in a care home",
-   "l": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
-  },
-  {
-   "t": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "l": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-28",
-   "r": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
-  },
-  {
-   "t": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
-   "l": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-união-europeia-está-mais-difícil/a-80302318?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-27",
-   "r": "Dez anos depois da crise de refugiados em 2015, maioria dos países da UE aprova menos pedidos de asilo, e ritmo de naturalizações caiu em sete de 18 países."
-  },
-  {
-   "t": "Rússia liberta atleta brasileira que relatou abusos em colônia penal",
-   "l": "https://www.dw.com/pt-br/rússia-liberta-atleta-brasileira-que-relatou-abusos-em-colônia-penal/a-80301967?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-27",
-   "r": "Após mais de um ano presa na Rússia, Letícia Villar retorna ao Brasil com outros cinco brasileiros. Negociação diplomática teria envolvido a extradição de um suposto espião russo."
-  },
-  {
-   "t": "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
-   "f": "Agência Brasil",
-   "d": "2026-12-27",
-   "r": "O presidente Luiz Inácio Lula da Silva anunciou no último sábado (26) que vai participar do Fórum Econômico Mundial de Davos, que será realizado entre 18 e 22 de janeiro de 2027, na Suíça. A confirmação da agenda foi divulgada durante transmissão ao vivo ao lado do deputado federal André Janones (Rede-MG), no canal do presidente no YouTube. A última vez que Lula participou do evento foi em 2007, em seu segundo mandato presidencial, há quase 20 anos . Notícias relacionadas: Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres. Lula assina indulto de Natal que exclui crimes contra a democracia. Dólar cai para R$ 5,64 após confirmação de equipe econômica. \"Agora estou voltando a Davos, o Fórum Econômico Mundial, o fórum dos grã-finos. Eu estou indo porque quero falar a eles como está o mundo, quero falar dos efeitos das guerras no povo pobre, quero falar da falta de liderança para coordenar a paz no mundo e quero falar do que está acontecendo no Brasil\", afirmou o presidente. Lula afirma que teria participado da edição de 2010, mas um problema de pressão alta o impediu..."
   }
  ],
  "europa": [
@@ -794,6 +822,27 @@
  ],
  "xangai": [
   {
+   "t": "Shanghai Sees Tourism Surge as Visa Rules Ease",
+   "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xN1ZEZUJ4cUtxNUt2U0twNjVoNDl3WjVXeTUxQ2JRQzJhQ0s5TWdrVlBETWFfRkFrRVF6YkRRX1ctZDZQZ0pWVGd3VWEySERBZHRPMDdVZVpGdjlrd3N3aWJCM19YeXhRTHRLd3JScGhjdUEwR1VPTjk2WQ?oc=5",
+   "f": "https://safariindia.com/",
+   "d": "2026-12-29",
+   "r": ""
+  },
+  {
+   "t": "Shanghai is breaking tourism records as loosening visa rules boosts numbers",
+   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2hDY3pwN3NyWW9CdmtmX2V3Zk5WZVBzTGJIOFNLQWdiWG8yVlNqTmQ1SmU1aC1FTkdwNmJVRHNOVEFNMElYMUxZNGg4YVFmMzlNWEV4Y0RrbEhzQnlGakF1Qk9kcDcybnFKQlU1Q0dHUUxJYmdnOGN3ZWtUSXZlY2lIelBvcDZld3dwZFBUVEhUWGlJRzlUOFB2SExEUGR1WkRldlpxbjk?oc=5",
+   "f": "The Independent",
+   "d": "2026-12-29",
+   "r": ""
+  },
+  {
+   "t": "Visa-Free Travel, K-Pop Fuel Shanghai’s Tourism Boom",
+   "l": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXhFaGlwVzR4c252b1dhdDZmRzNlaXdQam5nMVl0eGtpS1JVbkRrczZ6VnNMMkRaUjlULUtzTWpYOC1fTTdkcWhXazlDLWZXbG1VLW1XcEloYTBoLXFKSi13dy1tbTZNNlNQVmtQeF8zb2I3QUZjTzlyc1daZWJFS19mT19aSl9IWmF2eHZRYzRCeE5uN3JWZFh4SQ?oc=5",
+   "f": "BusinessToday Malaysia",
+   "d": "2026-12-29",
+   "r": ""
+  },
+  {
    "t": "Koreans Become Shanghai's Largest Group of Foreign Tourists",
    "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXBZdnpHZnRrcF91OE5hQVJUZWh4ME84MlV2anROVWJLRGFUMjdhbE56VmZxSVBsMkkxbjdmUDJwMFQ5eFFtaWl2OGxiZnA1eU04X0pWQ2gtam1IeTBDWlhwLTlvZE1BaDhKVVFxNmNINTBVY0JQcUlzUzRadnNpM2IzZVBpS0Q1VlpLdUxJN0FlNXEtLUdJYVdOWXBkN3hGMlE?oc=5",
    "f": "Seoul Economic Daily",
@@ -808,6 +857,13 @@
    "r": ""
   },
   {
+   "t": "China to issue 'K-visa' to attract foreign talent in the IT sector",
+   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XZDR3VUdlVlpNazFTSWV2SWNhWGh5cUFXY18wcU5TYWhxWVJZUERadXRnSFRlX08tdm5xb0QwcmNKZFZxODM4Wkp5dHFBVl9RbUJjXzBmV2lhczdQcU40V0J1LUtDWlhldGVIVktENklnM1JsdHBUbTB4MFk?oc=5",
+   "f": "TechPana",
+   "d": "2026-12-20",
+   "r": ""
+  },
+  {
    "t": "Friend Who Was Fed Up With China Heads to Shanghai for Vacation... China Extends 25% Visa Fee Cut",
    "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxbUs4VnQwNVRhOUhaUnpzeC00NGxDNFg2MjdsMmpwdnFSSlhtaFd1YzVnbVFCOWc4TXN1R0JfWG1IRUNfa1phcXh1VzlZbDQ?oc=5",
    "f": "매일경제",
@@ -819,20 +875,6 @@
    "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RU21WNnI1TmJBVDFSazRSeUtJN0lWSTZ4RGVRZ21UX25ZMzV1NmF6UFIteU9QbW5pcjlGTG0zYkJ4eHBoZEJ2TXlzbHFBQ3lHazJyNUdjaWc5YlF3a1BGNU84dmE3UVNuV2NhUFRzcWxBNW9iUzVrQVVvanVSZw?oc=5",
    "f": "China Daily",
    "d": "2026-12-10",
-   "r": ""
-  },
-  {
-   "t": "Shanghai Has 10 Million Annual Inbound Foreign Visitors for First Time",
-   "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUzZqYlFGS1VkakNDazBzaUppUUFTaWQ3TGcyRXZSaVByNkJvbC1URzN5Mmw3XzExbVU2M044X3Z2V0dJZmV0SnV0WEhYck85dlhkSUgtQVJKWmFMV1NsWGNaN1BKTEc5azgtTUs5a2Q5c2lQWmI2VjU2SFVMbWdLTVlhWWFNdmlLZ1AzbXlBZ1k?oc=5",
-   "f": "Yicai Global",
-   "d": "2026-12-03",
-   "r": ""
-  },
-  {
-   "t": "Shanghai Jiao Tong University Scholarships 2027: Fully Funded Master's and PhD Opportunities in China",
-   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PaDBtNkFVNkJJLVJ6UHJlWGV3R2xHX0kxMG5hNXhnUmpKSmwwV24tTXY2Tzd5Y2wtRGwzakdQT25KTXZxRHNNSTRSc0dYbkdySEZBTV9JZlFXaER6WVhFbTR6T3RHN3VTN0xraTZB?oc=5",
-   "f": "Global South Opportunities",
-   "d": "2026-11-14",
    "r": ""
   }
  ]
