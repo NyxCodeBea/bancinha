@@ -1,8 +1,29 @@
 {
- "em": "2026-12-30T13:13:17+00:00",
+ "em": "2026-12-30T16:00:11+00:00",
  "tec": [
   {
-   "t": "Smart gadget vendors made dumb devices feel smart in 2026",
+   "t": "How to get the AI pop-ups in your Google Docs to go away",
+   "l": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "f": "TechCrunch",
+   "d": "2026-12-30",
+   "r": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+  },
+  {
+   "t": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "l": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "f": "The Verge",
+   "d": "2026-12-30",
+   "r": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]"
+  },
+  {
+   "t": "Top Tech 2027",
+   "l": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+   "f": "IEEE Spectrum",
+   "d": "2026-12-30",
+   "r": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse,..."
+  },
+  {
+   "t": "Customers paid the price for smart gadget companies’ growing pains in 2026",
    "l": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
    "f": "Ars Technica",
    "d": "2026-12-30",
@@ -76,7 +97,7 @@
    "l": "https://g1.globo.com/tecnologia/noticia/2026/12/30/video-veja-as-noticias-mais-inusitadas-e-reais-de-2026-de-estatua-do-diabo-a-alerta-de-misantropia.ghtml",
    "f": "G1",
    "d": "2026-12-30",
-   "r": "As notícias mais inusitadas (e reais) de 2026 O ano de 2026 rendeu histórias incomuns. Uma estátua de 11 metros do Diabo no Ceará, um padre que relatou conselhos a uma noiva para desistir do casamento e um candidato da Fuvest que usou palavras rebuscadas demais na redação estão entre os casos que chamaram a atenção. 📱Baixe o app do g1 para ver..."
+   "r": "As notícias mais inusitadas (e reais) de 2026 O ano de 2026 rendeu histórias incomuns. Uma estátua de 11 metros do diabo no Ceará, um padre que relatou conselhos a uma noiva para desistir do casamento e um candidato da Fuvest que usou palavras rebuscadas demais na redação estão entre os casos que chamaram a atenção. As mortes que marcaram 2026..."
   },
   {
    "t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -93,11 +114,11 @@
    "r": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
   },
   {
-   "t": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-   "f": "The Verge",
+   "t": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+   "l": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+   "f": "IEEE Spectrum",
    "d": "2026-12-29",
-   "r": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]"
+   "r": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect..."
   },
   {
    "t": "Politics overrules personal experience: partisanship and antidepressants",
@@ -147,13 +168,6 @@
    "f": "GitHub",
    "d": "2026-12-29",
    "r": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own..."
-  },
-  {
-   "t": "AI will get cheaper to use, and pricier to build, in 2027",
-   "l": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "f": "TechCrunch",
-   "d": "2026-12-29",
-   "r": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
   },
   {
    "t": "Who Gets the Moon’s Radio Spectrum?",
@@ -217,23 +231,170 @@
    "f": "G1",
    "d": "2026-12-28",
    "r": "Como o smartwatch sabe que estou dormindo? Você é \"bom de cama\" mesmo? Calma, não é o que está pensando: a tecnologia ajuda a dar essa resposta, pelo menos em relação às suas noites de sono. Com sensores ópticos e rastreadores de movimento, o smartwatch consegue avaliar como foi a sua noite de sono, com resultados comparáveis aos de estudos..."
-  },
-  {
-   "t": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
-   "l": "https://spectrum.ieee.org/jetzero-blended-wing-body",
-   "f": "IEEE Spectrum",
-   "d": "2026-12-27",
-   "r": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a proof of concept for a future..."
-  },
-  {
-   "t": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-   "l": "https://spectrum.ieee.org/analog-ai-chips",
-   "f": "IEEE Spectrum",
-   "d": "2026-12-26",
-   "r": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the..."
   }
  ],
  "brasil": [
+  {
+   "t": "Lei inclui educação financeira no currículo das escolas",
+   "l": "https://www.camara.leg.br/noticias/1333218-lei-inclui-educacao-financeira-no-curriculo-das-escolas",
+   "f": "Agência Câmara",
+   "d": "2026-12-30",
+   "r": "Tony Oliveira/Agência Brasília A educação financeira será abordado em disciplinas já existentes Alunos dos ensinos fundamental e médio passarão a ter a educação financeira como parte dos currículos escolares. A mudança está prevista na Lei 15.607/26 , publicada na terça-feira (29) no Diário Oficial da União. A Base Nacional Comum Curricular já reconhecia a importância da educação financeira e da educação para o consumo, orientando as escolas a abordar esses temas como parte do currículo. Com a nova norma, o tema será incluído na Lei de Diretrizes e Bases da Educação (LDB), o que torna seu ensino obrigatório. Tema transversal A educação financeira será tema transversal e integrador. Isso significa que será abordada dentro das matérias já existentes, sem a criação de uma nova disciplina e sem uma carga horária mínima definida. É o que já ocorre, por exemplo, com a educação alimentar e nutricional, incluída na LDB em 2018. Projeto da Câmara O projeto (PL 2979/23) que deu origem à lei é de autoria da deputada Any Ortiz (PP-RS) e foi aprovado com mudança pela Câmara dos Deputados e pelo..."
+  },
+  {
+   "t": "Trump decide enviar representante para posse de Lula",
+   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/trump-decide-enviar-representante-para-posse-de-lula.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "O presidente dos Estados Unidos, Donald Trump, decidiu enviar um representante para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro. Trata-se de Juan Pablo Segura, secretário de Estado adjunto para Assuntos do Hemisfério Ocidental. A informação foi revelada pela \"Folha de S.Paulo\" e confirmada pela GloboNews e pela TV Globo com fontes do governo brasileiro. Ainda não há..."
+  },
+  {
+   "t": "Bolsonaristas mudam tom sobre escolhido de Lula para Justiça após crítica de Gilmar Mendes",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/bolsonaristas-mudam-tom-sobre-escolhido-de-lula-para-justica-apos-critica-de-gilmar-mendes.shtml",
+   "f": "Folha",
+   "d": "2026-12-30",
+   "r": "Perfis bolsonaristas que vinham criticando a escolha do advogado Marco Aurélio Carvalho para o Ministério da Justiça mudaram o tom sobre o nome após ele ser criticado abertamente pelo ministro do STF (Supremo Tribunal Federal) Gilmar Mendes . Leia mais (12/30/2026 - 12h49)"
+  },
+  {
+   "t": "Lula, Janja e Boulos concentram 94% das interações da cúpula do governo nas redes",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-janja-e-boulos-concentram-94-das-interacoes-da-cupula-do-governo-nas-redes/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "Boulos lidera entre os ministros, enquanto Janja supera Lula na média de interações por publicação. Leia na Gazeta do Povo"
+  },
+  {
+   "t": "Anunciado para a equipe da Fazenda, Bráulio Borges desiste do cargo; Samuel Pessôa critica gestão de Dilma na economia em artigo",
+   "l": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "O economista Bráulio Borges, do FGV Ibre, que chegou a ser anunciado na semana passada como subsecretário de Política Econômica (SPE) no quarto mandato do presidente Luiz Inácio Lula da Silva, informou que não mais assumirá o cargo. De acordo com a assessoria de imprensa, a desistência ocorre por conta de \"problemas pessoais\" que dificultariam a mudança para Brasília, principalmente pelo..."
+  },
+  {
+   "t": "PT vai avaliar abertura de processo disciplinar contra deputado acusado de transfobia após defesa de J.K. Rowling",
+   "l": "https://g1.globo.com/pr/parana/noticia/2026/12/30/pt-parana-thiago-foltran-jk-rowling.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Deputado estadual eleito Thiago Foltran (PT-PR) Reprodução/Redes sociais O PT do Paraná vai avaliar a abertura de um processo disciplinar contra o deputado estadual eleito Thiago Foltran (PT-PR) após declarações em defesa da escritora britânica J.K. Rowling, autora da série de livros \"Harry Potter\", e críticas a quem a acusa de transfobia. Ao g1, nesta quarta-feira (30), o presidente estadual do..."
+  },
+  {
+   "t": "A trajetória do sistema de precatórios em 2026: da correção de desvios à transformação de estruturas",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/a-trajetoria-do-sistema-de-precatorios-em-2026-da-correcao-de-desvios-a-transformacao-de-estruturas/",
+   "f": "Estadão",
+   "d": "2026-12-30",
+   "r": "Uma República não se realiza pela promessa de direitos, mas pela capacidade de torná-los realidade. Em A República dos Sonhos, Nélida Piñon confere expressão literária à tensão entre as aspirações humanas e as circunstâncias históricas que condicionam a sua realização. Entre a memória e a esperança, entre o poder e a ambição, emerge uma questão que transcende a literatura e alcança o próprio..."
+  },
+  {
+   "t": "Lei cria Semana Nacional de Enfrentamento das Parasitoses Intestinais",
+   "l": "https://www.camara.leg.br/noticias/1333202-lei-cria-semana-nacional-de-enfrentamento-das-parasitoses-intestinais",
+   "f": "Agência Câmara",
+   "d": "2026-12-30",
+   "r": "GettyImages Semana comemorativa também prevê ações de capacitação profissional A Lei 15.603/26 cria a Semana Nacional de Enfrentamento das Parasitoses Intestinais a ser celebrada na semana que compreender o dia 25 de junho. A nova norma teve origem em projeto da Câmara dos Deputados e foi publicada nesta terça-feira (29) no Diário Oficial da União. Durante a semana comemorativa, deverão ser realizadas atividades direcionadas à prevenção, ao diagnóstico e ao tratamento das parasitoses intestinais. Entre as ações previstas, estão: campanhas de conscientização; ações educativas em escolas e comunidades; capacitação de profissionais de saúde; e distribuição de materiais informativos. Homenagem A escolha do dia 25 de junho foi uma homenagem à pesquisadora Lea Camillo-Coura (1932-2023), nascida nessa data. Ela trabalhou boa parte de sua vida na Fundação Oswaldo Cruz e se dedicou ao estudo das parasitoses intestinais e à formulação de políticas públicas de saúde. Projeto da Câmara O Projeto de Lei 1108/24, que originou a nova norma, foi apresentado pelo deputado licenciado Guilherme Boulos..."
+  },
+  {
+   "t": "Mauro Vieira saiu de férias um dia depois de Lula anunciar nome de sucessor no Itamaraty",
+   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/mauro-vieira-saiu-de-ferias-um-dia-depois-de-lula-anunciar-nome-de-sucessor-no-itamaraty/",
+   "f": "Estadão",
+   "d": "2026-12-30",
+   "r": "O ministro das Relações Exteriores, Mauro Vieira , saiu de férias um dia depois de o presidente Luiz Inácio Lula da Silva anunciar o novo chanceler para o próximo governo, o embaixador Audo Faleiro . Segundo consta no Diário Oficial da União da última quarta-feira, 23, as férias do atual chanceler começaram no dia 19 de dezembro e vão até 3 de janeiro, dois dias antes da posse de Lula para o..."
+  },
+  {
+   "t": "Conselheiros do Tribunal de Contas do DF recebem mais de R$ 100 mil de salários",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/conselheiros-do-tribunal-de-contas-do-df-recebem-mais-de-r-100-mil-de-salarios/",
+   "f": "Estadão",
+   "d": "2026-12-30",
+   "r": "Seis dos sete conselheiros do Tribunal de Contas do Distrito Federal (TC DF) ganharam em outubro e em novembro salários acima de R$ 100 mil bruto por mês. Eles receberam contracheques em valores que superam o dobro do teto do funcionalismo (R$ 46,3 mil bruto) pago aos ministros do Supremo Tribunal Federal . A informação consta do Portal da Transparência da Corte fiscal e é usada como argumento em..."
+  },
+  {
+   "t": "Dia da Diversidade Surda será celebrado em 10 de agosto",
+   "l": "https://www.camara.leg.br/noticias/1333206-dia-da-diversidade-surda-sera-celebrado-em-10-de-agosto",
+   "f": "Agência Câmara",
+   "d": "2026-12-30",
+   "r": "Depositphotos Língua Brasileira de Sinais (Libras) facilita a inclusão de quem tem deficiência auditiva O Dia da Diversidade Surda será celebrado anualmente em 10 de agosto. É o que determina a Lei 15.610/26 , publicada no Diário Oficial da União (DOU) nesta terça-feira (29). O Projeto de Lei 3401/23, que originou a nova norma, foi apresentado pelo deputado Márcio Honaiser (Solidariedade-MA), e aprovado pela Câmara e pelo Senado . \"O que queremos mostrar é que a pessoa que não ouve não é alguém com algo a menos, mesmo porque isso não lhe é essencial. Ela tem uma forma diferente de se relacionar\", argumentou o deputado. Valorização A criação da data comemorativa busca valorizar as pessoas com deficiência auditiva ao reconhecer que a surdez vai além do aspecto clínico. Ela abrange diferentes formas de pertencimento, de participação social e de comunicação. A data também pretende estimular a conscientização em escolas, em órgãos públicos e em empresas. *Com informações da Agência Senado"
+  },
+  {
+   "t": "Romaria de Veranópolis (RS) ganha reconhecimento nacional",
+   "l": "https://www.camara.leg.br/noticias/1333199-romaria-de-veranopolis-rs-ganha-reconhecimento-nacional",
+   "f": "Agência Câmara",
+   "d": "2026-12-30",
+   "r": "Agência Senado Gruta de Nossa Senhora de Lourdes, em Veranópolis (RS) A Lei 15.612/26 reconhece a Romaria de Nossa Senhora de Lourdes, realizada anualmente em 11 de fevereiro, em Veranópolis (RS), como manifestação da cultura nacional. A norma, publicada na terça-feira (29) no Diário Oficial da União (DOU), teve origem no Projeto de Lei 5784/23, do deputado Bibo Nunes (PL-RS), aprovado pela Câmara e pelo Senado. O parlamentar afirmou que a romaria é uma tradição antiga que reúne fiéis de todo o país. \"Seu poder de fortalecimento do espírito comunitário justifica nossa proposta de reconhecê-la como manifestação da cultura nacional.\" A romaria A devoção foi introduzida no município por freis capuchinhos de origem francesa após uma infestação de gafanhotos que atingiu a região em 1905. Na ocasião, o então vigário, frei Fidèle de La Motte-Servolex, propôs à comunidade a construção de uma gruta em homenagem à santa. A obra foi concluída em 1906. * Com informações da Agência Senado"
+  },
+  {
+   "t": "Ministro da Justiça cassa aposentadoria de Silvinei Vasques, da PRF, que perde salário de R$ 23 mil",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ministro-da-justica-cassa-aposentadoria-de-silvinei-vasques-da-prf-que-perde-salario-de-r-23-mil/",
+   "f": "Estadão",
+   "d": "2026-12-30",
+   "r": "O ministro Wellington César Lima e Silva (Justiça e Segurança Pública) cassou a aposentadoria do ex-diretor-geral da Polícia Rodoviária Federal Silvinei Vasques , preso e condenado a 24 anos e seis meses de prisão acusado de integrar o ‘núcleo de gerência’ do plano de golpe para manter o então presidente Jair Bolsonaro no poder depois da derrota nas eleições de 2022. Silvinei ingressou na PRF em..."
+  },
+  {
+   "t": "Lula sanciona lei que cria alerta no celular para ajudar a localizar pessoas desaparecidas",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-sanciona-lei-que-cria-alerta-no-celular-para-ajudar-a-localizar-pessoas-desaparecidas.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta quarta-feira (30) uma lei que cria um sistema de alertas por celular para ajudar a localizar pessoas desaparecidas. O mecanismo, chamado \"Alerta Pri\", permitirá o envio gratuito de avisos a quem estiver próximo ao local do desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência (entenda motivo do nome abaixo). A lei..."
+  },
+  {
+   "t": "Parte do Centrão pode se aliar a Marinho no Senado para impor barganhas a Lula",
+   "l": "https://www.gazetadopovo.com.br/republica/parte-do-centrao-pode-se-aliar-a-marinho-no-senado-para-impor-barganhas-a-lula/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "Parte do centrão admite votar em Rogério Marinho para a Presidência do Senado como forma de barganhar vantagens do quarto mandato de Lula."
+  },
+  {
+   "t": "Áudio: Comissão de Constituição e Justiça analisou quase 300 matérias em 2026",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026",
+   "f": "Agência Senado",
+   "d": "2026-12-30",
+   "r": "Em 23 reuniões ao longo de 2026, a Comissão de Constituição, Justiça e Cidadania do Senado (CCJ) analisou mais de 280 matérias. Foram propostas de emenda à Constituição, projetos de lei, projetos de resolução e indicações de autoridade. Entre os destaques, a aprovação das PECs da Segurança Pública (PEC 18/2025) e do fim da jornada 6X1 (PEC 221/2019) e a rejeição da PEC da Blindagem (PEC 3/2021)."
+  },
+  {
+   "t": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+   "f": "Agência Senado",
+   "d": "2026-12-30",
+   "r": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) de terça-feira (29). A Lei 15.616, de 2026, entra em vigor um ano após a publicação e tem origem no projeto de lei (PL) 2.331/2022, do senador Nelsinho Trad (PSD-MS), aprovado pelo Senado em 9 de dezembro, com relatório do senador Eduardo Gomes (PL-TO). A legislação abrange serviços de vídeo sob demanda, como a Netflix, plataformas de compartilhamento de vídeos, como YouTube e TikTok, e serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham sede no exterior. Conteúdo nacional A cota de conteúdo nacional nos serviços de vídeo sob demanda começará em 2% na entrada em vigor da lei e aumentará 1,6 ponto percentual por ano até atingir 10%. Pelo menos metade da cota deverá ser preenchida por..."
+  },
+  {
+   "t": "Lula escolhe novos comandantes das Forças Armadas e pretere generais mais antigos",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-escolhe-novos-comandantes-das-forcas-armadas-e-pretere-generais-mais-antigos/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "Lula escolheu os novos chefes do Exército, da Marinha e da Aeronáutica para o quarto mandato; três generais mais antigos foram preteridos."
+  },
+  {
+   "t": "Trump começa e termina o ano pressionando ditaduras e forçando novo desenho geopolítico",
+   "l": "https://www.gazetadopovo.com.br/mundo/trump-comeca-e-termina-o-ano-pressionando-ditaduras-e-forcando-novo-desenho-geopolitico/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "Captura de Maduro no início do ano e Havana em 28 de dezembro são exemplos da pressão dos EUA sobre ditaduras regionais."
+  },
+  {
+   "t": "Lei cria a Rota Turística Religiosa do Cariri, no Ceará",
+   "l": "https://www.camara.leg.br/noticias/1333174-lei-cria-a-rota-turistica-religiosa-do-cariri-no-ceara",
+   "f": "Agência Câmara",
+   "d": "2026-12-30",
+   "r": "Depositphotos Entre os atrativos da rota está a estátua de Padre Cícero, em Juazeiro do Norte A Lei 15.613/26 cria a Rota Turística Religiosa do Cariri entre os municípios cearenses de Juazeiro do Norte, Crato, Barbalha e Santana do Cariri. A norma teve origem em projeto da Câmara dos Deputados e foi publicada no Diário Oficial da União (DOU) desta terça-feira (29). O roteiro terá como referência os espaços, as tradições e as manifestações religiosas, culturais e históricas dos quatro municípios. Entre os atrativos estão as estátuas de Padre Cícero, em Juazeiro do Norte, de Nossa Senhora de Fátima, no Crato, de Santo Antônio, em Barbalha, e da Menina Benigna, em Santana do Cariri. Projeto da Câmara A nova norma teve origem no Projeto de Lei 5878/25, do deputado Yury Bruno (MDB-CE), aprovado pela Câmara e pelo Senado. \"A região do Cariri é um dos mais significativos polos de turismo religioso do Brasil, reconhecido nacionalmente pela força de suas tradições, pela devoção popular e pela presença de importantes monumentos, santuários e manifestações culturais ligadas à fé\", afirmou..."
+  },
+  {
+   "t": "Dia da Previdência Complementar será celebrado em 16 de abril",
+   "l": "https://www.camara.leg.br/noticias/1333172-dia-da-previdencia-complementar-sera-celebrado-em-16-de-abril",
+   "f": "Agência Câmara",
+   "d": "2026-12-30",
+   "r": "Depositphotos A previdência complementar é fiscalizada por órgão do Ministério da Previdência Social A Lei 15.609/26 , publicada no Diário Oficial da União desta terça-feira (29), instituiu o Dia Nacional da Previdência Complementar (16 de abril). A nova norma teve origem no Projeto de Lei 3346/25, do deputado Pompeo de Mattos (PDT-RS), aprovado pela Câmara e pelo Senado. O objetivo da data comemorativa é ampliar a conscientização sobre a importância dessa modalidade como instrumento de planejamento, de proteção financeira e de segurança econômica para a aposentadoria. * Com informações da Agência Senado"
+  },
+  {
+   "t": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+   "l": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novembro: 1,909 milhões de contratações; 1,922 milhões de demissões. 📈 O resultado representa o primeiro mês de fechamento de vagas formais desde dezembro do ano passado, e, também, o..."
+  },
+  {
+   "t": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/30/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-da-prf-condenado-pelo-stf.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "O governo federal publicou nesta quarta-feira (30), no \"Diário Oficial da União\", a portaria que cassa a aposentadoria de Silvinei Vasques, que foi diretor-geral da Polícia Rodoviária Federal (PRF) durante a gestão do ex-presidente Jair Bolsonaro. Assinada pelo ministro interino da Segurança Pública, Wellington César Lima e Silva, na última segunda-feira (28), a medida cumpre uma determinação do..."
+  },
   {
    "t": "Deltan diz que regra de Fachin sobre liminares favorece decisão de Dino contra ele",
    "l": "https://www.gazetadopovo.com.br/republica/deltan-diz-que-regra-de-fachin-sobre-liminares-favorece-decisao-de-dino-contra-ele/",
@@ -246,7 +407,7 @@
    "l": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
    "f": "Agência Senado",
    "d": "2026-12-30",
-   "r": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29). O projeto que deu origem à nova lei é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção. A norma altera a Lei 13.483, de 2017, para estender até 2030 a remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em linhas de financiamento à inovação e à digitalização. Além de ampliar a vigência da política até 2030, o texto eleva o teto destinado a essas operações com taxa reduzida de 1,5% para 2,5% do saldo dos recursos do FAT repassados ao BNDES. Esse percentual poderá ser ampliado pelo..."
+   "r": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29). O projeto que deu origem à nova lei (PL 3402/2026) é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção. A norma altera a Lei 13.483, de 2017, para prorrogar de 2026 para 2030 o prazo de remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em linhas de financiamento à inovação e à digitalização. A TR é um índice calculado pelo Banco Central que, nessas operações, permite ao banco utilizar recursos a um custo menor Além de ampliar a vigência da política até 2030, o texto eleva o teto..."
   },
   {
    "t": "Lula oficializa nesta quarta convite para novos comandantes das Forças Armadas",
@@ -261,20 +422,6 @@
    "f": "Gazeta do Povo",
    "d": "2026-12-30",
    "r": "EBC ainda não decidiu se transmitirá o show de Roger Waters na TV Brasil. Associação pede que governo preserve as gravações do festival."
-  },
-  {
-   "t": "Projeto cria agência nacional para regular vestibulares",
-   "l": "https://www.camara.leg.br/noticias/1312032-projeto-cria-agencia-nacional-para-regular-vestibulares",
-   "f": "Agência Câmara",
-   "d": "2026-12-30",
-   "r": "Kayo Magalhães / Câmara dos Deputados José Medeiros: \"desigualdade institucionalizada\" O Projeto de Lei 2998/26 cria a Agência Nacional de Regulação de Vestibulares e Seleções. A nova autarquia, vinculada ao Ministério da Educação, terá a finalidade de regular, padronizar e fiscalizar os processos seletivos de ingresso no ensino superior. A proposta está em análise na Câmara dos Deputados. A agência será responsável por estabelecer diretrizes obrigatórias para os exames, aprovar previamente os editais e definir o limite das taxas de inscrição. A proposta define ainda que a agência será administrada por uma diretoria colegiada formada por cinco membros indicados pelo presidente da República com aval do Senado Federal. O mandato dos diretores será de cinco anos, sem a possibilidade de recondução. Conteúdo das provas O texto estabelece que os conteúdos cobrados nos vestibulares deverão estar estritamente alinhados à Base Nacional Comum Curricular e ao currículo do ensino médio público. Fica proibida a exigência de assuntos não ministrados no ensino regular. A nova agência também..."
-  },
-  {
-   "t": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-   "l": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"déficit\" significa que o gasto somado dessas estatais foi maior que a receita que elas conseguiram gerar no ano. Esse é o pior resultado para o período da série histórica do BC, que tem início em 2002. Até então, o maior rombo para..."
   },
   {
    "t": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
@@ -312,34 +459,6 @@
    "r": "Já está em vigor a Lei 15.597, de 2026, que institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular, condição em que a pessoa enxerga apenas com um olho. O texto também proíbe o uso do símbolo para fins diferentes da identificação do serviço habilitado e da indicação de prioridade no atendimento. A lei, que teve origem no PL 3.294/2021 de autoria do senador Wellington Fagundes (PL-MT), foi promulgada após o Congresso derrubar o veto integral do presidente da República, em 17 de dezembro. O símbolo deverá identificar locais e serviços acessíveis a pessoas com deficiência e indicar prioridade no atendimento."
   },
   {
-   "t": "Áudio: Novo valor do salário mínimo influenciará benefícios sociais",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/novo-valor-do-salario-minimo-influenciara-beneficios-sociais",
-   "f": "Agência Senado",
-   "d": "2026-12-30",
-   "r": "O salário mínimo de 2027 sobe para R$ 1.743, com ganho real de 2,5%, o maior permitido pelo arcabouço fiscal. Além de elevar o valor da diária para R$ 58,10 e o da hora trabalhada para R$ 8,30, o decreto altera regras para acesso ao Benefício de Prestação Continuada (BPC), ao Cadastro Único (CadÚnico) e ao Programa Gás do Povo."
-  },
-  {
-   "t": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
-   "l": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "As contas do setor público consolidado apresentaram um déficit primário de R$ 12,4 bilhões em novembro, informou o Banco Central nesta quarta-feira (30). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se o contrário acontece, o resultado é de superávit primário. 🔎 O resultado não leva em conta o pagamento dos juros da dívida pública, e..."
-  },
-  {
-   "t": "MPF vê risco de lavagem de dinheiro em projeto que protege contas de políticos e investigados",
-   "l": "https://www.gazetadopovo.com.br/republica/mpf-ve-risco-de-lavagem-de-dinheiro-em-projeto-que-protege-contas-de-politicos-e-investigados/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Segundo o MPF, o projeto pode elevar os custos de bancos brasileiros no exterior ao contrariar diretrizes do Gafi sobre lavagem de dinheiro."
-  },
-  {
-   "t": "CNBB manifesta solidariedade a cubanos após ataque dos EUA à ditadura castrista",
-   "l": "https://www.gazetadopovo.com.br/republica/cnbb-manifesta-solidariedade-a-cubanos-apos-ataque-dos-eua-a-ditadura-castrista/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Em nota assinada por Jaime Spengler e Ricardo Hoepers, a CNBB defende diálogo e não menciona os EUA nem atribui responsabilidade pelo ataque."
-  },
-  {
    "t": "Contra limitações de tribunais, nova lei abre à defesa direito de manifestação oral em habeas corpus",
    "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/contra-limitacoes-de-tribunais-nova-lei-abre-a-defesa-direito-de-manifestacao-oral-em-habeas-corpus/",
    "f": "Estadão",
@@ -361,39 +480,11 @@
    "r": "A cúpula do PT bem que tentou impedir, mas o diretor-presidente da Autoridade Portuária de Santos, Anderson Pomini , será mesmo ministro de Portos e Aeroportos. Após insistência do presidente do Republicanos, deputado Marcos Pereira (SP), o nome de Pomini foi aprovado pelo presidente Luiz Inácio Lula da Silva . Pomini sofria resistências por ter sido alvo de mandado de busca e apreensão, em..."
   },
   {
-   "t": "Fux e Dino concentram 4 em cada 10 decisões liminares individuais do STF em 2026",
-   "l": "https://www.estadao.com.br/politica/fux-e-dino-concentram-4-em-cada-10-decisoes-liminares-individuais-do-stf-em-2026/",
-   "f": "Estadão",
-   "d": "2026-12-30",
-   "r": "Os ministros Luiz Fux e Flávio Dino , protagonistas dos recentes embates no Supremo Tribunal Federal (STF), concentram quatro em cada dez decisões liminares individuais registradas pela Corte em 2026. A escalada desses conflitos, marcada pelo vai e vem judicial em torno da diplomação do senador eleito Deltan Dallagnol (Novo-PR), levou o presidente do tribunal, Edson Fachin , a apresentar nesta..."
-  },
-  {
-   "t": "Carlos Bolsonaro perde o ‘direito à herança’ de Flávio",
-   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/carlos-bolsonaro-perde-o-direito-a-heranca-de-flavio/",
-   "f": "Estadão",
-   "d": "2026-12-30",
-   "r": "O senador eleito Carlos Bolsonaro (PL-SC) ficou sem o gabinete que queria no Congresso para 2027, quando assume o cargo. Desde que Flávio Bolsonaro (PL-RJ) fugiu para os Estados Unidos, Carlos despachava dos “aposentos” do irmão quando ia ao Senado e dizia, como mostrou a Coluna do Estadão , ter o “direito hereditário” de herdar o local. O gabinete cobiçado por Carlos, entretanto, foi entregue ao..."
-  },
-  {
    "t": "Posse de Lula terá Esplanada fechada por quase uma semana e reforço da fiscalização nas rodovias",
    "l": "https://www1.folha.uol.com.br/poder/2026/12/posse-de-lula-tera-esplanada-fechada-por-quase-uma-semana-e-reforco-da-fiscalizacao-nas-rodovias.shtml",
    "f": "Folha",
    "d": "2026-12-30",
    "r": "O esquema de segurança para a posse do presidente Luiz Inácio Lula da Silva (PT) em seu quarto mandato mobilizará todo o efetivo disponível das forças de segurança do Distrito Federal e de órgãos federais, prevê o fechamento antecipado da Esplanada dos Ministérios e o reforço da fiscalização nas rodovias de acesso ao Distrito Federal. Leia mais (12/30/2026 - 04h04)"
-  },
-  {
-   "t": "PT mobiliza Foro de São Paulo para defender regime cubano após ofensiva americana",
-   "l": "https://www.gazetadopovo.com.br/republica/pt-mobiliza-foro-de-sao-paulo-para-defender-regime-cubano-apos-ofensiva-americana/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Após operação militar dos EUA em Havana, o PT e o Foro de São Paulo mobilizam aliados em defesa do governo cubano e planejam viagens técnicas à ilha."
-  },
-  {
-   "t": "REPRISE - A virada histórica de Lula: presidente do Brasil pela quarta vez - O Assunto #1875",
-   "l": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/30/reprise-a-virada-historica-de-lula-presidente-do-brasil-pela-quarta-vez-o-assunto-1875.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "O Assunto #1832: A virada histórica de Lula: presidente do Brasil pela quarta vez O resultado das urnas no dia 25 de outubro apresentou alguns ineditismos. Pela primeira vez na história, uma eleição para a Presidência registrou uma virada entre o 1º e o 2º turno. Também pela primeira vez, um brasileiro conseguiu vencer por quatro vezes uma eleição para o cargo mais importante da República: com..."
   },
   {
    "t": "Trump fez um gol de placa",
@@ -417,34 +508,6 @@
    "r": "Em seus últimos dias como governador interino do Rio de Janeiro , o desembargador Ricardo Couto cedeu para o Tribunal de Justiça, que também comanda, servidores responsáveis pelas auditorias realizadas no Executivo fluminense. Leia mais (12/29/2026 - 23h00)"
   },
   {
-   "t": "Nunes Marques autoriza diplomação de deputado de Rondônia condenado por corrupção",
-   "l": "https://www.estadao.com.br/politica/nunes-marques-autoriza-diplomacao-deputado-rondonia-condenado-corrupcao-tse-nprp/",
-   "f": "Estadão",
-   "d": "2026-12-30",
-   "r": "O presidente do Tribunal Superior Eleitoral (TSE) , ministro Nunes Marques , suspendeu decisão da Justiça Eleitoral de Rondônia e autorizou a diplomação do deputado estadual reeleito Jean Oliveira (PRD-RO). O Tribunal Regional Eleitoral de Rondônia (TRE-RO) havia anulado seu registro de candidatura em razão de uma condenação por corrupção. A decisão cautelar proferida na última quinta-feira, 24,..."
-  },
-  {
-   "t": "Lula liga para ditador cubano e governistas cobram Congresso dos EUA em carta",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-liga-para-ditador-cubano-e-governistas-cobram-congresso-dos-eua-em-carta/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Lula afirmou ter manifestado solidariedade ao povo cubano em conversa com Miguel Díaz-Canel. Leia na Gazeta do Povo."
-  },
-  {
-   "t": "PT do Paraná avalia punir deputado eleito por defesa da escritora britânica J.K. Rowling",
-   "l": "https://www.estadao.com.br/politica/pt-do-parana-avalia-punir-deputado-eleito-por-defesa-da-escritora-britanica-de-jk-rowling-nprp/",
-   "f": "Estadão",
-   "d": "2026-12-30",
-   "r": "A direção estadual do PT no Paraná vai avaliar após o recesso, que termina em 20 de janeiro, se abrirá um processo disciplinar na Comissão de Ética contra o deputado estadual eleito Thiago Foltran (PT-PR). A legenda recebeu pedido para apurar declarações dele em defesa da escritora britânica J.K. Rowling , autora da série Harry Potter, e de seu posicionamento sobre a comunidade trans. Segundo o..."
-  },
-  {
-   "t": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "O presidente do Brasil, Luiz Inácio Lula da Silva, discursa durante a terceira sessão plenária e almoço de trabalho da Cúpula de Líderes do G20 no resort Trump National Doral Miami em Doral, Flórida, em 15 de dezembro de 2026 Mandel NGAN / POOL / AFP O presidente Luiz Inácio Lula da Silva (PT) telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para expressar..."
-  },
-  {
    "t": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
    "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml",
    "f": "Folha",
@@ -452,74 +515,11 @@
    "r": "O presidente Luiz Inácio Lula da Silva (PT) convidou Jorge Viana para o Ministério do Meio Ambiente . O PC do B , que chegou a ser cotado para a vaga, ficará com o Ministério do Empreendedorismo. A presidente da sigla, Luciana Santos , deixará o Ministério de Ciência e Tecnologia para assumir a pasta. Leia mais (12/29/2026 - 19h53)"
   },
   {
-   "t": "'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/que-levem-junto-o-presidente-diz-pedro-rousseff-sobre-processo-disciplinar-aberto-pelo-pt.shtml",
-   "f": "Folha",
-   "d": "2026-12-29",
-   "r": "Em resposta à decisão do PT de Minas Gerais de abrir um processo na Comissão de Ética da legenda, o vereador e deputado federal eleito Pedro Rousseff (PT-MG) reafirmou a posição em defesa da redução da maioridade penal. E disse que, se quiserem levá-lo ao conselho, que \"levem Lula junto\". Leia mais (12/29/2026 - 19h32)"
-  },
-  {
    "t": "Brasília terá dois pontos facultativos por causa da posse presidencial",
    "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
    "f": "Agência Brasil",
    "d": "2026-12-29",
    "r": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos Ministérios , devido à preparação e à realização das solenidades de posse da Presidência da República, no quarto do presidente reeleito Luiz Inácio Lula da Silva, agendada para a próxima terça-feira (5). Os dois pontos facultativos têm abrangência restrita a Brasília. Notícias relacionadas: EBC esclarece Justiça sobre a transmissão da posse presidencial. Planalto afirma que segurança para a posse de Lula está garantida. Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro. As datas constam no calendário oficial de feriados nacionais e pontos facultativos em 2027 divulgado nesta terça-feira (29) pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI). >> Siga o canal da Agência Brasil no WhatsApp A antecipação do calendário tem a função de permitir que os órgãos públicos federais planejem suas atividades ao longo do ano, além de dar previsibilidade aos servidores públicos e à população que..."
-  },
-  {
-   "t": "Vetada inclusão da equoterapia entre práticas terapêuticas do SUS; prática já é oferecida como reabilitação",
-   "l": "https://www.camara.leg.br/noticias/1332779-vetada-inclusao-da-equoterapia-entre-praticas-terapeuticas-do-sus-pratica-ja-e-oferecida-como-reabilitacao",
-   "f": "Agência Câmara",
-   "d": "2026-12-29",
-   "r": "Lúcio Bernardes Jr/Agência Brasília Método é usado no desenvolvimento de pessoas com deficiência ou condições de saúde específicas O presidente da República, Luiz Inácio Lula da Silva, vetou integralmente projeto de lei (PL 3446/19) que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS). Segundo o governo, a equoterapia já está prevista no SUS como recurso de reabilitação. Na mensagem de veto , Lula disse que, após consulta ao Ministério da Saúde, concluiu que a proposta contraria o interesse público. O PL 3446/19, de autoria do deputado André Ferreira (PL-PE), foi aprovado pela Câmara dos Deputados e pelo Senado Federal e permitia incluir a equoterapia na Política Nacional de Práticas Integrativas e Complementares (PNPIC). Para o Executivo, no entanto, a natureza e os fundamentos científicos da prática são incompatíveis com os referenciais dessa política. \"Ao prever a inclusão da equoterapia na Política Nacional de Práticas Integrativas e Complementares, o projeto desconsidera que essa prática já está prevista no SUS e constitui..."
-  },
-  {
-   "t": "Posse Presidencial: as tradições da cerimônia; assista",
-   "l": "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista",
-   "f": "Agência Câmara",
-   "d": "2026-12-29",
-   "r": "Do cortejo oficial pela Esplanada dos Ministérios ao juramento constitucional no Plenário Ulysses Guimarães, cada etapa da posse presidencial segue um protocolo rigoroso que une tradição, segurança e história. No vídeo especial Posse Presidencial no Congresso: as tradições da cerimônia, a TV Câmara mostra os bastidores desse rito — incluindo o trabalho da comissão de recepção, os detalhes do livro de posse utilizado desde 1891, a simbologia do primeiro discurso e a preparação minuciosa do cerimonial para evitar improvisos. Assista e conheça como funciona um dos momentos mais importantes da democracia brasileira."
-  },
-  {
-   "t": "Faixa Presidencial: histórias e curiosidades de um símbolo do poder; assista",
-   "l": "https://www.camara.leg.br/noticias/1333255-faixa-presidencial-historias-e-curiosidades-de-um-simbolo-do-poder-assista",
-   "f": "Agência Câmara",
-   "d": "2026-12-29",
-   "r": "Conheça a história da faixa presidencial brasileira, criada em 1910, e as curiosidades que marcaram mais de um século de tradição. A reportagem da TV Câmara relembra mudanças no protocolo de transmissão do poder, episódios históricos, o desaparecimento de um broche de ouro com 21 diamantes e explica o significado da faixa nas cerimônias de posse presidencial."
-  },
-  {
-   "t": "Entenda por que a posse presidencial mudou de data",
-   "l": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data",
-   "f": "Agência Câmara",
-   "d": "2026-12-29",
-   "r": "Tomaz Silva/Agência Brasil Cerimônia de posse de Luiz Inácio Lula da Silva em 2023 A partir de 2027, o dia 1º de janeiro deixará de ser a data de posse do presidente da República e dos governadores. A mudança, aprovada pelo Congresso Nacional em 2021, busca facilitar a organização das cerimônias e a participação de autoridades brasileiras e estrangeiras. A Emenda Constitucional 111/21 estabeleceu o dia 5 de janeiro para a posse presidencial e o dia 6 de janeiro para a dos governadores. Deputados federais e senadores continuam a tomar posse em 1º de fevereiro. Veja a galeria dos presidentes da República A emenda resultou de uma proposta de reforma eleitoral ( PEC 125/11 ), apresentada em 2011 pelo então deputado Carlos Sampaio (SP). Segundo o consultor legislativo Roberto Carlos, o fato de 1º de janeiro ser feriado em diversos países dificultava a presença de autoridades na posse presidencial. “E é um dia em que se comemora a passagem do ano, então tem todo um simbolismo envolvido nisso, isso dificultava a vinda de chefes de Estado estrangeiros para a posse do presidente da República..."
-  },
-  {
-   "t": "Kassab define nomes para o Ministério das Cidades com ex-prefeitos do interior de SP",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/29/kassab-define-nomes-para-o-ministerio-das-cidades-com-ex-prefeitos-do-interior-de-sp.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "O presidente Nacional do PSD, Gilberto Kassab, e o presidente reeleito Lula (PT). Montagem/g1/Reprodução/GloboNews/Marcelo Camargo/Agência Brasil O presidente nacional do PSD, Gilberto Kassab, anunciou nesta terça-feira (29) os primeiros nomes que vão compor a equipe do Ministério das Cidades, pasta que chefiará no novo mandato do presidente Lula (PT). Com posse prevista para o dia 6 de janeiro,..."
-  },
-  {
-   "t": "Comissão de Constituição e Justiça aprova divulgação ampla dos direitos da Política Nacional de Cuidados",
-   "l": "https://www.camara.leg.br/noticias/1332971-comissao-de-constituicao-e-justica-aprova-divulgacao-ampla-dos-direitos-da-politica-nacional-de-cuidados",
-   "f": "Agência Câmara",
-   "d": "2026-12-29",
-   "r": "Kayo Magalhães / Câmara dos Deputados Diego Coronel: garantir que a informação chegue ao o cidadão é essencial para o cuidado digno A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 9 de dezembro, projeto que determina a realização de campanhas de conscientização e ações de disseminação sobre os direitos e benefícios previstos na Política Nacional de Cuidados . O texto inclui entre as diretrizes dessa política pública a promoção de ampla divulgação dos direitos garantidos por lei a cuidadores e pessoas que necessitam de cuidados especiais, com foco nos beneficiários diretos das medidas. Por recomendação do relator, deputado Diego Coronel (Republicanos-BA), foi aprovado o Projeto de Lei 1905/25, do deputado Carlos Sampaio (PSD-SP), com uma emenda da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. A mudança acolhida pelo relator apenas adequou a técnica legislativa da proposta, ajustando a numeração dos incisos. Visibilidade No parecer aprovado pela CCJ , Diego Coronel destacou a importância de dar..."
-  },
-  {
-   "t": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Rossano Maranhão Pinto Sergio Zacchi/Valor Econômico O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação do presidente Luiz Inácio Lula da Silva (PT) para Rossano Maranhão assumir a presidência do banco. Ele já presidiu o banco durante o primeiro mandato de Lula. Em fato relevante divulgado ao mercado, o BB informou que recebeu um ofício do Ministério da Fazenda..."
-  },
-  {
-   "t": "Movimento Roraimeira é reconhecido como manifestação da cultura nacional",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/movimento-roraimeira-e-reconhecido-como-manifestacao-da-cultura-nacional",
-   "f": "Agência Senado",
-   "d": "2026-12-29",
-   "r": "O presidente da República, Luiz Inácio Lula da Silva, sancionou nesta segunda-feira (28) a Lei 15.604, de 2026, que reconhece o Movimento Cultural Roraimeira, como manifestação da cultura nacional. Surgido na década de 1980, o movimento artístico tem como objetivo valorizar a cultura e a identidade de Roraima. O PL 1.870/2024, da deputada Federal Duda Ramos (MDB/RR), que originou a nova lei, foi aprovado em 2 de dezembro pela Comissão de Educação e Cultura (CE) do Senado, com parecer favorável da senadora Roberta Acioly (Republicanos-RR). Identidade cultural O movimento teve início em Boa Vista, em 1984, por iniciativa dos músicos Zeca Preto, Eliakin Rufino e Neuber Uchôa. Segundo Roberta Acioly, o movimento reúne influências indígenas, nordestinas e da cultura de fronteira. Presente na música, na literatura e nas artes plásticas, mobiliza anualmente centenas de artistas e produtores culturais. Em seu parecer, a senadora destacou que “a força do movimento reflete-se na criação de uma iconografia e sonoridade próprias que projetam o Estado de Roraima para o restante do Brasil e para..."
   },
   {
    "t": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
@@ -531,6 +531,97 @@
  ],
  "mundo": [
   {
+   "t": "É possível querer liberdade para Cuba e ser contra Trump, diz jornalista exilado",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/e-possivel-querer-liberdade-para-cuba-e-ser-contra-trump-diz-jornalista-exilado.shtml",
+   "f": "Folha",
+   "d": "2026-12-30",
+   "r": "Quando as 32 bombas dos Estados Unidos caíram sobre o porto de Havana , na madrugada de segunda-feira (28) , o jornalista cubano Abraham Jiménez Enoa já sabia o que estava por vir nos próximos dias. Leia mais (12/30/2026 - 12h49)"
+  },
+  {
+   "t": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "l": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "The latest attacks have drawn condemnation from countries around the world."
+  },
+  {
+   "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "l": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+  },
+  {
+   "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "l": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+  },
+  {
+   "t": "Trump ironiza compra do Canal do Panamá, e presidente panamenho reage",
+   "l": "https://www1.folha.uol.com.br/mercado/2026/12/trump-faz-piada-sobre-compra-do-canal-do-panama.shtml",
+   "f": "Folha",
+   "d": "2026-12-30",
+   "r": "Um dia depois de ordenar um ataque a Cuba , o presidente Donald Trump recebeu elogios e manifestações de apoio de líderes latino-americanos reunidos em uma cúpula na terça-feira (29) -até mencionar o Canal do Panamá . Leia mais (12/30/2026 - 12h00)"
+  },
+  {
+   "t": "Ação dos EUA em Cuba dá protagonismo a Rubio, mas ameaça seus planos presidenciais para 2028",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/acao-dos-eua-em-cuba-da-protagonismo-a-rubio-mas-ameaca-seus-planos-presidenciais-para-2028.shtml",
+   "f": "Folha",
+   "d": "2026-12-30",
+   "r": "A decisão de Donald Trump de lançar ataques contra Cuba pode ter consequências profundas para o regime em Havana, mas também um impacto desproporcional no futuro político do secretário de Estado americano, Marco Rubio . Leia mais (12/30/2026 - 11h48)"
+  },
+  {
+   "t": "Goleiro do Santos morre em acidente de lancha em Búzios",
+   "l": "https://www.dw.com/pt-br/goleiro-do-santos-morre-em-acidente-de-lancha-em-búzios/a-80322052?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-30",
+   "r": "Corpo de Diógenes é encontrado após buscas no litoral do Rio de Janeiro. Acidente também mata mãe do jogador, seu filho de 11 meses e a babá da criança."
+  },
+  {
+   "t": "Trump envia representante especial e embaixador para a posse de Lula",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-envia-representante-especial-e-embaixador-para-a-posse-de-lula.shtml",
+   "f": "Folha",
+   "d": "2026-12-30",
+   "r": "O presidente dos Estados Unidos , Donald Trump , enviará um representante especial de seu governo para a posse do presidente Luiz Inácio Lula da Silva (PT), no dia 5 de janeiro, em Brasília. O novo embaixador americano no Brasil, Daniel Perez, também deverá participar da cerimônia, segundo apurou a Folha . Leia mais (12/30/2026 - 10h56)"
+  },
+  {
+   "t": "Cresce pressão na Alemanha para proibir venda de fogos de artifício",
+   "l": "https://www.dw.com/pt-br/cresce-pressão-na-alemanha-para-proibir-venda-de-fogos-de-artifício/a-80248980?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-30",
+   "r": "Petição assinada por 3,6 milhões de pessoas pede \"proibição nacional já\" para venda de fogos, que atualmente é liberada no período de Ano-Novo. Para vítimas de ferimentos, médicos e polícia, mais do que passou da hora."
+  },
+  {
+   "t": "Presidente de Cuba diz que drones mostrados em fotos pelos EUA não representavam 'nenhuma ameaça'",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/presidente-cuba-diz-que-drones-em-fotos-nao-representavam-ameaca-eua.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Trump afirma que paciência com Cuba tem limite em reuniões com aliados da América Latina O presidente de Cuba, Miguel Díaz-Canel, afirmou nesta quarta-feira (30) que os drones mostrados em fotos por Donald Trump para justificar o ataque contra instalações militares em Havana não representavam nenhuma ameaça aos Estados Unidos. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Esses..."
+  },
+  {
+   "t": "Gucci é alvo de críticas após executivos dizerem que clientes foram 'roubados' e 'ordenhados como vacas'",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/gucci-executivos-criticas-clientes.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "CEO da Kering, Luca de Meo posa diante da coleção Primavera/Verão 2026 da Saint Laurent, apresentada em Paris, em 29 de setembro de 2025. Aurelien Morissard / AP Photo/Aurelien Morissard A grife italiana Gucci e a Kering, grupo francês que controla a marca, são alvo de críticas após a divulgação de vídeos em que executivos das duas empresas dizem que clientes foram \"roubados\" e \"ordenhados como..."
+  },
+  {
+   "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "l": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+  },
+  {
+   "t": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
+   "l": "https://www.dw.com/pt-br/lei-antidesmatamento-da-ue-entra-em-vigor-após-dois-adiamentos/a-80320854?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-30",
+   "r": "Regulamento proíbe importação de produtos oriundos de áreas desmatadas após 31 de dezembro de 2020 e vale para soja, café, cacau e carne bovina, entre outros."
+  },
+  {
    "t": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
    "l": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
@@ -538,11 +629,25 @@
    "r": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
   },
   {
+   "t": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+   "l": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
+  },
+  {
    "t": "Irã acusa Israel de assassinar cientista iraniano",
    "l": "https://g1.globo.com/mundo/noticia/2026/12/30/ira-acusa-israel-de-assassinar-cientista-iraniano.ghtml",
    "f": "G1",
    "d": "2026-12-30",
    "r": "Um cientista iraniano que morreu na explosão de uma caminhonete em 20 de dezembro foi assassinado por Israel, afirmou nesta quarta-feira (30) a agência de notícias semioficial iraniana Tasnim. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A Tasnim identificou o cientista como Aliasghar Abhari. Duas pessoas morreram quando a caminhonete explodiu em Safadasht, a oeste da capital..."
+  },
+  {
+   "t": "New Dune film to be released in China despite cancellation of premiere",
+   "l": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama."
   },
   {
    "t": "Papa Leão XIV aceita renúncia de cardeal espanhol acusado de abuso sexual contra mulheres",
@@ -556,7 +661,7 @@
    "l": "https://g1.globo.com/mundo/noticia/2026/12/30/morte-diogenes-repercute-imprensa-internacional.ghtml",
    "f": "G1",
    "d": "2026-12-30",
-   "r": "Corpo do goleiro Diógenes é encontrado no mar de Búzios A morte do jogador de futebol Diógenes, goleiro do Santos, confirmada por autoridades do Rio de Janeiro nesta quarta-feira (30), repercutiu na imprensa internacional. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O site argentino Infobae também informou que encontraram o corpo de Diógenes sem vida \"após uma intensa busca das..."
+   "r": "Corpo do goleiro Diógenes é encontrado no mar de Búzios A morte do jogador de futebol Diógenes, goleiro do Santos Futebol Clube, confirmada por autoridades do Rio de Janeiro nesta quarta-feira (30), repercutiu na imprensa internacional. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O site argentino Infobae também informou que encontraram o corpo de Diógenes sem vida \"após uma..."
   },
   {
    "t": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
@@ -601,13 +706,6 @@
    "r": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
   },
   {
-   "t": "Corsican crime figure shot dead in French Riviera",
-   "l": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
-  },
-  {
    "t": "Equador vai impor toque de recolher em janeiro",
    "l": "https://g1.globo.com/mundo/noticia/2026/12/30/equador-vai-impor-toque-de-recolher-em-janeiro.ghtml",
    "f": "G1",
@@ -615,46 +713,11 @@
    "r": "Daniel Noboa durante visita ao Brasil em 18 de agosto de 2025 REUTERS/Adriano Machado O Equador vai impor em janeiro um toque de recolher noturno em seis províncias litorâneas do país para intensificar as operações contra o crime organizado, informou na terça-feira (29) o ministro do Interior, John Reimberg. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Os toques de recolher e os..."
   },
   {
-   "t": "What reasons are US leaders giving for Cuba strikes?",
-   "l": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
-  },
-  {
-   "t": "Resident investigated after eight killed in German building collapse",
-   "l": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
-  },
-  {
-   "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "l": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
-  },
-  {
-   "t": "O conglomerado secreto que domina a economia de Cuba",
-   "l": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Raúl Castro em 2016, durante seu mandato como presidente de Cuba Chesnot/Getty Images via BBC Os Estados Unidos lançaram, na madrugada de segunda-feira (28), um ataque contra o porto de Havana. O presidente americano, Donald Trump, disse ter destruído uma instalação militar e um estaleiro naval onde, segundo ele, Cuba construía e testava drones de ataque. O governo cubano negou que houvesse armas..."
-  },
-  {
-   "t": "Google afirma que hacker acessou códigos de dois modelos de IA",
-   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Foto de arquivo mostra a sede do Google na Califórnia, nos EUA Marcio Jose Sanchez/AP Um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29). Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente de testes hospedado na nuvem e atingiu os modelos Gemini 4 Hydrogen e..."
-  },
-  {
-   "t": "Brasil chama justificativa dos EUA para atacar Cuba de \"ficção\"",
-   "l": "https://www.dw.com/pt-br/brasil-chama-justificativa-dos-eua-para-atacar-cuba-de-ficção/live-80303215?maca=bra-rss-br-all-1030-rdf",
+   "t": "Papa Leão 14 pede diálogo a Estados Unidos e Cuba",
+   "l": "https://www.dw.com/pt-br/papa-leão-14-pede-diálogo-a-estados-unidos-e-cuba/live-80303215?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-30",
-   "r": "Embaixador Sérgio França Danese reforça condenação \"veemente\" de agressão militar \"em flagrante violação do Direito internacional\"."
+   "r": "Líder da Igreja Católica diz que é preciso \"superar qualquer espiral de violência e fomentar um caminho de diálogo e paz\"."
   },
   {
    "t": "Papa Leão 14 pede diálogo 'sincero e construtivo' entre EUA e Cuba após ataque",
@@ -664,25 +727,11 @@
    "r": "O papa Leão 14 pediu nesta quarta-feira (30) a realização de negociações urgentes entre os Estados Unidos e Cuba após ataques aéreos americanos à ilha governada pelo regime comunista , alertando para o risco de agravar ainda mais a situação dos cubanos, que já enfrentam uma grave crise econômica. Leia mais (12/30/2026 - 07h49)"
   },
   {
-   "t": "Google says cutting-edge AI code stolen in Christmas hack",
-   "l": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
-  },
-  {
    "t": "Milei e Bukele apoiam Trump no ataque a Cuba",
    "l": "https://www.dw.com/pt-br/milei-e-bukele-apoiam-trump-no-ataque-a-cuba/a-80319338?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-30",
    "r": "Presidentes de Argentina e El Salvador sentam ao lado de Trump em reunião do Escudo das Américas. Também colombiano Espriella declara apoio às ações contra Cuba."
-  },
-  {
-   "t": "Co-pilot who survived Nigeria plane crash dies in hospital",
-   "l": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
   },
   {
    "t": "Trump diz que EUA estão negociando com lideranças cubanas",
@@ -704,34 +753,6 @@
    "f": "Folha",
    "d": "2026-12-30",
    "r": "Mais de cem especialistas em direito internacional radicados nos Estados Unidos divulgaram nesta terça-feira (29) uma carta aberta na qual afirmam que o ataque americano a Cuba , ordenado pelo presidente Donald Trump na segunda (28), violou o direito internacional. Leia mais (12/30/2026 - 02h30)"
-  },
-  {
-   "t": "Trump faz encontro esvaziado com aliados do Escudo das Américas após ataque a Cuba",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-faz-encontro-esvaziado-com-aliados-do-escudo-das-americas-apos-ataque-a-cuba.shtml",
-   "f": "Folha",
-   "d": "2026-12-30",
-   "r": "Um dia após bombardear Cuba , o presidente dos Estados Unidos , Donald Trump , reuniu nesta terça-feira (29) 7 de 14 líderes da América Latina e do Caribe convidados para um jantar em sua residência de Mar-a-Lago, na Flórida. Leia mais (12/29/2026 - 23h39)"
-  },
-  {
-   "t": "Haverá espaço para um eixo do bom senso após ataque dos EUA a Cuba?",
-   "l": "https://www1.folha.uol.com.br/colunas/rui-tavares/2026/12/havera-espaco-para-um-eixo-do-bom-senso-apos-ataque-dos-eua-a-cuba.shtml",
-   "f": "Folha",
-   "d": "2026-12-30",
-   "r": "Emprestar credibilidade às justificativas de Trump para o ataque a Cuba é um insulto à inteligência do leitor. Poupemos caracteres a esse exercício. Pergunto-me apenas, às vezes, o que pensarão aqueles que em tempos justificaram o próprio Trump como um \"presidente da paz\" ou disseram que, pelo menos, as suas tendências isolacionistas o impediriam de procurar mais guerras. Leia mais (12/29/2026 -..."
-  },
-  {
-   "t": "Caças dos EUA colidem em pista de aeroporto no Arizona",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/cacas-dos-eua-colidem-em-pista-de-aeroporto-no-arizona.shtml",
-   "f": "Folha",
-   "d": "2026-12-30",
-   "r": "Dois caças F-16 colidiram na pista do Aeroporto Internacional de Tucson, no Arizona, nesta terça-feira (29). Segundo um porta-voz da Força Aérea dos Estados Unidos , os pilotos não ficaram feridos. Leia mais (12/29/2026 - 22h35)"
-  },
-  {
-   "t": "Lula liga para líder de Cuba, presta solidariedade após ataques e cita outras intervenções dos EUA",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-presta-solidariedade-a-lider-de-cuba-e-cita-outras-intervencoes-dos-eua-em-telefonema.shtml",
-   "f": "Folha",
-   "d": "2026-12-30",
-   "r": "O presidente Luiz Inácio Lula da Silva (PT) telefonou para o líder de Cuba , Miguel Díaz-Canel , para expressar solidariedade pelos ataques dos Estados Unidos contra a ilha feitos na última segunda-feira (28). Leia mais (12/29/2026 - 21h18)"
   },
   {
    "t": "Lula telefona para presidente de Cuba e presta solidariedade",
@@ -762,18 +783,11 @@
    "r": "Quatro pessoas morreram após explosão e desabamento de prédio residencial em Leverkusen. Bombeiros correm contra o tempo para localizar quatro desaparecidos. Presença de amianto nos destroços dificulta operação."
   },
   {
-   "t": "Juristas dizem que ataque dos EUA a Cuba viola Direito internacional",
+   "t": "Juristas dizem que ataque dos EUA a Cuba viola direito internacional",
    "l": "https://www.dw.com/pt-br/juristas-dizem-que-ataque-dos-eua-a-cuba-viola-direito-internacional/a-80312134?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-29",
-   "r": "\"Completamente ilegal\" e \"sem qualquer fundamento no Direito internacional\": o que juristas dizem sobre o ataque a Cuba ordenado por Trump."
-  },
-  {
-   "t": "Alemanha quebra recorde de exportações de armas em 2026",
-   "l": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exportações-de-armas-em-2026/a-80316863?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-29",
-   "r": "Governo autorizou vendas de 20,71 bilhões de euros, quase 55% a mais que o recorde anterior de 13,4 bilhões de euros em 2024. Ministro do Exterior defende negócios: \"É um toma lá, dá cá.\""
+   "r": "\"Completamente ilegal\" e \"sem qualquer fundamento no direito internacional\": o que juristas dizem sobre o ataque a Cuba ordenado por Trump."
   },
   {
    "t": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
@@ -781,20 +795,6 @@
    "f": "Agência Brasil",
    "d": "2026-12-29",
    "r": "Com exceção do próprio Estados Unidos (EUA), os demais membros permanentes do Conselho de Segurança das Nações Unidas (ONU) – China, Rússia, França e Reino Unido - questionaram a agressão militar americana contra Cuba e apontaram que a ação do governo Donald Trump violou o direito internacional. O governo dos EUA, por sua vez, voltou a defender que Cuba seria uma ameaça à segurança dos norte-americanos e acusou o país de buscar se tornarem os “houthis do Caribe”, em alusão ao grupo político e militar do Iêmen, aliados do Irã no Oriente Médio. O governo de Havana nega as acusações, sustentando que não poderia ser uma ameaça à maior potência militar do planeta. Notícias relacionadas: Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba. Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências. As manifestações das cinco potências ocorreram nesta terça-feira (29) na reunião de emergência do Conselho de Segurança da ONU, órgão responsável por manter a paz mundial. O encontro foi convocado a pedido de Cuba e com apoio da China e da Rússia para discutir o..."
-  },
-  {
-   "t": "Por que o Brasil quer construir um escudo antiaéreo?",
-   "l": "https://www.dw.com/pt-br/por-que-o-brasil-quer-construir-um-escudo-antiaéreo/a-80313203?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-29",
-   "r": "Em meio ao aumento das tensões geopolíticas, Brasil planeja adquirir 12 baterias antiaéreas de longoe médio alcance. Especialistas questionam a capacidade de proteção e as prioridades da defesa nacional."
-  },
-  {
-   "t": "Como cidades globais se preparam para era de calor extremo",
-   "l": "https://www.dw.com/pt-br/como-cidades-globais-se-preparam-para-era-de-calor-extremo/a-75287872?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-29",
-   "r": "Capitais como Atenas, Daca, Freetown e Santiago definem profissionais exclusivos para planejar ações contra o aumento das temperaturas. Calor extremo causa 500 mil mortes por ano, segundo a OMS."
   },
   {
    "t": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
@@ -871,6 +871,13 @@
  ],
  "xangai": [
   {
+   "t": "Shanghai Jiao Tong University Scholarships 2027: Fully Funded Master's and PhD Opportunities in China",
+   "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90NlhFZ2FpenZhb2lOekJVVjhJR3hnOGc0MlRuM3ZWbk9zQklCRklPUXJDYVVmTG8tOWlibHA4OUxlYko3TDRBZ2VUWGRmR29WdDlHZGhGTUFJQlR1SDdPNGpiRTZRN2tEV2RFTWp3?oc=5",
+   "f": "Global South Opportunities",
+   "d": "2026-12-30",
+   "r": ""
+  },
+  {
    "t": "Shanghai became the first city in China to welcome more than 10 million foreign tourists in a single year",
    "l": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjhSVnNscnBYSEY2ZUJnNEV2a0NDNGFKbzFBbzhFam5jOVpRM05fZ01OUzFPUjRwanl4Qmt4R1FqQnluZGpSUnFaaUdtTm1BMEhjQlowX3E4M3VZNm53ZkZWdnVyeDNjSmtZdmppQ0lGT2tIWTJTODhYcy1FQUhPcmZQVUdnUi1VNURYYlFDOGEydk5VVmpkWjJ2dTJEd3M?oc=5",
    "f": "www.unian.info",
@@ -881,6 +888,13 @@
    "t": "Shanghai Sees Tourism Surge as Visa Rules Ease",
    "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xN1ZEZUJ4cUtxNUt2U0twNjVoNDl3WjVXeTUxQ2JRQzJhQ0s5TWdrVlBETWFfRkFrRVF6YkRRX1ctZDZQZ0pWVGd3VWEySERBZHRPMDdVZVpGdjlrd3N3aWJCM19YeXhRTHRLd3JScGhjdUEwR1VPTjk2WQ?oc=5",
    "f": "https://safariindia.com/",
+   "d": "2026-12-29",
+   "r": ""
+  },
+  {
+   "t": "Shanghai is breaking tourism records as loosening visa rules boosts numbers",
+   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2hDY3pwN3NyWW9CdmtmX2V3Zk5WZVBzTGJIOFNLQWdiWG8yVlNqTmQ1SmU1aC1FTkdwNmJVRHNOVEFNMElYMUxZNGg4YVFmMzlNWEV4Y0RrbEhzQnlGakF1Qk9kcDcybnFKQlU1Q0dHUUxJYmdnOGN3ZWtUSXZlY2lIelBvcDZld3dwZFBUVEhUWGlJRzlUOFB2SExEUGR1WkRldlpxbjk?oc=5",
+   "f": "The Independent",
    "d": "2026-12-29",
    "r": ""
   },
@@ -910,20 +924,6 @@
    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XZDR3VUdlVlpNazFTSWV2SWNhWGh5cUFXY18wcU5TYWhxWVJZUERadXRnSFRlX08tdm5xb0QwcmNKZFZxODM4Wkp5dHFBVl9RbUJjXzBmV2lhczdQcU40V0J1LUtDWlhldGVIVktENklnM1JsdHBUbTB4MFk?oc=5",
    "f": "TechPana",
    "d": "2026-12-20",
-   "r": ""
-  },
-  {
-   "t": "Friend Who Was Fed Up With China Heads to Shanghai for Vacation... China Extends 25% Visa Fee Cut",
-   "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxbUs4VnQwNVRhOUhaUnpzeC00NGxDNFg2MjdsMmpwdnFSSlhtaFd1YzVnbVFCOWc4TXN1R0JfWG1IRUNfa1phcXh1VzlZbDQ?oc=5",
-   "f": "매일경제",
-   "d": "2026-12-18",
-   "r": ""
-  },
-  {
-   "t": "Shanghai's Expatriate Center launches initiative to strengthen foreigners' ties with the city",
-   "l": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RU21WNnI1TmJBVDFSazRSeUtJN0lWSTZ4RGVRZ21UX25ZMzV1NmF6UFIteU9QbW5pcjlGTG0zYkJ4eHBoZEJ2TXlzbHFBQ3lHazJyNUdjaWc5YlF3a1BGNU84dmE3UVNuV2NhUFRzcWxBNW9iUzVrQVVvanVSZw?oc=5",
-   "f": "China Daily",
-   "d": "2026-12-10",
    "r": ""
   }
  ]
