@@ -1,6 +1,55 @@
 {
- "em": "2026-12-30T10:58:46+00:00",
+ "em": "2026-12-30T13:13:17+00:00",
  "tec": [
+  {
+   "t": "Smart gadget vendors made dumb devices feel smart in 2026",
+   "l": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+   "f": "Ars Technica",
+   "d": "2026-12-30",
+   "r": "Smart device owners have never had it easy. As early adopters of newly connected devices, they sometimes feel like a testing ground, forced to navigate cybersecurity risks , software bugs, inconsistent support, and high prices. In 2026, some of the missteps smart gadget companies made remind us that people can't—and shouldn't—have to navigate..."
+  },
+  {
+   "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "l": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "f": "The Verge",
+   "d": "2026-12-30",
+   "r": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]"
+  },
+  {
+   "t": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
+   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/30/diretor-da-meta-pede-desculpas-apos-chamar-humanos-de-retardados-e-dizer-que-ia-vai-substitui-los.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los Reprodução O chefe do departamento de Inteligência Artificial da Meta, Alexandr Wang, pediu desculpas após ter trechos de um discurso que fez em um evento privado de tecnologia vazados. Segundo publicação do jornal norte-americano \"The New York..."
+  },
+  {
+   "t": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+   "l": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+   "f": "Ars Technica",
+   "d": "2026-12-30",
+   "r": "2026 was a year in which gambling on prediction markets boomed across the US, even as operators of prediction markets tried and failed to convince judges that they don't offer gambling at all. Market leader Kalshi boasted in January 2025 of bringing \" 100% legal sports trading to all 50 states ,\" even states that ban or heavily restrict sports..."
+  },
+  {
+   "t": "The year AI hacked it all",
+   "l": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "f": "The Verge",
+   "d": "2026-12-30",
+   "r": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]"
+  },
+  {
+   "t": "Google afirma que hacker acessou códigos de dois modelos de IA",
+   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Foto de arquivo mostra a sede do Google na Califórnia, nos EUA Marcio Jose Sanchez/AP Um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29). Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente de testes hospedado..."
+  },
+  {
+   "t": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "l": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "f": "The Verge",
+   "d": "2026-12-30",
+   "r": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]"
+  },
   {
    "t": "Job titles of the future: Neural implant trainer",
    "l": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
@@ -128,13 +177,6 @@
    "r": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
   },
   {
-   "t": "PlayStation has been training AI on your personal data for months",
-   "l": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "f": "The Verge",
-   "d": "2026-12-29",
-   "r": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]"
-  },
-  {
    "t": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
    "l": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
    "f": "Ars Technica",
@@ -142,39 +184,11 @@
    "r": "It's been a tumultuous year for health in the US, with the news often feeling consumed by the realities of having an anti-vaccine activist with no medical or scientific background as the country's top health official. The year began with the US officially withdrawing from the World Health Organization. Although the Trump administration had..."
   },
   {
-   "t": "Claude’s office suite is a logical step toward workplace slopification",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "f": "The Verge",
-   "d": "2026-12-29",
-   "r": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
-  },
-  {
-   "t": "A guide to Congress’ big plans for Big Tech",
-   "l": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "f": "The Verge",
-   "d": "2026-12-29",
-   "r": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]"
-  },
-  {
-   "t": "Film Technica: Our top picks for the best films of 2026",
-   "l": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-   "f": "Ars Technica",
-   "d": "2026-12-29",
-   "r": "Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y. Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi,..."
-  },
-  {
    "t": "How will we know when we’ve found life beyond Earth?",
    "l": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
    "f": "MIT Technology Review",
    "d": "2026-12-29",
    "r": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia , extended its sampler arm, and scooped up a clump of Martian..."
-  },
-  {
-   "t": "Trump's attempts to prop up coal aren't working",
-   "l": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-   "f": "Ars Technica",
-   "d": "2026-12-28",
-   "r": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the..."
   },
   {
    "t": "6 ways to stick to your 2027 resolutions with Search",
@@ -205,20 +219,6 @@
    "r": "Como o smartwatch sabe que estou dormindo? Você é \"bom de cama\" mesmo? Calma, não é o que está pensando: a tecnologia ajuda a dar essa resposta, pelo menos em relação às suas noites de sono. Com sensores ópticos e rastreadores de movimento, o smartwatch consegue avaliar como foi a sua noite de sono, com resultados comparáveis aos de estudos..."
   },
   {
-   "t": "Celular caiu na água: saiba o que fazer para salvar o aparelho",
-   "l": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-caiu-na-agua-saiba-o-que-fazer-para-salvar-o-aparelho.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Saiba o que fazer se o celular cair na água O celular caiu na água ou, por algum acidente, ficou encharcado. Calma, dá para tentar salvar o smartphone. O Guia de Compras reuniu as imelhores recomendações dos fabricantes para tentar resolver o problema. Nada de colocar o aparelho em um pote com arroz, hein? Veja a seguir o que fazer e o que não..."
-  },
-  {
-   "t": "Caso Nvidia: Singapura acusa 5 pessoas e 7 empresas por transferência ilegal de chips",
-   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/27/singapura-acusa-empresa-envolvida-em-escandalo-da-nvidia-de-crimes-financeiros.ghtml",
-   "f": "G1",
-   "d": "2026-12-28",
-   "r": "Megaspeed Reprodução/TV Globo A polícia de Singapura informou nesta segunda-feira (28) que cinco pessoas e sete empresas, incluindo a Megaspeed, foram formalmente acusadas na Justiça por transferência ilegal de chips de inteligência artificial da Nvidia. Segundo comunicado da polícia divulgado pela agência Reuters, o caso envolve a transferência..."
-  },
-  {
    "t": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
    "l": "https://spectrum.ieee.org/jetzero-blended-wing-body",
    "f": "IEEE Spectrum",
@@ -234,6 +234,111 @@
   }
  ],
  "brasil": [
+  {
+   "t": "Deltan diz que regra de Fachin sobre liminares favorece decisão de Dino contra ele",
+   "l": "https://www.gazetadopovo.com.br/republica/deltan-diz-que-regra-de-fachin-sobre-liminares-favorece-decisao-de-dino-contra-ele/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "Deltan afirma que, sob a regra de Fachin, a decisão de Dino que suspendeu sua diplomação teria prevalecido e silenciado 2.904.594 votos."
+  },
+  {
+   "t": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+   "f": "Agência Senado",
+   "d": "2026-12-30",
+   "r": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29). O projeto que deu origem à nova lei é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção. A norma altera a Lei 13.483, de 2017, para estender até 2030 a remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em linhas de financiamento à inovação e à digitalização. Além de ampliar a vigência da política até 2030, o texto eleva o teto destinado a essas operações com taxa reduzida de 1,5% para 2,5% do saldo dos recursos do FAT repassados ao BNDES. Esse percentual poderá ser ampliado pelo..."
+  },
+  {
+   "t": "Lula oficializa nesta quarta convite para novos comandantes das Forças Armadas",
+   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/lula-oficializa-nesta-quarta-convite-para-novos-comandantes-das-forcas-armadas.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Depois de formalizar a escolha do general Tomás Paiva para o Gabinete de Segurança Institucional (GSI), o presidente Luiz Inácio Lula da Silva (PT) recebe nesta quarta-feira (30) os militares que serão convidados para assumir os comandos das Forças Armadas em seu quarto mandato. No lugar de Tomás Paiva, Lula vai oficializar o convite para que o general Francisco Humberto Montenegro assuma o..."
+  },
+  {
+   "t": "Juíza dá 48 horas para governo Lula explicar transmissão de show de Roger Waters",
+   "l": "https://www.gazetadopovo.com.br/republica/juiza-da-48-horas-para-governo-lula-explicar-transmissao-de-show-de-roger-waters/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "EBC ainda não decidiu se transmitirá o show de Roger Waters na TV Brasil. Associação pede que governo preserve as gravações do festival."
+  },
+  {
+   "t": "Projeto cria agência nacional para regular vestibulares",
+   "l": "https://www.camara.leg.br/noticias/1312032-projeto-cria-agencia-nacional-para-regular-vestibulares",
+   "f": "Agência Câmara",
+   "d": "2026-12-30",
+   "r": "Kayo Magalhães / Câmara dos Deputados José Medeiros: \"desigualdade institucionalizada\" O Projeto de Lei 2998/26 cria a Agência Nacional de Regulação de Vestibulares e Seleções. A nova autarquia, vinculada ao Ministério da Educação, terá a finalidade de regular, padronizar e fiscalizar os processos seletivos de ingresso no ensino superior. A proposta está em análise na Câmara dos Deputados. A agência será responsável por estabelecer diretrizes obrigatórias para os exames, aprovar previamente os editais e definir o limite das taxas de inscrição. A proposta define ainda que a agência será administrada por uma diretoria colegiada formada por cinco membros indicados pelo presidente da República com aval do Senado Federal. O mandato dos diretores será de cinco anos, sem a possibilidade de recondução. Conteúdo das provas O texto estabelece que os conteúdos cobrados nos vestibulares deverão estar estritamente alinhados à Base Nacional Comum Curricular e ao currículo do ensino médio público. Fica proibida a exigência de assuntos não ministrados no ensino regular. A nova agência também..."
+  },
+  {
+   "t": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+   "l": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"déficit\" significa que o gasto somado dessas estatais foi maior que a receita que elas conseguiram gerar no ano. Esse é o pior resultado para o período da série histórica do BC, que tem início em 2002. Até então, o maior rombo para..."
+  },
+  {
+   "t": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
+   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro",
+   "f": "Agência Senado",
+   "d": "2026-12-30",
+   "r": "Luiz Inácio Lula da Silva e Geraldo Alckmin tomarão posse para mais um mandato como presidente e vice-presidente da República, respectivamente, no dia 5 de janeiro de 2027. Além da nova data, serão novidades o horário da cerimônia, às 9h30, e a possibilidade de o público ver de perto a passagem em revista às tropas em frente ao Congresso Nacional. A mudança de data foi estabelecida pela Emenda Constitucional 111, promulgada pelo Congresso Nacional em 2021, com o objetivo de evitar conflitos com as comemorações de ano-novo, facilitar a presença de autoridades estrangeiras e permitir que os governadores dos estados participem da posse presidencial. Antes, o presidente da República e os governadores assumiam seus cargos no mesmo dia, 1º de janeiro, o que dificultava a presença dessas autoridades no evento em Brasília. A partir de 2027, a posse do presidente passa a ocorrer sempre no dia 5 de janeiro, enquanto os governadores assumem seus cargos no dia 6, o que permitirá aos governadores participar das duas cerimônias. A cerimônia também terá horário diferente: será realizada pela..."
+  },
+  {
+   "t": "Cleitinho aciona TCU contra aumento de auxílio-moradia no Senado e auxílio-mudança a reeleitos",
+   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/cleitinho-aciona-tcu-contra-aumento-de-auxilio-moradia-no-senado-e-auxilio-mudanca-a-reeleitos/",
+   "f": "Estadão",
+   "d": "2026-12-30",
+   "r": "O senador e governador eleito de Minas Gerais, Cleitinho Azevedo (Republicanos), apresentou duas representações ao Tribunal de Contas da União (TCU) para questionar o aumento do auxílio-moradia no Senado e cobrar fiscalização sobre pagamento de auxílio-mudança a congressistas reeleitos. Na calada do início do recesso parlamentar, o presidente do Senado , Davi Alcolumbre (União-AP), concedeu um..."
+  },
+  {
+   "t": "OAB apoia proposta de Fachin para limitar decisões individuais no STF",
+   "l": "https://www.gazetadopovo.com.br/republica/oab-apoia-proposta-de-fachin-para-limitar-decisoes-individuais-no-stf/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "A OAB já havia apoiado um projeto aprovado pelo Senado que limita decisões monocráticas de ministros do STF."
+  },
+  {
+   "t": "Áudio: Ministros tomam posse em 5 de janeiro no Palácio do Planalto",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/ministros-tomam-posse-em-5-de-janeiro-no-palacio-do-planalto",
+   "f": "Agência Senado",
+   "d": "2026-12-30",
+   "r": "Os ministros do quarto mandato do presidente Lula tomam posse na terça-feira (5), no Palácio do Planalto. Entre os destaques estão Luiz Carlos Trabuco, na Fazenda; Geraldo Alckmin, na Segurança Pública; e Camilo Santana, na Casa Civil. Gleisi Hoffmann assume o Desenvolvimento Social; Guilherme Boulos, a Secretaria-Geral; e Reginaldo Lopes, a Comunicação Social. A equipe também terá ministros que permanecem nos cargos. Os nomes foram divulgados gradualmente pelo presidente em anúncios públicos."
+  },
+  {
+   "t": "Áudio: Pessoas com visão monocular ganham símbolo de acessibilidade",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/pessoas-com-visao-monocular-ganham-simbolo-de-acessibilidade",
+   "f": "Agência Senado",
+   "d": "2026-12-30",
+   "r": "Já está em vigor a Lei 15.597, de 2026, que institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular, condição em que a pessoa enxerga apenas com um olho. O texto também proíbe o uso do símbolo para fins diferentes da identificação do serviço habilitado e da indicação de prioridade no atendimento. A lei, que teve origem no PL 3.294/2021 de autoria do senador Wellington Fagundes (PL-MT), foi promulgada após o Congresso derrubar o veto integral do presidente da República, em 17 de dezembro. O símbolo deverá identificar locais e serviços acessíveis a pessoas com deficiência e indicar prioridade no atendimento."
+  },
+  {
+   "t": "Áudio: Novo valor do salário mínimo influenciará benefícios sociais",
+   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/novo-valor-do-salario-minimo-influenciara-beneficios-sociais",
+   "f": "Agência Senado",
+   "d": "2026-12-30",
+   "r": "O salário mínimo de 2027 sobe para R$ 1.743, com ganho real de 2,5%, o maior permitido pelo arcabouço fiscal. Além de elevar o valor da diária para R$ 58,10 e o da hora trabalhada para R$ 8,30, o decreto altera regras para acesso ao Benefício de Prestação Continuada (BPC), ao Cadastro Único (CadÚnico) e ao Programa Gás do Povo."
+  },
+  {
+   "t": "Contas públicas têm déficit de R$ 12,4 bilhões em novembro; dívida sobe para 83,6% do PIB, maior nível em quase seis anos",
+   "l": "https://g1.globo.com/economia/noticia/2026/12/30/contas-publicas-tem-deficit-de-r-124-bilhoes-em-novembro-divida-sobe-para-836percent-do-pib-maior-nivel-em-quase-seis-anos.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "As contas do setor público consolidado apresentaram um déficit primário de R$ 12,4 bilhões em novembro, informou o Banco Central nesta quarta-feira (30). 🔎 O déficit primário ocorre quando as receitas com tributos e impostos ficam abaixo das despesas do governo. Se o contrário acontece, o resultado é de superávit primário. 🔎 O resultado não leva em conta o pagamento dos juros da dívida pública, e..."
+  },
+  {
+   "t": "MPF vê risco de lavagem de dinheiro em projeto que protege contas de políticos e investigados",
+   "l": "https://www.gazetadopovo.com.br/republica/mpf-ve-risco-de-lavagem-de-dinheiro-em-projeto-que-protege-contas-de-politicos-e-investigados/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "Segundo o MPF, o projeto pode elevar os custos de bancos brasileiros no exterior ao contrariar diretrizes do Gafi sobre lavagem de dinheiro."
+  },
+  {
+   "t": "CNBB manifesta solidariedade a cubanos após ataque dos EUA à ditadura castrista",
+   "l": "https://www.gazetadopovo.com.br/republica/cnbb-manifesta-solidariedade-a-cubanos-apos-ataque-dos-eua-a-ditadura-castrista/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-30",
+   "r": "Em nota assinada por Jaime Spengler e Ricardo Hoepers, a CNBB defende diálogo e não menciona os EUA nem atribui responsabilidade pelo ataque."
+  },
   {
    "t": "Contra limitações de tribunais, nova lei abre à defesa direito de manifestação oral em habeas corpus",
    "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/contra-limitacoes-de-tribunais-nova-lei-abre-a-defesa-direito-de-manifestacao-oral-em-habeas-corpus/",
@@ -333,32 +438,11 @@
    "r": "A direção estadual do PT no Paraná vai avaliar após o recesso, que termina em 20 de janeiro, se abrirá um processo disciplinar na Comissão de Ética contra o deputado estadual eleito Thiago Foltran (PT-PR). A legenda recebeu pedido para apurar declarações dele em defesa da escritora britânica J.K. Rowling , autora da série Harry Potter, e de seu posicionamento sobre a comunidade trans. Segundo o..."
   },
   {
-   "t": "Davi Alcolumbre estuda manobra regimental para vencer eleição no Senado",
-   "l": "https://www.gazetadopovo.com.br/republica/davi-alcolumbre-estuda-manobra-regimental-para-vencer-eleicao-no-senado/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Aliados de Davi Alcolumbre buscam manobra regimental para vencer eleição no Senado e evitar processos de impeachment de ministros do STF em 2027."
-  },
-  {
-   "t": "Esquerda e PT apostam no Foro de São Paulo para ampliar apoio a ditaduras na América Latina",
-   "l": "https://www.gazetadopovo.com.br/republica/pt-aposta-foro-sao-paulo-ampliar-apoio-ditaduras-america-latina/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Após operação dos EUA contra Cuba, PT e Foro de São Paulo mobilizam aliados, reacendendo críticas à relação com ditaduras."
-  },
-  {
    "t": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
    "l": "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml",
    "f": "G1",
    "d": "2026-12-29",
    "r": "O presidente do Brasil, Luiz Inácio Lula da Silva, discursa durante a terceira sessão plenária e almoço de trabalho da Cúpula de Líderes do G20 no resort Trump National Doral Miami em Doral, Flórida, em 15 de dezembro de 2026 Mandel NGAN / POOL / AFP O presidente Luiz Inácio Lula da Silva (PT) telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para expressar..."
-  },
-  {
-   "t": "PT mineiro abre comissão para apurar falas de Pedro Rousseff sobre maioridade penal",
-   "l": "https://www.estadao.com.br/politica/pt-mineiro-abre-comissao-para-apurar-falas-de-pedro-rousseff-pt-mg-sobre-maioridade-penal/",
-   "f": "Estadão",
-   "d": "2026-12-29",
-   "r": "BRASÍLIA - O diretório municipal do PT de Belo Horizonte informou que decidiu instaurar uma comissão ético-disciplinar para apurar declarações do deputado federal eleito Pedro Rousseff (PT-MG) em favor da redução da maioridade penal . Em nota nesta terça-feira, 29, o partido informou que foram 11 votos favoráveis e um contrário à abertura do procedimento. De acordo com o estatuto do PT, a..."
   },
   {
    "t": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
@@ -389,13 +473,6 @@
    "r": "Lúcio Bernardes Jr/Agência Brasília Método é usado no desenvolvimento de pessoas com deficiência ou condições de saúde específicas O presidente da República, Luiz Inácio Lula da Silva, vetou integralmente projeto de lei (PL 3446/19) que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS). Segundo o governo, a equoterapia já está prevista no SUS como recurso de reabilitação. Na mensagem de veto , Lula disse que, após consulta ao Ministério da Saúde, concluiu que a proposta contraria o interesse público. O PL 3446/19, de autoria do deputado André Ferreira (PL-PE), foi aprovado pela Câmara dos Deputados e pelo Senado Federal e permitia incluir a equoterapia na Política Nacional de Práticas Integrativas e Complementares (PNPIC). Para o Executivo, no entanto, a natureza e os fundamentos científicos da prática são incompatíveis com os referenciais dessa política. \"Ao prever a inclusão da equoterapia na Política Nacional de Práticas Integrativas e Complementares, o projeto desconsidera que essa prática já está prevista no SUS e constitui..."
   },
   {
-   "t": "Vorcaro é internado em Brasília após passar mal na prisão",
-   "l": "https://www.gazetadopovo.com.br/republica/vorcaro-e-internado-em-brasilia-apos-passar-mal-na-prisao/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-29",
-   "r": "Vorcaro deu entrada no Hospital DF Star, em Brasília, após apresentar dores abdominais; não há previsão de alta."
-  },
-  {
    "t": "Posse Presidencial: as tradições da cerimônia; assista",
    "l": "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista",
    "f": "Agência Câmara",
@@ -414,7 +491,7 @@
    "l": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data",
    "f": "Agência Câmara",
    "d": "2026-12-29",
-   "r": "Tomaz Silva/Agência Brasil Cerimônia de posse Luiz Inácio Lula da Silva em 2023 A partir de 2027, o dia 1º de janeiro deixará de ser a data de posse do presidente da República e dos governadores. A mudança, aprovada pelo Congresso Nacional em 2021, busca facilitar a organização das cerimônias e a participação de autoridades brasileiras e estrangeiras. A Emenda Constitucional 111/21 estabeleceu o dia 5 de janeiro para a posse presidencial e o dia 6 de janeiro para a dos governadores. Deputados federais e senadores continuam a tomar posse em 1º de fevereiro. Veja a galeria dos presidentes da República A emenda resultou de uma proposta de reforma eleitoral ( PEC 125/11 ), apresentada em 2011 pelo então deputado Carlos Sampaio (SP). Segundo o consultor legislativo Roberto Carlos, o fato de 1º de janeiro ser feriado em diversos países dificultava a presença de autoridades na posse presidencial. “E é um dia em que se comemora a passagem do ano, então tem todo um simbolismo envolvido nisso, isso dificultava a vinda de chefes de Estado estrangeiros para a posse do presidente da República..."
+   "r": "Tomaz Silva/Agência Brasil Cerimônia de posse de Luiz Inácio Lula da Silva em 2023 A partir de 2027, o dia 1º de janeiro deixará de ser a data de posse do presidente da República e dos governadores. A mudança, aprovada pelo Congresso Nacional em 2021, busca facilitar a organização das cerimônias e a participação de autoridades brasileiras e estrangeiras. A Emenda Constitucional 111/21 estabeleceu o dia 5 de janeiro para a posse presidencial e o dia 6 de janeiro para a dos governadores. Deputados federais e senadores continuam a tomar posse em 1º de fevereiro. Veja a galeria dos presidentes da República A emenda resultou de uma proposta de reforma eleitoral ( PEC 125/11 ), apresentada em 2011 pelo então deputado Carlos Sampaio (SP). Segundo o consultor legislativo Roberto Carlos, o fato de 1º de janeiro ser feriado em diversos países dificultava a presença de autoridades na posse presidencial. “E é um dia em que se comemora a passagem do ano, então tem todo um simbolismo envolvido nisso, isso dificultava a vinda de chefes de Estado estrangeiros para a posse do presidente da República..."
   },
   {
    "t": "Kassab define nomes para o Ministério das Cidades com ex-prefeitos do interior de SP",
@@ -424,32 +501,11 @@
    "r": "O presidente Nacional do PSD, Gilberto Kassab, e o presidente reeleito Lula (PT). Montagem/g1/Reprodução/GloboNews/Marcelo Camargo/Agência Brasil O presidente nacional do PSD, Gilberto Kassab, anunciou nesta terça-feira (29) os primeiros nomes que vão compor a equipe do Ministério das Cidades, pasta que chefiará no novo mandato do presidente Lula (PT). Com posse prevista para o dia 6 de janeiro,..."
   },
   {
-   "t": "Disputa pelo Senado envolve manobra regimental que pode travar impeachment no STF",
-   "l": "https://www.gazetadopovo.com.br/republica/disputa-pelo-senado-envolve-manobra-regimental-que-pode-travar-impeachment-no-stf/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-29",
-   "r": "Grupo de Davi Alcolumbre estuda como vencer sem 41 votos. Racha entre Rogério Marinho e Tereza Cristina ameaça estratégia da oposição."
-  },
-  {
    "t": "Comissão de Constituição e Justiça aprova divulgação ampla dos direitos da Política Nacional de Cuidados",
    "l": "https://www.camara.leg.br/noticias/1332971-comissao-de-constituicao-e-justica-aprova-divulgacao-ampla-dos-direitos-da-politica-nacional-de-cuidados",
    "f": "Agência Câmara",
    "d": "2026-12-29",
    "r": "Kayo Magalhães / Câmara dos Deputados Diego Coronel: garantir que a informação chegue ao o cidadão é essencial para o cuidado digno A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 9 de dezembro, projeto que determina a realização de campanhas de conscientização e ações de disseminação sobre os direitos e benefícios previstos na Política Nacional de Cuidados . O texto inclui entre as diretrizes dessa política pública a promoção de ampla divulgação dos direitos garantidos por lei a cuidadores e pessoas que necessitam de cuidados especiais, com foco nos beneficiários diretos das medidas. Por recomendação do relator, deputado Diego Coronel (Republicanos-BA), foi aprovado o Projeto de Lei 1905/25, do deputado Carlos Sampaio (PSD-SP), com uma emenda da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. A mudança acolhida pelo relator apenas adequou a técnica legislativa da proposta, ajustando a numeração dos incisos. Visibilidade No parecer aprovado pela CCJ , Diego Coronel destacou a importância de dar..."
-  },
-  {
-   "t": "Gilmar Mendes relaciona crise humanitária em Cuba ao embargo dos Estados Unidos",
-   "l": "https://www.gazetadopovo.com.br/republica/gilmar-mendes-relaciona-crise-humanitaria-em-cuba-ao-embargo-dos-estados-unidos/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-29",
-   "r": "Ministro Gilmar Mendes afirma que embargo dos EUA agrava crise em Cuba e destaca falta de alimentos e energia na ilha. Veja os detalhes dos dados citados."
-  },
-  {
-   "t": "Comissão de Constituição e Justiça aprova garantia de pagamento a profissionais de saúde em parcerias com Organizações Sociais",
-   "l": "https://www.camara.leg.br/noticias/1332980-comissao-de-constituicao-e-justica-aprova-garantia-de-pagamento-a-profissionais-de-saude-em-parcerias-com-organizacoes-sociais",
-   "f": "Agência Câmara",
-   "d": "2026-12-29",
-   "r": "Kayo Magalhães / Câmara dos Deputados Lucas Redecker: proposta respeita a Constituição A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 9 de dezembro, projeto que estabelece mecanismos de fiscalização e repasse direto de remunerações a profissionais de saúde em parcerias celebradas entre a administração pública e Organizações Sociais (OSs). Por recomendação do relator , deputado Lucas Redecker (PSD-RS), a proposta foi aprovada na forma do substitutivo da Comissão de Administração e Serviço Público e com a emenda aditiva da Comissão de Saúde ao Projeto de Lei 570/25, da deputada Carla Dickson (PL-RN). O texto aprovado altera o Marco Regulatório das Organizações da Sociedade Civil , a Lei das OSCIPs e a Lei das Organizações Sociais . Entre as principais medidas, a proposta determina que: as entidades parceiras deverão apresentar a relação nominal dos profissionais envolvidos, comprovantes de registro nos conselhos de classe e recibos de pagamento de salários e honorários; caso fique demonstrado o atraso ou não pagamento dos..."
   },
   {
    "t": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
@@ -466,70 +522,140 @@
    "r": "O presidente da República, Luiz Inácio Lula da Silva, sancionou nesta segunda-feira (28) a Lei 15.604, de 2026, que reconhece o Movimento Cultural Roraimeira, como manifestação da cultura nacional. Surgido na década de 1980, o movimento artístico tem como objetivo valorizar a cultura e a identidade de Roraima. O PL 1.870/2024, da deputada Federal Duda Ramos (MDB/RR), que originou a nova lei, foi aprovado em 2 de dezembro pela Comissão de Educação e Cultura (CE) do Senado, com parecer favorável da senadora Roberta Acioly (Republicanos-RR). Identidade cultural O movimento teve início em Boa Vista, em 1984, por iniciativa dos músicos Zeca Preto, Eliakin Rufino e Neuber Uchôa. Segundo Roberta Acioly, o movimento reúne influências indígenas, nordestinas e da cultura de fronteira. Presente na música, na literatura e nas artes plásticas, mobiliza anualmente centenas de artistas e produtores culturais. Em seu parecer, a senadora destacou que “a força do movimento reflete-se na criação de uma iconografia e sonoridade próprias que projetam o Estado de Roraima para o restante do Brasil e para..."
   },
   {
-   "t": "Áudio: Senado vai debater proposta de porte de arma para mulheres sob medida protetiva",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-vai-debater-proposta-de-porte-de-arma-para-mulheres-sob-medida-protetiva",
-   "f": "Agência Senado",
-   "d": "2026-12-29",
-   "r": "A Comissão de Segurança Pública do Senado (CSP) fará em 2027 uma audiência pública para discutir o PL 3.272/2024, projeto que autoriza o porte de arma de fogo para mulheres sob medida protetiva da Lei Maria da Penha. A data ainda será confirmada. Ouça o áudio."
-  },
-  {
-   "t": "Relatório da PF diz que extradição de espião russo preso no Brasil foi ‘exfiltração’ de agente a serviço da Rússia",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/29/relatorio-da-pf-diz-que-extradicao-de-russo-preso-no-brasil-foi-exfiltracao-de-agente-a-servico-da-russia.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Um relatório da Polícia Federal concluiu que a extradição do russo Sergey Vladimirovich Cherkasov, realizada no domingo (27), seria, na verdade, um processo de exfiltração, ou seja, a retirada do Brasil de um espião a serviço do governo da Rússia. Cherkasov, que estava preso no Brasil desde abril de 2022, foi entregue às autoridades russas na manhã de domingo e deixou o país por volta das 12h do..."
-  },
-  {
-   "t": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
-   "f": "Agência Senado",
-   "d": "2026-12-29",
-   "r": "O Sistema Único de Saúde (SUS) deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. É o que determina a Lei 15.602, de 2026, publicada no Diário Oficial da União desta terça-feira (29). A nova lei, que já está em vigor, incluiu essa exigência no Estatuto da Pessoa com Deficiência. O cordão de girassóis é um símbolo usado para identificar pessoas com condições que não são facilmente percebidas, como transtorno do espectro autista (TEA), transtorno de déficit de atenção e hiperatividade (TDAH), ansiedade, depressão e epilepsia. O objetivo é facilitar a identificação dessas pessoas em espaços públicos e contribuir para que elas recebam atendimento adequado. A nova lei inclui o cordão entre os itens que devem ser oferecidos pelo SUS, ao lado de órteses, próteses, meios auxiliares de locomoção, medicamentos, insumos e fórmulas nutricionais. A distribuição deverá seguir as normas vigentes do Ministério da Saúde. O uso do cordão é opcional e sua ausência não prejudica o exercício dos direitos. Veto derrubado A lei..."
-  },
-  {
-   "t": "Lei garante fala da defesa no julgamento de habeas corpus",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
-   "f": "Agência Senado",
-   "d": "2026-12-29",
-   "r": "O direito à sustentação oral (fala da defesa aos juízes antes da decisão) no julgamento de habeas corpus agora é garantido na legislação. A regra está em lei publicada nesta terça-feira (29), no Diário Oficial da União. O habeas corpus é uma ação judicial destinada a proteger a liberdade de ir e vir. Segundo o Código de Processo Penal (CPP), esse instrumento pode ser usado quando uma pessoa sofre ou corre o risco de sofrer uma restrição ilegal à sua liberdade, como quando não há justa causa para a prisão ou quando alguém está preso além do prazo previsto em lei. Antes da alteração, alguns tribunais restringiam a palavra da defesa ou negavam a sustentação com base nos regimentos internos. Com a Lei 15.605, de 2026, quando o autor do pedido indicar na petição inicial a intenção de falar no julgamento, os tribunais serão obrigados a intimá-lo previamente e informar a data da sessão. O tempo de sustentação oral será o mesmo previsto no art. 937 do Código de Processo Civil: 15 minutos, com a possibilidade de fala por videoconferência. Além disso, a nova lei garante a sustentação oral no..."
-  },
-  {
-   "t": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil",
-   "f": "Agência Senado",
-   "d": "2026-12-29",
-   "r": "As jogadoras titulares e reservas da seleção brasileira feminina de futebol que participaram da Copa do Mundo de 1995 poderão receber um prêmio de R$ 500 mil cada. A medida está prevista em lei sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União desta terça-feira (29). De acordo com a Lei 15.606, de 2026, o Ministério do Esporte fará o pagamento em parcela única, desde que haja disponibilidade orçamentária e financeira. Se a atleta já tiver falecido, os sucessores legais poderão receber o valor correspondente à sua parte, mediante alvará judicial, sem necessidade de inventário ou arrolamento. Em maio, o Congresso aprovou um projeto que deu origem à Lei 15.421, de 2026, garantindo o prêmio às jogadoras das seleções brasileiras que disputaram as Copas de 1988 e 1991. Para incluir as atletas de 1995, a Comissão de Esporte apresentou outro projeto, o PL 2.653/2026, que resultou na nova norma. Um total de 20 jogadoras participaram da Copa do Mundo Feminina da Fifa de 1995, na Suécia. São elas: Meg, Valéria, Elane, Solange, Leda Maria, Fanta,..."
-  },
-  {
    "t": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
    "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro",
    "f": "Agência Brasil",
    "d": "2026-12-29",
    "r": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, o GDF informou que o objetivo é reforçar a segurança durante o Réveillon e o período de preparação para a posse presidencial. A decisão foi tomada após a identificação de uma mochila aparentemente abandonada no local, na última segunda-feira (28). A operação, coordenada pela Secretaria de Segurança Pública, reúne forças de segurança e órgãos de mobilidade, saúde e fiscalização. O esquema prevê monitoramento permanente pelo Centro Integrado de Operações de Brasília, com apoio do programa DF 360, que integra imagens de câmeras e permite acompanhar a movimentação de pessoas e veículos, além de orientar a atuação das equipes em campo. Notícias relacionadas: EBC esclarece atuação na cobertura da posse. Planalto afirma que segurança para a posse de Lula está garantida. Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula. Ainda de acordo com o comunicado, a área será cercada por gradis e tapumes, com controle de acesso..."
-  },
-  {
-   "t": "Prorrogada até 2027 isenção de taxa de navegação de carga no Norte e Nordeste",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
-   "f": "Agência Senado",
-   "d": "2026-12-29",
-   "r": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 8 de janeiro de 2027 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas com infraestrutura precária e que enfrentam desafios ambientais, como a Amazônia. Criado em 1958, o Adicional ao Frete para Renovação da Marinha Mercante é cobrado sobre o valor do frete no transporte de mercadorias por empresas de navegação que operam em portos brasileiros. Os recursos arrecadados vão para o Fundo da Marinha Mercante, destinado a financiar a expansão e modernização do setor. A Lei 15.599, de 2026, foi promulgada pelo presidente do Senado, Davi Alcolumbre, após o Congresso Nacional rejeitar o veto total do presidente da República, Luiz Inácio Lula da Silva, ao PL 1.765/2019. O projeto foi aprovado pelo Congresso no final de outubro de 2024 e foi vetado integralmente na época. O VET 27/2025 foi rejeitado pelos parlamentares em 17 de dezembro de 2026. A nova prorrogação da..."
-  },
-  {
-   "t": "Lula convida Luciana Santos, atual ministra da Ciência e Tecnologia, para assumir Ministério do Empreendedorismo",
-   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-convida-luciana-santos-atual-ministra-da-ciencia-e-tecnologia-para-assumir-ministerio-do-empreendedorismo.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "O presidente Luiz Inácio Lula da Silva (PT) convidou a atual ministra de Ciência e Tecnologia, Luciana Santos, para ocupar o Ministério do Empreendedorismo no seu quarto mandato, que se inicia em 5 de janeiro de 2027. Ela representa o PCdoB na base de apoio do governo no Congresso Nacional. A pasta do Empreendedorismo, que era do PSB, estava sendo reservada para um integrante do PCdoB ou do..."
-  },
-  {
-   "t": "Brasil diz na ONU que justificativa dos EUA para ataque a Cuba é 'ficção'",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/29/brasil-diz-na-onu-que-justificativa-dos-eua-para-ataque-a-cuba-e-ficcao.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Brasil diz na ONU que justificativa dos EUA para atacar Cuba parece 'ficção' O embaixador do Brasil na Organização das Nações Unidas (ONU), Sérgio Danese, afirmou nesta terça-feira (29) que a justificativa apresentada pelos Estados Unidos para o ataque militar contra Cuba parece ser, \"para dizer o mínimo, uma ficção\". A declaração foi feita durante uma reunião extraordinária do Conselho de..."
   }
  ],
  "mundo": [
+  {
+   "t": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+   "l": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+  },
+  {
+   "t": "Irã acusa Israel de assassinar cientista iraniano",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/ira-acusa-israel-de-assassinar-cientista-iraniano.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Um cientista iraniano que morreu na explosão de uma caminhonete em 20 de dezembro foi assassinado por Israel, afirmou nesta quarta-feira (30) a agência de notícias semioficial iraniana Tasnim. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A Tasnim identificou o cientista como Aliasghar Abhari. Duas pessoas morreram quando a caminhonete explodiu em Safadasht, a oeste da capital..."
+  },
+  {
+   "t": "Papa Leão XIV aceita renúncia de cardeal espanhol acusado de abuso sexual contra mulheres",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/renuncia-cardeal-espanhol-abuso-sexual.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "O cardeal Cristóbal López Romero, da Espanha, caminha após a morte do Papa Francisco, em Roma, Itália, em 22 de abril de 2025 Reuters/Claudia Greco O papa Leão XIV aceitou a renúncia do cardeal espanhol Cristóbal López Romero, acusado de violência sexual por pelo menos cinco mulheres, ao cargo de arcebispo de Rabat, capital do Marrocos, informou o Vaticano à agência de notícias Reuters nesta..."
+  },
+  {
+   "t": "'Trágico': morte de Diógenes, goleiro do Santos, repercute na imprensa mundial",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/morte-diogenes-repercute-imprensa-internacional.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Corpo do goleiro Diógenes é encontrado no mar de Búzios A morte do jogador de futebol Diógenes, goleiro do Santos, confirmada por autoridades do Rio de Janeiro nesta quarta-feira (30), repercutiu na imprensa internacional. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O site argentino Infobae também informou que encontraram o corpo de Diógenes sem vida \"após uma intensa busca das..."
+  },
+  {
+   "t": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
+   "f": "Agência Brasil",
+   "d": "2026-12-30",
+   "r": "O papa Leão XIV fez um apelo para que Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares do governo de Donald Trump ao país caribenho na última segunda-feira (28). A declaração do pontífice ocorreu ao final da audiência geral desta quarta-feira (30), no Vaticano. “Acompanho com profunda preocupação as notícias que chegam de Cuba. É mais urgente do que nunca que autoridades dos Estados Unidos e de Cuba iniciem um diálogo sincero e construtivo para evitar uma iniciativa que possa agravar ainda mais as difíceis condições de um povo já duramente provado por uma grave crise econômica.” Notícias relacionadas: Lula telefona para presidente de Cuba e presta solidariedade . Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Em sua fala, Leão XIV pediu ainda que o bem do povo cubano esteja no centro de todo tipo de consideração e oriente cada decisão a ser tomada. “É necessário superar toda forma de violência e favorecer um caminho de diálogo e de paz, no pleno respeito à dignidade..."
+  },
+  {
+   "t": "Kim Jong-un chama ataque dos EUA a Cuba de bárbaro, mas diz ter 'bons sentimentos' por Trump",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/kim-jong-un-chama-ataque-dos-eua-a-cuba-de-barbaro-mas-diz-ter-bons-sentimentos-por-trump.shtml",
+   "f": "Folha",
+   "d": "2026-12-30",
+   "r": "O ditador da Coreia do Norte , Kim Jong-un , chamou de bárbaro o ataque militar dos Estados Unidos a Cuba , mas disse manter \"bons sentimentos\" em relação ao presidente Donald Trump . As declarações foram feitas nesta terça-feira (29) e divulgadas pela mídia estatal nesta quarta (30). Leia mais (12/30/2026 - 09h10)"
+  },
+  {
+   "t": "Peritos da ONU e mais de 100 especialistas rejeitam argumento de Trump para atacar Cuba: 'Sem fundamento'",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-100-especialistas-em-direito-internacional-condenam-ataque-dos-eua-contra-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Especialistas e parlamentares americanos cobram de Trump explicações sobre o ataque a Cuba Dez especialistas independentes das Nações Unidas condenaram nesta quarta-feira (30) os ataques dos Estados Unidos contra Cuba, classificando-os como um ato de agressão e uma violação flagrante da Carta da ONU. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp ➡️ A declaração se soma a uma carta..."
+  },
+  {
+   "t": "Six dead during US East Coast storm as West Coast braces for own disruption",
+   "l": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather."
+  },
+  {
+   "t": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/video-tempestade-granizo-argentina.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Vídeo mostra 'rio de gelo' em rua na Argentina durante tempestade de granizo Uma tempestade de granizo transformou as ruas de Córdoba, na Argentina, em rios de gelo na noite de terça-feira (29). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Em pleno verão, pedras de gelo se acumularam pelas ruas da cidade, na região central do país, que ficaram brancas. Vídeos que viralizaram nas..."
+  },
+  {
+   "t": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+   "l": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
+  },
+  {
+   "t": "Corsican crime figure shot dead in French Riviera",
+   "l": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
+  },
+  {
+   "t": "Equador vai impor toque de recolher em janeiro",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/equador-vai-impor-toque-de-recolher-em-janeiro.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Daniel Noboa durante visita ao Brasil em 18 de agosto de 2025 REUTERS/Adriano Machado O Equador vai impor em janeiro um toque de recolher noturno em seis províncias litorâneas do país para intensificar as operações contra o crime organizado, informou na terça-feira (29) o ministro do Interior, John Reimberg. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Os toques de recolher e os..."
+  },
+  {
+   "t": "What reasons are US leaders giving for Cuba strikes?",
+   "l": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+  },
+  {
+   "t": "Resident investigated after eight killed in German building collapse",
+   "l": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
+  },
+  {
+   "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "l": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-30",
+   "r": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+  },
+  {
+   "t": "O conglomerado secreto que domina a economia de Cuba",
+   "l": "https://g1.globo.com/economia/noticia/2026/12/30/o-conglomerado-secreto-que-domina-a-economia-de-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Raúl Castro em 2016, durante seu mandato como presidente de Cuba Chesnot/Getty Images via BBC Os Estados Unidos lançaram, na madrugada de segunda-feira (28), um ataque contra o porto de Havana. O presidente americano, Donald Trump, disse ter destruído uma instalação militar e um estaleiro naval onde, segundo ele, Cuba construía e testava drones de ataque. O governo cubano negou que houvesse armas..."
+  },
+  {
+   "t": "Google afirma que hacker acessou códigos de dois modelos de IA",
+   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/30/google-hacker-modelos-ia-gemini.ghtml",
+   "f": "G1",
+   "d": "2026-12-30",
+   "r": "Foto de arquivo mostra a sede do Google na Califórnia, nos EUA Marcio Jose Sanchez/AP Um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29). Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente de testes hospedado na nuvem e atingiu os modelos Gemini 4 Hydrogen e..."
+  },
+  {
+   "t": "Brasil chama justificativa dos EUA para atacar Cuba de \"ficção\"",
+   "l": "https://www.dw.com/pt-br/brasil-chama-justificativa-dos-eua-para-atacar-cuba-de-ficção/live-80303215?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-30",
+   "r": "Embaixador Sérgio França Danese reforça condenação \"veemente\" de agressão militar \"em flagrante violação do Direito internacional\"."
+  },
   {
    "t": "Papa Leão 14 pede diálogo 'sincero e construtivo' entre EUA e Cuba após ataque",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-pede-dialogo-sincero-e-construtivo-entre-eua-e-cuba-apos-ataque.shtml",
@@ -559,46 +685,11 @@
    "r": "All five crew members are now dead - investigators are trying to determine the cause of the crash."
   },
   {
-   "t": "Papa Leão XIV pede diálogo entre EUA e Cuba: 'É mais urgente do que nunca'",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/papa-leao-xiv-eua-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Papa Leão XIV durante audiência geral semanal na Sala Paulo VI, no Vaticano, na quarta-feira, 30 de dezembro de 2026. Andrew Medichini / AP Photo/Andrew Medichini O papa Leão XIV pediu nesta quarta-feira (30) que os Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares americanos à ilha e defendeu o respeito à soberania nacional cubana. Essa é a primeira manifestação da Santa..."
-  },
-  {
-   "t": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/ao-lado-de-bukele-e-milei-trump-promete-cuba-livre-eliminar-comunismo-hemisferio-ocidental.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas O presidente dos Estados Unidos, Donald Trump, prometeu \"libertar\" Cuba e \"eliminar o comunismo\" do Hemisfério Ocidental a aliados latino-americanos do Escudo das Américas durante cúpula na noite de terça-feira (29). No encontro realizado em sua propriedade em Mar-a-Lago, na Flórida, Trump defendeu seu ataque a Cuba..."
-  },
-  {
-   "t": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/cubanos-relatam-ansiedade-e-medo-sobre-futuro-da-ilha-apos-ataque-dos-eua.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "BBC conversou com cubanos após ataque do EUA; alguns — como os que participaram de manifestação em praça de Havana contra ação militar de Washington na segunda-feira (foto) — continuam apoiando o governo; outros, torcem por fim do regime. Angelo Mastrascusa/Anadolu via Getty Images Duas horas após o ataque aéreo a um armazém no Porto de Havana, agentes de segurança do Estado bateram à porta de..."
-  },
-  {
-   "t": "Adoption rights campaigner Philomena Lee dies",
-   "l": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
-  },
-  {
    "t": "Trump diz que EUA estão negociando com lideranças cubanas",
    "l": "https://www.dw.com/pt-br/trump-diz-que-eua-estão-negociando-com-lideranças-cubanas/a-80319029?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-30",
    "r": "Marco Rubio está \"conversando com eles diariamente\", afirma presidente dos Estados Unidos. Entre os interlocutores estaria Raúl Guillermo Rodríguez Castro, neto de Raúl Castro."
-  },
-  {
-   "t": "Bombardeio russo deixa mais de 220 mineiros presos na Ucrânia antes da trégua de Ano Novo",
-   "l": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Equipes de resgate vasculham escombros após ataque aéreo russo em Kiev, na Ucrânia, em 30 de dezembro de 2026. Serviço de emergência estatal de Kiev via Reuters Uma série de ataques russos com mísseis e drones em várias partes da Ucrânia deixou 223 mineiros presos no subsolo nesta quarta-feira (30), poucas horas antes do início de um cessar-fogo de Ano Novo na guerra. Além disso, a investida..."
   },
   {
    "t": "Explosão derruba prédio residencial e deixa ao menos oito mortos na Alemanha",
@@ -608,81 +699,11 @@
    "r": "Uma explosão derrubou um prédio residencial na cidade de Leverkusen, no oeste da Alemanha , na segunda-feira (28), deixando ao menos oito mortos. As autoridades investigam a suspeita de que a explosão tenha sido provocada deliberadamente por um morador do edifício. Leia mais (12/30/2026 - 05h47)"
   },
   {
-   "t": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "l": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption."
-  },
-  {
-   "t": "EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/eua-violaram-direito-internacional-ao-atacar-cuba-e-quais-podem-ser-as-consequencias-para-trump.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Trump afirmou que Cuba possuía armas que representavam \"uma ameaça direta\" aos Estados Unidos. Joe Raedle/Getty Images O Conselho de Segurança da ONU realiza nesta terça-feira (29/12) às 12h de Brasília (10h no horário de Nova York) uma reunião de emergência para discutir os ataques militares dos EUA contra Cuba ocorridos na segunda-feira (28). China e a Rússia — aliadas do governo cubano —..."
-  },
-  {
-   "t": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "l": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
-  },
-  {
-   "t": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "l": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated."
-  },
-  {
-   "t": "Explosão que derrubou prédio e matou 8 na Alemanha pode ter sido causada por morador",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/explosao-que-derrubou-prediona-alemanha-pode-ter-sido-causada-por-morador.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Equipes de emergência trabalham no local do desabamento de um prédio em Leverkusen , Alemanha. Thilo Schmuelgen /Reuters Uma explosão que provocou o desabamento de um prédio residencial de quatro andares em Leverkusen, no oeste da Alemanha, deixou pelo menos oito mortos e pode ter sido causada intencionalmente por um morador, segundo informações divulgadas nesta quarta-feira (30) por autoridades..."
-  },
-  {
-   "t": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-   "l": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland."
-  },
-  {
-   "t": "'The space mission that's kept me awake at night'",
-   "l": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027."
-  },
-  {
-   "t": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/mais-de-60-contas-recem-criadas-em-plataforma-apostaram-em-ataque-dos-eua-a-cuba-horas-antes-de-acao-militar-diz-empresa.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Cuba: imagens de satélite mostram danos causados após ataque dos EUA Um total de 61 contas recém-criadas na plataforma Polymarket fizeram apostas em um ataque dos EUA a Cuba poucas horas antes de Washington bombardear a região portuária de Havana, na noite de segunda-feira (28). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A informação faz parte de um relatório da empresa BetInt,..."
-  },
-  {
    "t": "Especialistas em direito internacional dizem que ataque dos EUA a Cuba foi ilegal",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/especialistas-em-direito-internacional-dizem-que-ataque-dos-eua-a-cuba-foi-ilegal.shtml",
    "f": "Folha",
    "d": "2026-12-30",
    "r": "Mais de cem especialistas em direito internacional radicados nos Estados Unidos divulgaram nesta terça-feira (29) uma carta aberta na qual afirmam que o ataque americano a Cuba , ordenado pelo presidente Donald Trump na segunda (28), violou o direito internacional. Leia mais (12/30/2026 - 02h30)"
-  },
-  {
-   "t": "Kim Jong-un critica ataque dos EUA contra Cuba, mas diz ter 'bons sentimentos' em relação a Trump",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/30/kim-jong-un-critica-ataque-dos-eua-contra-cuba-mas-diz-ter-bons-sentimentos-em-relacao-a-trump.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "O presidente dos EUA, Donald Trump, se reuniu com o líder norte-coreano Kim Jong-un em 30 de junho de 2019 Kevin Lamarque/Reuters O líder norte-coreano Kim Jong-un disse que o ataque militar dos EUA a Cuba foi uma \"violação agressiva\", mas também afirmou manter \"bons sentimentos\" em relação ao presidente dos EUA, Donald Trump , informou a mídia estatal nesta quarta-feira (30). ✅ Siga o canal de..."
-  },
-  {
-   "t": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
-   "l": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-30",
-   "r": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner."
   },
   {
    "t": "Trump faz encontro esvaziado com aliados do Escudo das Américas após ataque a Cuba",
@@ -718,13 +739,6 @@
    "f": "Agência Brasil",
    "d": "2026-12-30",
    "r": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha. Notícias relacionadas: Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Na ONU, potências globais questionam agressão dos EUA contra Cuba. O presidente também defendeu que os países da América Latina e o Caribe \"permaneçam como zona de paz e cooperação\". Durante a conversa, o presidente de Cuba citou a carta enviada por Lula à ONU para condenar os ataques e agradeceu o apoio do governo brasileiro. Entenda Na madrugada de segunda-feira (28), os Estados Unidos bombardearam Havana, capital do país. Os ataques começaram às 3h no horário de Cuba, 4h no horário de Brasília. Para justificar os ataques, o..."
-  },
-  {
-   "t": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/homens-armados-matam-ao-menos-34-pessoas-em-ataque-a-igreja-em-mocambique-diz-organizacao-catolica.shtml",
-   "f": "Folha",
-   "d": "2026-12-29",
-   "r": "Ao menos 34 pessoas foram mortas após homens armados invadirem uma igreja na província de Niassa, no norte de Moçambique , no último dia 20 de dezembro, afirmou em comunicado a organização católica \"Aid to the Church in Need\" (ACN, na sigla em inglês). Leia mais (12/29/2026 - 20h00)"
   },
   {
    "t": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
@@ -783,13 +797,6 @@
    "r": "Capitais como Atenas, Daca, Freetown e Santiago definem profissionais exclusivos para planejar ações contra o aumento das temperaturas. Calor extremo causa 500 mil mortes por ano, segundo a OMS."
   },
   {
-   "t": "Quando as mortes por calor ameaçam mais os jovens do que idosos",
-   "l": "https://www.dw.com/pt-br/quando-as-mortes-por-calor-ameaçam-mais-os-jovens-do-que-idosos/a-71037500?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-29",
-   "r": "Estudo que analisou dados no México revelou que 75% das mortes relacionadas ao calor em duas décadas envolveram pessoas com menos de 35 anos, que estavam mais expostas a ambientes externos do que os idosos."
-  },
-  {
    "t": "Conselho de Segurança da ONU se reúne para discutir ataque a Cuba",
    "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
    "f": "Agência Brasil",
@@ -802,23 +809,9 @@
    "f": "Agência Brasil",
    "d": "2026-12-29",
    "r": "A Assembleia Internacional dos Povos (AIP) condenou “veementemente” os ataques dos Estados Unidos contra instalações militares e um estaleiro naval localizados na capital cubana, na madrugada da última segunda-feira (28) . Em nota, a entidade avaliou que Cuba “não ameaça ninguém” e que os Estados Unidos “têm sitiado a ilha, patrocinado sabotagens contra ela e anunciado abertamente sua intenção de derrubar seu governo”. Notícias relacionadas: Em carta conjunta, Brasil, Canadá e México defendem soberania cubana. Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba. Militante do MST conta como está Havana após ataque dos EUA. “O bombardeio viola a Carta das Nações Unidas e o direito de Cuba à autodeterminação. Seu objetivo é punir um povo que tem insistido em decidir seu próprio futuro a noventa milhas do Estado mais fortemente armado do mundo, e alertar outros países a não seguirem esse exemplo”, ressaltou o documento. >> Siga o canal da Agência Brasil no WhatsApp Para a AIP, o ataque militar a Cuba representa uma ameaça a todos os povos. “O mesmo governo que..."
-  },
-  {
-   "t": "Em carta conjunta, Brasil, Canadá e México defendem soberania cubana",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/em-carta-conjunta-brasil-canada-e-mexico-defendem-soberania-cubana",
-   "f": "Agência Brasil",
-   "d": "2026-12-29",
-   "r": "Em declaração conjunta, os governos do Brasil, do Canadá e do México expressaram “profunda preocupação” com a situação em Cuba após ataques dos Estados Unidos a instalações militares e a um estaleiro naval em Havana na madrugada dessa segunda-feira (28). No comunicado, os ministérios das Relações Exteriores dos três países reafirmaram a importância de que todos os Estados cumpram as obrigações previstas na Carta das Nações Unidas, inclusive a de se absterem da ameaça ou do uso da força contra a integridade territorial de qualquer nação. Notícias relacionadas: Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba. Militante do MST conta como está Havana após ataque dos EUA. Cubanos fazem ato em Havana contra ataques dos Estados Unidos. “Nesse espírito, ressaltamos a importância do pleno respeito à soberania, à integridade territorial e à autodeterminação de Cuba”, citou o documento. Na carta, Brasil, Canadá e México fizeram um apelo à moderação, à redução das tensões e à abstenção de novas ações militares no país caribenho , de modo a favorecer e dar espaço para a..."
   }
  ],
  "europa": [
-  {
-   "t": "Fundada por portugueses em 1576, esta capital africana fala a nossa língua, dispensa visto de turista para brasileiros e tenta entrar no mapa do turismo",
-   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnpQRHcydUpXZlVQU2RVNXJWVGlESlhoZ2E4ODdZSGZTSDczSDA5ejc1Tkt0OTgxb0Z2eDJkS2Zvc01LLWtDX09PRm0yUF9qam5TYnZNcmRvb2pIcTRHc0ZrVFVHcE1NRjBBa1JVSmZkWjlMZzNENTE3TlUtZ1pGVmpOcHVDQzFPbFNPZHBqYXlpTEdCTDl5aEtubDR1M1RKM3Myb3ZuSQ?oc=5",
-   "f": "Correio Braziliense",
-   "d": "2026-12-29",
-   "r": ""
-  },
   {
    "t": "Brasileiros aguardam a volta do visto de procura de trabalho em Portugal",
    "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jU2NVdzJ2aWtYOWFiZjdCNTZiRm85SE9ocjhlXzA3VXZXVlBON0dSUHVWZlh6M2dOWjlWUTE3UXJybFBrd2huUWFDQjdSMS1OYXFFOXFjcmhlQ1hfVFFRc2NiTHNtSXp1bzc4Vk9jdEdpek1yY3JRM3ZXaE0?oc=5",
@@ -831,13 +824,6 @@
    "l": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMHBGcExSODl1MW5LbzRZQlY5SUxMQ2xtU0xaODFWei1qcXY1NXpobVF5LXcxVm81OThUQU9ac2pkMUZ4c3Z0RDJGVjJlcFRVMmZyVHF0b2pidUVHVHNYWG1LT2NyMVJFSzNucWRKR2pIY282cW1GdDN3cE1IOWEtaUhPbmVLZE1yc2RtNUhCVE1CNWVmX19VbTFjQ2VCUllnTDRvOU51c3BpSkk4WG9xbDZScXo1THQtamNEWVRzY0pILW5Mc3pVaUUtdmpQZnB4M1Y0NmpLVkxWcFI2STRoMFlWdw?oc=5",
    "f": "LUSA",
    "d": "2026-12-29",
-   "r": ""
-  },
-  {
-   "t": "Portugal perde até 30 mil imigrantes do subcontinente indiano para vizinhos europeus",
-   "l": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPemlpeTNVbU10U0xUbkY5Y080VDlxbjVFSHJPaFpXeEpCNVhXOG40Vl9sYTVLcFJxb25vXzE3Z1pYdDg1M20yTFAxNzRkTUp4Ylp5aXRsclJuR1NyUmtib210Yk1GMXFYWUtVWW9FYXpkV29ELUVNakJhMEVrV3pTNTBiYlEwbVBFd3pmUkdhTE5Gc1ZKUi11QmZ2bDJhRU12bklnXzA3cXlkX1lOOXdWbkJZSmp6bVl3VkIxaWxBWFpJRVhhNFk3bHB0czVMV0M1LVVxYnVMTUo?oc=5",
-   "f": "Público",
-   "d": "2026-12-27",
    "r": ""
   },
   {
@@ -866,6 +852,20 @@
    "l": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdmo1VmY3bzZqX2xCMUtub3l3clhaQnAtY0c1WGI0N1NIdThnVWFqd241QWZXcWdvV0c1NFJUcjNjT3FxSVNzalNJX1k1NkhDaEtxVkJCbkRnM1dJNXRySUtDcko3WS1HN0NPa1JuUW1GSmdmdUM0NGJJNm01T0c3V29qNEJ5UDJUY1ZhdU1aZFBxbWlhMjVpdmlQR0VsLVBhbjFwandkbzJ6YVVFbTFMc0t4OEx3WWZ6c01JR3Iwb3lQQVNzT2JkU3VvQUM3RXo2U0VacTBPUTF1SU5kN3RBc3cwQV95dVXSAfYBQVVfeXFMUFd0RWxrd1gwN3FLd3lBelhHbUtsTWFRUHNxTXpyOEdvdEhFRzhXLXctaEJvWExQZ204Z05PdHNrd3ByM3Nha0NUTDFJaG56cGpqR1poQkZydmpMeVc1QTU1UGMtcEF0b1hJM2RqNzlBaThSZjFwTlpzdS10anVjYXBlV2xDa1dmbnhRWG5Xd0Z5c0VnaDJ5c1BLdUhBMklXbjMteklVV2lZTFFESGs1Mm9SSmg3RnlOWFI0dFBrbXBNb0J5dFpNNmE3VnJMV0ZGc3dvX2NBVzZfblFyaE5mWFVrWkJVVkkzbGRXbG4td0U5N194c1pR?oc=5",
    "f": "O GLOBO",
    "d": "2026-12-24",
+   "r": ""
+  },
+  {
+   "t": "Jovem brasileiro deportado de Portugal recebe visto e poderá voltar para casa",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObGxxYko3RWIxVHdmT1JpdGlJQmswMndlby1vRDY2dEJLWkVoSGRUdjdlMzF4MDQ5MVNOUG4yMWVfTjJ2UUJuR3Bib1NoUmdOSnZDM0NOa3BSbzB3SUc5UndwYl8zbzJZalp5bzBzdmVZOWRmd0hja1VtZnFHVnR3eVQtR1lvZ1FIV2pweEt6dkFBakMySjR5VzdENmxHNGpPUE4zeWNDWlpoUFk5eDlfcldiMFdnZnVpa09lOHpOTVYzYmNmUEZIa2pzV24?oc=5",
+   "f": "Público",
+   "d": "2026-12-23",
+   "r": ""
+  },
+  {
+   "t": "Não é Argentina, nem Portugal: o país que virou destino de brasileiros porque o real vale mais lá e a entrada dispensa visto",
+   "l": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWlhFaW9GdmhoVmdEWlRmQlVBZVZXa3haM0F2ZkRKcVZ1NS0zSE9raXprZThyam9LMm1zVDN5bG8weXplYURGLWdSZWt5Y0E5Vks1QmUxVlNzUGUxSlNOZTZ0Z3ZraFg5Tnk3TmJhaUk3TFFtamgtb2oyY0dBcmRPNDNuUzI1VTFkd2N3NnRCOXdJMm5KX1BDamtubDNadHZrNkY0MjBOOV9xTzdqXzQzZHI5T29WaG9jTk44WHg2ZFBZSnVYVDNMT3hTME1lM0NmSmJBMURQRm5NYlpfbGt0eU5qSnE1THFPM3A2MnFB?oc=5",
+   "f": "Portal 6",
+   "d": "2026-12-23",
    "r": ""
   }
  ],
