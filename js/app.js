@@ -3,10 +3,12 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import * as cofre from './cofre.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
+import { semGente } from './palavras.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira, filoDorme, cenario, sono, envelope } from './arte.js';
-const VERSAO = '1.6.0';
+const VERSAO = '1.6.1';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ler = t => esc(semGente(t)); // para tudo o que vem de jornal ou da IA
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
 const fora = (u, t, cls = 'link') => `<a class="${cls}" href="${http(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`;
 
@@ -34,6 +36,7 @@ app.addEventListener('click', clicar(() => acoes));
 folha.addEventListener('click', ev => ev.target === folha ? fechar() : clicar(() => acoesF)(ev));
 function abrir(html, a = {}) { acoesF = { fechar, ...a }; folha.innerHTML = `<div class="fl" role="dialog" aria-modal="true">${html}<button class="btn claro" data-a="fechar">Fechar</button></div>`; app.inert = true; caber(folha); const h = folha.querySelector('h2'); h?.setAttribute('tabindex', '-1'); h?.focus(); }
 function fechar() { if (saindo) return; folha.innerHTML = ''; app.inert = false; desenhar(false); }
+document.addEventListener('gesturestart', ev => ev.preventDefault()); // pinça no iPhone: aplicativo não dá zoom
 addEventListener('keydown', e => { if (e.key === 'Escape' && folha.innerHTML) fechar(); });
 
 // ---------- entrada ----------
@@ -97,7 +100,7 @@ async function preparar(s, denovo) {
 const dataLonga = k => { const t = dataDe(k).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }).replace('-feira', ''); return t[0].toUpperCase() + t.slice(1); };
 const quando = () => vendo ? `Cartinhas de ${dataLonga(vendo).split(', ')[1]}` : banco && hoje() !== dia() ? `Cartinhas de ${dataLonga(hoje()).split(', ')[1]}` : dataLonga(dia());
 
-const cru = s => (banco?.[s] || []).slice(0, 12).map(x => `<a class="cru" href="${http(x.l)}" target="_blank" rel="noopener noreferrer"><b>${esc(x.t)}</b><span>${esc(x.f)}</span></a>`).join('');
+const cru = s => (banco?.[s] || []).slice(0, 12).map(x => `<a class="cru" href="${http(x.l)}" target="_blank" rel="noopener noreferrer"><b>${ler(x.t)}</b><span>${esc(x.f)}</span></a>`).join('');
 const FALTA = {
   vazia: '<h2>Falta a chave da Filó</h2><p>Ela usa uma chave grátis do Google para explicar as notícias para você.</p><button class="btn" data-a="ajustes">Colocar a chave</button><button class="link" data-a="guia">Como crio a minha?</button>',
   trancada: '<h2>A Filó precisa da senha</h2><p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho. Se você trocou a senha, use a nova.</p><button class="btn" data-a="ajustes">Confirmar a senha</button>',
@@ -115,7 +118,7 @@ function miolo(s) {
   if (!ia.temChave()) return { h: FALTA[cofre.situacao()] || FALTA.vazia, depois: `<h2>Manchetes de hoje</h2>${cru(s)}` };
   return { h: `<p>${esc(erros[s] || 'As cartinhas ainda não estão prontas.')}</p><button class="btn" data-a="tentar:${s}">Tentar de novo</button>`, depois: `<h2>Manchetes de hoje</h2>${cru(s)}` };
 }
-const palavrinha = (p, s, t = 'Palavrinha') => p && s ? `<div class="palavra"><h3>${t}: ${esc(p)}</h3><p>${esc(s)}</p></div>` : '';
+const palavrinha = (p, s, t = 'Palavrinha') => p && s ? `<div class="palavra"><h3>${t}: ${ler(p)}</h3><p>${ler(s)}</p></div>` : '';
 const rodapeIA = `<p class="mini">Resumos escritos por IA, que às vezes erra. Na dúvida, abra a original.</p>`;
 const antigas = () => Object.keys(E().ed).filter(k => k !== hoje()).length || vendo ? `<button class="btn claro" data-a="dias">Cartinhas de outros dias</button>` : '';
 
@@ -149,10 +152,10 @@ function tec(novo) {
   const c = fazendo.tec ? null : cartas('tec'), n = c?.length || 0, l = c ? c.filter((_, i) => lida('tec', i)).length : 0;
   const falta = n - l, prox = c ? c.findIndex((_, i) => !lida('tec', i)) : -1, m = c ? null : miolo('tec'), s = k => k === 1 ? '' : 's';
   const fim = i => lida('tec', i) ? VISTO : SETA;
-  const item = (x, i) => `<button class="item" data-a="ler:${i}"><span class="quadro" style="--c:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></span>${fim(i)}</button>`;
+  const item = (x, i) => `<button class="item" data-a="ler:${i}"><span class="quadro" style="--c:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${ler(x.titulo)}</h3><p>${ler(x.resumo)}</p></span>${fim(i)}</button>`;
   const dentro = c ? `<h1 class="conta"><b>${falta || n}</b> cartinha${s(falta || n)} ${falta ? 'para ler' : `lida${s(n)}`}</h1>
     <div class="fila" role="img" aria-label="${l} de ${n} lidas">${c.map((_, i) => envelope(lida('tec', i))).join('')}</div>
-    ${falta ? `<div><p class="det">${l ? 'A próxima é' : 'A primeira é'}</p><h2>${esc(c[prox].titulo)}</h2></div><button class="btn" data-a="ler:${prox}">Abrir a cartinha</button>` : `<p>${vendo ? 'Você leu tudo deste dia.' : 'Você leu tudo. Amanhã tem mais.'}</p>`}` : `<div class="centro"${m.voa ? ' role="status"' : ''}>${m.h}</div>`;
+    ${falta ? `<div><p class="det">${l ? 'A próxima é' : 'A primeira é'}</p><h2>${ler(c[prox].titulo)}</h2></div><button class="btn" data-a="ler:${prox}">Abrir a cartinha</button>` : `<p>${vendo ? 'Você leu tudo deste dia.' : 'Você leu tudo. Amanhã tem mais.'}</p>`}` : `<div class="centro"${m.voa ? ' role="status"' : ''}>${m.h}</div>`;
   tela(`<button class="data" data-a="luz">${textoData()}</button>`, palco(casa(), dentro),
     proteger() + (c ? `<h2>Todas as cartinhas</h2>${c.map(item).join('')}${palavrinha(c.find(x => x.palavra)?.palavra, c.find(x => x.palavra)?.sig, 'Palavrinha do dia')}${rodapeIA}` : m.depois) + antigas(), novo);
 }
@@ -161,19 +164,19 @@ function noticia(novo) {
   const i = lendo, x = cartas('tec')?.[i]; if (!x) { lendo = null; return tec(true); }
   pintar(`<div class="tela"><main class="rola"><header class="topo"><button class="redondo" data-a="voltar" aria-label="Voltar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M14 4l-7 7 7 7"/></svg></button><span class="pilula">1 minutinho</span><span class="redondo vazio"></span></header>
   <div class="capa" style="--c:${cor(x.des)}"><i></i>${desenho(x.des)}</div>
-  <article class="corpo leitura"><h1>${esc(x.titulo)}</h1><section class="cartao"><h2>O que aconteceu</h2><p>${esc(x.aconteceu)}</p></section>
-  <div class="comose"><div>${filo}</div><section><h2>É como se fosse</h2><p>${esc(x.comose)}</p></section></div>
-  <section class="cartao"><h2>Por que isso importa</h2><p>${esc(x.importa)}</p></section>${palavrinha(x.palavra, x.sig)}
+  <article class="corpo leitura"><h1>${ler(x.titulo)}</h1><section class="cartao"><h2>O que aconteceu</h2><p>${ler(x.aconteceu)}</p></section>
+  <div class="comose"><div>${filo}</div><section><h2>É como se fosse</h2><p>${ler(x.comose)}</p></section></div>
+  <section class="cartao"><h2>Por que isso importa</h2><p>${ler(x.importa)}</p></section>${palavrinha(x.palavra, x.sig)}
   <button class="btn preto" data-a="entendi">${lida('tec', i) ? 'Cartinha lida' : 'Entendi!'}</button>
   ${x.fs.map(f => fora(f.l, `Ler a original: ${esc(f.f)}`)).join('')}${rodapeIA}</article></main></div>`, ACOES, novo);
 }
 const PASSO = { aprovou: 'ok', agora: 'ja', depois: '' };
 function politica(novo) {
   const c = fazendo[pol] ? null : cartas(pol);
-  const carta = (x, i) => `<div><h2>${esc(x.titulo)}</h2><p class="fato">${esc(x.fato)}</p></div>
-  ${x.apoia || x.critica ? `<div class="lados"><div class="la"><h3>Quem apoia diz</h3><p>${esc(x.apoia || 'As notícias de hoje não contaram.')}</p></div><div class="lc"><h3>Quem critica diz</h3><p>${esc(x.critica || 'As notícias de hoje não contaram.')}</p></div></div>` : ''}
+  const carta = (x, i) => `<div><h2>${ler(x.titulo)}</h2><p class="fato">${ler(x.fato)}</p></div>
+  ${x.apoia || x.critica ? `<div class="lados"><div class="la"><h3>Quem apoia diz</h3><p>${ler(x.apoia || 'As notícias de hoje não contaram.')}</p></div><div class="lc"><h3>Quem critica diz</h3><p>${ler(x.critica || 'As notícias de hoje não contaram.')}</p></div></div>` : ''}
   ${x.lei ? `<div><h3>O caminho até virar lei</h3><div class="passos">${['Câmara', 'Senado', 'Presidência'].map((n, k) => `<div>${n}<i class="${PASSO[x.lei[k]]}">${x.lei[k] === 'aprovou' ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg>' : k + 1}</i><span>${esc(x.lei[k])}</span></div>`).join('')}</div></div>` : ''}
-  <div class="muda"><h3>O que muda para você</h3><p>${esc(x.muda)}</p></div>${x.palavra && x.sig ? `<p class="dic"><b>${esc(x.palavra)}:</b> ${esc(x.sig)}</p>` : ''}
+  <div class="muda"><h3>O que muda para você</h3><p>${ler(x.muda)}</p></div>${x.palavra && x.sig ? `<p class="dic"><b>${ler(x.palavra)}:</b> ${ler(x.sig)}</p>` : ''}
   <button class="btn rosa" data-a="fontes:${i}">${x.fs.length > 1 ? `Ver as ${x.fs.length} fontes` : 'Ver a fonte'}</button>`;
   const cena = `<div class="cena capitolio">${predio}<div class="mascote">${filo}</div></div>`;
   tela('<h1>Política</h1>', `<div class="faixa">${par('pol', pol, [['brasil', 'Brasil'], ['mundo', 'Mundo']])}</div>${c ? palco(cena, `<p class="det">${vendo || hoje() !== dia() ? `${quando()}, assunto` : 'Assunto'} 1 de ${c.length}</p>${carta(c[0], 0)}`, 'alto') : ''}`,
@@ -221,7 +224,7 @@ function dias() {
 }
 function fontes(i) {
   const x = cartas(pol)[i];
-  abrir(`<h2>De onde veio</h2><p>${x.fs.length > 1 ? 'Estes jornais falaram do assunto. Vale comparar.' : 'Só um jornal da nossa lista falou deste assunto hoje.'}</p>${x.fs.map(f => `<a class="cru" href="${http(f.l)}" target="_blank" rel="noopener noreferrer"><b>${esc(f.t)}</b><span>${esc(f.f)}</span></a>`).join('')}`);
+  abrir(`<h2>De onde veio</h2><p>${x.fs.length > 1 ? 'Estes jornais falaram do assunto. Vale comparar.' : 'Só um jornal da nossa lista falou deste assunto hoje.'}</p>${x.fs.map(f => `<a class="cru" href="${http(f.l)}" target="_blank" rel="noopener noreferrer"><b>${ler(f.t)}</b><span>${esc(f.f)}</span></a>`).join('')}`);
 }
 function ajustes() {
   const c = nuvem.conta(); if (!c) return entrada();

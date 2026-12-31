@@ -2,9 +2,10 @@
 @font-face{font-family:Onest;src:url(../fonts/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
 /* Régua do app. Letras: 40 número, 20 título, 16 texto, 14 detalhe. Pesos: 500, 700 e 800. Espaços: 4, 8, 16, 24 e 32. Margem dos lados: 16. */
 :root{color-scheme:light;--ink:#1F2340;--mut:#5F637E;--fundo:#FFF1E8;--papel:#FFFDFB;--vidro:#FFFFFFB8;--coral:#FF7A70;--sol:#FFE7A3;--ceu:#D3E4FF;--menta:#CDEFDD;--lilas:#E8DEFF;--rosa:#FFDCD6;--num:40px;--tit:20px;--tex:16px;--det:14px}
-*{box-sizing:border-box;min-width:0}html,body{height:100%}body{margin:0;background:var(--fundo);color:var(--ink);font:500 var(--tex)/1.5 Onest,system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow:hidden}
+/* Aplicativo não dá zoom: só rolar e tocar. */
+*{box-sizing:border-box;min-width:0;touch-action:pan-x pan-y}html,body{height:100%}body{margin:0;background:var(--fundo);color:var(--ink);font:500 var(--tex)/1.5 Onest,system-ui,sans-serif;-webkit-text-size-adjust:100%;overflow:hidden}
 h1,h2,h3,p,ul,fieldset{margin:0}h1,h2,h3{white-space:nowrap;overflow:hidden;outline:0;text-overflow:ellipsis;font-weight:700;letter-spacing:-.02em}h1,h2{font-size:var(--tit);line-height:28px}h3{font-size:var(--tex);line-height:24px}b{font-weight:700}
-button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;-webkit-tap-highlight-color:#0000}button:focus-visible,a:focus-visible,label:focus-within span{outline:3px solid #5B8DF0;outline-offset:2px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left;-webkit-tap-highlight-color:#0000;-webkit-user-select:none;user-select:none}button:focus-visible,a:focus-visible,label:focus-within span{outline:3px solid #5B8DF0;outline-offset:2px}
 a{color:var(--ink)}svg{display:block}i{font-style:normal}
 .det,.mini{font-size:var(--det);line-height:20px;color:var(--mut)}
 #app{height:100dvh}
