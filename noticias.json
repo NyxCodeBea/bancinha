@@ -1,6 +1,20 @@
 {
- "em": "2026-12-31T13:30:24+00:00",
+ "em": "2026-12-31T16:20:03+00:00",
  "tec": [
+  {
+   "t": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "l": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "f": "MIT News",
+   "d": "2026-12-31",
+   "r": "For decades, building fusion power plants required building stadium-sized structures. But the creation of better superconducting magnets, which confine the reactor’s plasma fuel, dramatically shrink the cost and size of fusion reactor designs. Although no one has built a complete fusion power plant yet, tests have shown the superconducting magnets..."
+  },
+  {
+   "t": "Here’s to a Year of Innovating Interestingly",
+   "l": "https://spectrum.ieee.org/weird-times-in-tech",
+   "f": "IEEE Spectrum",
+   "d": "2026-12-31",
+   "r": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At last night’s show, generational rifts were a rich..."
+  },
   {
    "t": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
    "l": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
@@ -205,13 +219,6 @@
    "r": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open source operating system. When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git repo and started reading through old commit messages. There, from November 1998, was his own..."
   },
   {
-   "t": "Who Gets the Moon’s Radio Spectrum?",
-   "l": "https://spectrum.ieee.org/moon-radio-spectrum",
-   "f": "IEEE Spectrum",
-   "d": "2026-12-29",
-   "r": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio..."
-  },
-  {
    "t": "60 of our biggest announcements in 2026",
    "l": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
    "f": "Google",
@@ -231,18 +238,102 @@
    "f": "Google",
    "d": "2026-12-28",
    "r": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
-  },
-  {
-   "t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-   "l": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-   "f": "GitHub",
-   "d": "2026-12-28",
-   "r": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved..."
   }
  ],
  "brasil": [
   {
-   "t": "Lewandowski será convidado para presidir comissão sobre Reforma do Judiciário",
+   "t": "Fonteles justifica renúncia no Piauí dizendo atender a chamado de Lula em ministério e pede confiança",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "O futuro ministro da Educação do governo Lula ( PT ), Rafael Fonteles (PT), justificou, nesta quinta-feira (31), sua decisão de trocar o Governo do Piauí, para o qual foi reeleito em outubro, pelo comando da pasta. Leia mais (12/31/2026 - 13h07)"
+  },
+  {
+   "t": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o do PT, mas a distribuição desigual de espaços entre as siglas do grupo e em relação ao tamanho dos petistas no Congresso Nacional já é motivo de reclamações nos bastidores e ameaças de rebelião na votação de matérias mais..."
+  },
+  {
+   "t": "Moraes libera três irmãos de Michelle para passar o Réveillon com Bolsonaro",
+   "l": "https://www.gazetadopovo.com.br/republica/moraes-libera-tres-irmaos-de-michelle-para-passar-o-reveillon-com-bolsonaro/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "Defesa de Bolsonaro alegou que os irmãos de Michelle não têm veículo próprio e que a oferta reduzida de transporte na madrugada representar"
+  },
+  {
+   "t": "Motta e Alcolumbre abusam do poder para se reeleger",
+   "l": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/motta-e-alcolumbre-abusam-do-poder-para-se-reeleger.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Os presidentes da Câmara e do Senado são dois entusiastas do fim da reeleição para chefes dos Executivos nas instâncias federal, estadual e municipal. Leia mais (12/31/2026 - 12h21)"
+  },
+  {
+   "t": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin , divulgou uma mensagem de fim de ano em que afirma que o Brasil precisa de um \"choque republicano\" e diz que a \"ética\" e o fortalecimento da colegialidade devem estar no centro da agenda da corte. Leia mais (12/31/2026 - 12h21)"
+  },
+  {
+   "t": "Lula prioriza indicados do Sudeste e terá ministro mais novo e ministra mais velha dos 4 governos",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Quando Benedita da Silva (PT-RJ) assumiu o Ministério da Assistência e Promoção Social, em janeiro de 2003, no primeiro governo do presidente Lula ( PT ), João Campos (PSB-PE) tinha nove anos. Leia mais (12/31/2026 - 12h00)"
+  },
+  {
+   "t": "Liderança da minoria na Câmara dos Deputados gera impasse no PL",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Um impasse no PL adiou a definição sobre a liderança da minoria na Câmara dos Deputados a partir do ano que vem. Leia mais (12/31/2026 - 12h00)"
+  },
+  {
+   "t": "STJ mantém preso torcedor do Bahia acusado de vazar operação policial",
+   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/stj-mantem-preso-torcedor-do-bahia-acusado-de-vazar-operacao-policial/",
+   "f": "Estadão",
+   "d": "2026-12-31",
+   "r": "O presidente do Superior Tribunal de Justiça (STJ) , ministro Luis Felipe Salomão , negou liberdade a um integrante de uma torcida organizada do Esporte Clube Bahia acusado de vazar informações sobre uma operação policial contra dirigentes da entidade. Segundo o Ministério Público da Bahia, o presidente, o vice-presidente e outros diretores da torcida organizada integrariam um grupo criminoso que..."
+  },
+  {
+   "t": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/esquerda-comemora-decisao-de-moraes-de-manter-pena-de-bolsonaro-nikolas-diz-que-insistira-na-anistia.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Lideranças do PT e do PSOL comemoraram nas redes sociais a decisão do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), de negar a redução da pena do ex-presidente Jair Bolsonaro ( PL ) com base na Lei da Dosimetria . Leia mais (12/31/2026 - 11h49)"
+  },
+  {
+   "t": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou, em uma mensagem de fim de ano, que a confiança da sociedade no Judiciário \"depende da conduta de seus integrantes\" e da \"integridade na administração de recursos públicos\". No texto, divulgado nesta quinta (31), no encerramento de 2026, o magistrado coloca a ética no centro da agenda do Judiciário e defende a..."
+  },
+  {
+   "t": "Governo Lula reduz desconto na gasolina e mantém desoneração até janeiro",
+   "l": "https://www.gazetadopovo.com.br/republica/governo-lula-reduz-desconto-na-gasolina-e-mantem-desoneracao-ate-janeiro/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "A redução do desconto na gasolina terá impacto fiscal de R$ 1,78 bilhão. Subsídios aos combustíveis já custaram cerca de R$ 75 bilhões."
+  },
+  {
+   "t": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
+   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Logo depois que foi divulgada a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de manter a pena de 27 anos e três meses de prisão do ex-presidente Jair Bolsonaro, os aliados de Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) avaliaram que as candidaturas dos dois nomes da oposição ganham força na disputa contra Davi Alcolumbre (União-AP) pela presidência do Senado...."
+  },
+  {
+   "t": "PF prepara operação nacional para reforçar segurança da posse de Lula",
+   "l": "https://www.gazetadopovo.com.br/republica/pf-prepara-operacao-nacional-para-reforcar-seguranca-da-posse-de-lula/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "Operação terá equipes antibombas, helicópteros e drones. Polícia Federal também reforçará o controle migratório em todo o país."
+  },
+  {
+   "t": "Lewandowski será convidado para presidir comissão sobre reforma do Judiciário",
    "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/lewandowski-sera-convidado-para-presidir-comissao-sobre-reforma-do-judiciario.ghtml",
    "f": "G1",
    "d": "2026-12-31",
@@ -284,13 +375,6 @@
    "r": "drazen_zigic/Freepik Contestado por empresários no Brasil, o chamado \"split payment\", em criação para viabilizar o recolhimento de tributos sobre o consumo em tempo real para o governo, estados e municípios nas operações entre empresas e reduzir a sonegação fiscal, já é realidade em outros países, embora com características diferentes. 🔎 A principal crítica é que, ao separar imediatamente a parte..."
   },
   {
-   "t": "Prefeito do Piauí diz que Fonteles dará 'um show' e que não há revolta com saída dele do governo",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeito-do-piaui-diz-que-fonteles-dara-um-show-e-que-nao-ha-revolta-com-saida-dele-do-governo.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Presidente da Associação Piauiense de Municípios, o prefeito de São Miguel do Tapuio, Pompilio Evaristo (PSD), afirma que a ida do governador do Piauí, Rafael Fonteles ( PT ), para o Ministério da Educação é motivo de orgulho no estado. Leia mais (12/31/2026 - 06h00)"
-  },
-  {
    "t": "Presença recorde de idosos nas urnas reforça importância de eleitorado com histórico de mobilizações",
    "l": "https://www.estadao.com.br/politica/presenca-recorde-de-idosos-nas-urnas-reforca-importancia-de-eleitorado-com-historico-de-mobilizacoes/",
    "f": "Estadão",
@@ -312,25 +396,11 @@
    "r": "Com todos os 41 nomes anunciados por Lula para o ministério de seu quarto mandato, é possível perceber que o presidente da República sabe a encrenca que o espera nos próximos quatro anos. A lista de nomes é mais “casca grossa” que nos mandatos anteriores, com escolhidos que farão parte de uma tropa de choque “anti-impeachment”, pintada para a guerra diante de um Parlamento difícil e de uma..."
   },
   {
-   "t": "Debate sobre a economia de Lula e Trabuco pode melhorar",
-   "l": "https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "A vitória de Lula nas eleições presidenciais foi recebida com frustração e contrariedade por amplos setores do mercado financeiro , que haviam apostado no triunfo de Flávio Bolsonaro. As reações de decepção logo passaram a soar trombetas de exigências intempestivas e irascíveis. Leia mais (12/31/2026 - 04h02)"
-  },
-  {
    "t": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
    "l": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
    "f": "Estadão",
    "d": "2026-12-31",
    "r": "A ex-ministra do Meio Ambiente Marina Silva (Rede) usou as redes sociais na noite desta quarta-feira, 30, para rebater a declaração de Lula de que ela estaria cansada para continuar ocupando o cargo. A declaração foi feita após o presidente a deixar de fora do governo e confirmar Jorge Viana para a liderança da pasta. “Toda vez que eu fui presidente, eu convidei a Marina. Acho que ela está..."
-  },
-  {
-   "t": "Marina rebate Lula após ficar fora do governo e nega estar cansada",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "A ex-ministra do Meio Ambiente Marina Silva (Rede) rebateu nesta quarta-feira (30) a declaração do presidente Luiz Inácio Lula da Silva (PT) de que ela estaria cansada de ocupar o cargo. A manifestação ocorreu após a confirmação de que a ambientalista ficará fora do primeiro escalão do quarto mandato do petista. Leia mais (12/31/2026 - 00h42)"
   },
   {
    "t": "Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade",
@@ -347,20 +417,6 @@
    "r": "O ministro Alexandre de Moraes manteve a pena de 27 anos de Jair Bolsonaro, rejeitando benefícios da Lei da Dosimetria por considerar seu papel de liderança."
   },
   {
-   "t": "Lula diz que Marina está “cansada” por “apanhar muito” no ministério; ex-ministra reage",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-diz-que-marina-esta-cansada-por-apanhar-muito-no-ministerio-ex-ministra-reage/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Lula anuncia Jorge Viana no Meio Ambiente, diz que Marina está \"cansada de ser ministra\" e ela reage: \"Não posso concordar\"."
-  },
-  {
-   "t": "Fundador do 'Prerrô', amigo de Lula será ministro da Justiça após oposição a Lava Jato e desconfiança do STF",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/fundador-do-prerro-amigo-de-lula-sera-ministro-da-justica-apos-oposicao-a-lava-jato-e-desconfianca-do-stf.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Num sábado de 2017, Marco Aurélio de Carvalho entrou em campo com um time de advogados para enfrentar o Politheama, equipe de pelada de Chico Buarque. Entre os jogadores, Roberto Podval, Antonio Carlos de Almeida Castro, o Kakay, e Lenio Streck. Leia mais (12/30/2026 - 23h32)"
-  },
-  {
    "t": "Marina rebate Lula após ficar fora do novo governo: 'Concordar que estou cansada seria concordar que cansei de viver'",
    "l": "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
    "f": "G1",
@@ -368,46 +424,11 @@
    "r": "Marina Silva rebate Lula após ficar fora de ministério A ex-ministra do Meio Ambiente Marina Silva rebateu, nesta quarta-feira (30), uma declaração do presidente Luiz Inácio Lula da Silva (PT) de que ela estaria cansada de ocupar o cargo. A manifestação ocorreu após Marina ficar de fora da equipe ministerial do quarto mandato do petista. Em uma publicação nas redes sociais, Marina afirmou que não..."
   },
   {
-   "t": "Bancada do Republicanos no Senado diz que se manterá na oposição, apesar de ministros",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/bancada-do-republicanos-no-senado-diz-que-se-mantera-na-oposicao-apesar-de-ministros.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Apesar da confirmação de que o Republicanos terá dois ministros no quarto mandato de Lula (PT), a bancada do partido no Senado diz que a relação com o governo continuará exatamente como hoje: de oposição. Leia mais (12/30/2026 - 23h00)"
-  },
-  {
-   "t": "Dosimetria: Moraes nega redução de pena de generais e ex-ministros de Bolsonaro",
-   "l": "https://www.gazetadopovo.com.br/republica/dosimetria-moraes-nega-reducao-de-pena-de-generais-e-ex-ministros-de-bolsonaro/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Moraes negou a redução de penas de Augusto Heleno, Almir Garnier, Paulo Sérgio Nogueira, Alexandre Ramagem e Anderson Torres."
-  },
-  {
-   "t": "Moraes nega redução de pena a Bolsonaro com base na Lei da Dosimetria",
-   "l": "https://www.gazetadopovo.com.br/republica/moraes-nega-reducao-de-pena-a-bolsonaro-com-base-na-lei-da-dosimetria/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Moraes manteve a pena de Bolsonaro, mas determinou recálculo para progressão de regime. Leia na Gazeta do Povo."
-  },
-  {
    "t": "Flávio pede votos para Marinho para Presidência do Senado após Moraes manter pena de Bolsonaro",
    "l": "https://www.estadao.com.br/politica/flavio-bolsonaro-pede-voto-aberto-marinho-senado-defende-impeachment-moraes-nprp/",
    "f": "Estadão",
    "d": "2026-12-31",
    "r": "Flávio Bolsonaro (PL-RJ) pediu nesta quarta-feira, 30, que os senadores votem de forma aberta em Rogério Marinho (PL-RN) para a Presidência do Senado Federal. Em publicações no X, ele também criticou o ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes , que negou a aplicação da Lei da Dosimetria à pena do ex-presidente Jair Bolsonaro (PL). Flávio se dirigiu a colegas que “ainda..."
-  },
-  {
-   "t": "Após vencer 'fogo amigo', Fonteles assume riscos ao trocar Piauí por MEC, dizem especialistas",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/apos-vencer-fogo-amigo-fonteles-assume-riscos-ao-trocar-piaui-por-mec-dizem-especialistas.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Após vencer a resistência de \"fogo amigo\" dentro do próprio partido e de setores da esquerda ligados à educação , o governador do Piauí, Rafael Fonteles ( PT ), vai assumir riscos políticos ao aceitar o cargo de ministro da Educação após reeleito no primeiro turno com expressiva votação, avaliam cientistas políticos ouvidos pela Folha . Leia mais (12/30/2026 - 22h12)"
-  },
-  {
-   "t": "Marina só teve certeza de que ficaria de fora do governo após anúncio e nega a aliados que esteja cansada",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-so-teve-certeza-de-que-ficaria-de-fora-do-governo-apos-anuncio-e-nega-a-aliados-que-esteja-cansada.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "A ex-ministra do Meio Ambiente Marina Silva (Rede) até imaginava que não integraria o primeiro escalão do Lula 4 ao não ser chamada para uma conversa com Lula, mas só teve a certeza disso após o anúncio oficial do governo e com a live do presidente. Leia mais (12/30/2026 - 22h10)"
   },
   {
    "t": "Lula diz que buscará posto para Marina Silva a nível internacional",
@@ -422,27 +443,6 @@
    "f": "Estadão",
    "d": "2026-12-31",
    "r": "O presidente Luiz Inácio Lula da Silva (PT) sancionou com vetos nesta semana a Lei 15.616/2026, que regulamenta o funcionamento de plataformas de streaming . Ela foi publicada em edição extra do Diário Oficial da União na terça-feira, 29, e entra em vigor um ano após a publicação. Pelas regras previstas na nova lei, plataformas que operam no Brasil terão de reservar pelo menos 10% de seus..."
-  },
-  {
-   "t": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-reduz-em-18percent-a-presenca-de-mulheres-no-novo-mandato.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Presidente da República, Luiz Inácio Lula da Silva Ricardo Stuckert / PR O novo governo do presidente Luiz Inácio Lula da Silva (PT) terá menos mulheres no comando de ministérios do que em 2023, quando começou o terceiro mandato do petista. Lula iniciou o terceiro mandato com 37 ministérios, dos quais 11 eram comandados por mulheres. Após o anúncio desta quarta-feira (30), o governo passará a..."
-  },
-  {
-   "t": "Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "O presidente Luiz Inácio Lula da Silva (PT) voltou a falar nesta quarta-feira (30) sobre a criação de uma autoridade climática para enfrentar os desafios relacionados ao aquecimento global e aos eventos extremos que têm afetado o Brasil e diz querer que a ex-ministra do Meio Ambiente, Marina Silva, represente o Brasil internacionalmente nas questões ambientais. Lula finalizou nesta quarta-feira..."
-  },
-  {
-   "t": "Qual o tamanho do Brasil na crise cubana?",
-   "l": "https://www.estadao.com.br/politica/william-waack/qual-o-tamanho-do-brasil-na-crise-cubana/",
-   "f": "Estadão",
-   "d": "2026-12-30",
-   "r": "A frase que resume o momento geopolítico para o Brasil é a seguinte: “se você não está na mesa do jantar, você é parte do cardápio”. Seu autor é o atual primeiro-ministro do Canadá, Mark Carney , que se tornou um dos mais ácidos críticos de Donald Trump . Ele estava falando das chamadas “potências médias”. Ser jantado por uma superpotência é o que está acontecendo com Cuba , sendo que pouco..."
   },
   {
    "t": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
@@ -559,25 +559,109 @@
  ],
  "mundo": [
   {
+   "t": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Soldado de Israel em operação na Faixa de Gaza. Foto de dezembro de 2023. Forças de Defesa de Israel As autoridades israelenses interrogaram três oficiais do Exército suspeitos de permitir o uso de civis palestinos como escudos humanos em Gaza durante a guerra, informaram veículos de comunicação israelenses nesta quinta-feira (31). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Há..."
+  },
+  {
+   "t": "Hong Kong realiza maior espetáculo de drones de sua história às vésperas de 2027",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/hong-kong-realiza-maior-espetaculo-de-drones-de-sua-historia-as-vesperas-de-2027.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Uma frota de 5.000 drones iluminou o Porto de Victoria, em Hong Kong , nesta quarta-feira (30), formando imagens coloridas inspiradas na cultura chinesa enquanto a cidade se preparava para receber 2027. Leia mais (12/31/2026 - 12h47)"
+  },
+  {
+   "t": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+   "f": "Agência Brasil",
+   "d": "2026-12-31",
+   "r": "O presidente dos Estados Unidos , Donald Trump, impôs tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, na tentativa de reduzir a dependência do país do abastecimento estrangeiro e expandir a indústria doméstica de refino. A tarifa, que provocou uma disparada nos preços globais do metal, dobrará após um ano e deve agravar a escassez na China e em outros lugares fora dos EUA, onde o metal, utilizado nos setores de energia e construção, vem se acumulando em antecipação às tarifas. Notícias relacionadas: Aéreas dos EUA pedem para Trump não taxar aeronaves brasileiras. Indústria brasileira repudia taxação dos Estados Unidos sobre o Brasil. “A competição global por esse metal estrategicamente importante deve se intensificar”, afirmou Ole Hansen, chefe de estratégia de commodities do Saxo Bank. A tarifa poderia melhorar a viabilidade econômica dos projetos de mineração, fundição e refino nos EUA, ao tornar o cobre importado mais caro. No entanto, ela corre o risco de elevar os custos para os fabricantes norte-americanos que dependem do metal, incluindo..."
+  },
+  {
+   "t": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Avião no céu Leonardo Barreto/g1 Imagina poder comemorar a chegada de 2027 duas vezes? Segundo dados do AirNav Radar, site especializado em monitoramento aéreo, 37 voos têm decolagem prevista para 1º de janeiro de 2027 e pouso em 31 de dezembro de 2026. São 18 aeronaves de passageiros e 19 de carga. AO VIVO: Veja a comemoração da virada pelo mundo ✈️ O fenômeno é possível por causa dos fusos..."
+  },
+  {
+   "t": "Regime de Cuba muda detenção de líder opositor para prisão domiciliar após ataques dos EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/regime-de-cuba-muda-detencao-de-lider-opositor-para-prisao-domiciliar-apos-ataques-dos-eua.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "O regime de Cuba transferiu para prisão domiciliar o líder opositor Manuel Cuesta Morúa, detido pouco depois do ataque dos Estados Unidos contra a ilha, informou nesta quinta-feira (31) o Conselho para a Transição Democrática em Cuba (CTDC), presidido por Cuesta Morúa. Leia mais (12/31/2026 - 12h20)"
+  },
+  {
+   "t": "Why has the US banned Chinese cars?",
+   "l": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-31",
+   "r": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+  },
+  {
+   "t": "EUA x Cuba: veículos militares e soldados são posicionados em Havana",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Militares e veículo blindado posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Veículos militares armados e soldados foram vistos posicionados em vários pontos estratégicos de Havana, capital de Cuba, nesta quinta-feira (31), segundo três testemunhas da agência de notícias Reuters. A movimentação ocorre em meio ao reforço da presença militar pelas Forças..."
+  },
+  {
+   "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+   "l": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-31",
+   "r": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+  },
+  {
+   "t": "California's Rose Parade postponed for first time ever over relentless storm",
+   "l": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-31",
+   "r": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning."
+  },
+  {
+   "t": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Inteligência dos EUA contradiz Trump, diz agência Avaliações dos serviços de Inteligência dos Estados Unidos não corroboram afirmações feitas nesta semana pelo presidente Donald Trump de que Cuba está desenvolvendo mísseis \"sofisticados\" e capazes de atingir os país, segundo a agência de notícias Reuters. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Em conversa com jornalistas na..."
+  },
+  {
+   "t": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "O Irã afirmou nesta quinta-feira (31) que estava pronto para uma volta à guerra aberta, após relatos de que o presidente dos Estados Unidos , Donald Trump , teria se reunido com altos funcionários da área de segurança para discutir os próximos passos no conflito, incluindo uma possível retomada da ação militar. Leia mais (12/31/2026 - 10h53)"
+  },
+  {
+   "t": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "No último dia de uma troca de prisioneiros de guerra, a Rússia afirmou nesta quinta-feira (31) que estava cumprindo rigorosamente o cessar-fogo de Ano-Novo na Ucrânia , mas acusou Kiev de violá-lo. Leia mais (12/31/2026 - 10h38)"
+  },
+  {
    "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
    "l": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
    "d": "2026-12-31",
-   "r": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley."
+   "r": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
   },
   {
-   "t": "'Dinner for one', um filme tradição do réveillon na Alemanha",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/dinner-for-one-um-filme-tradicao-do-reveillon-na-alemanha.ghtml",
+   "t": "'Dinner for one', o filme que é tradição do réveillon na Alemanha",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/dinner-for-one-filme-tradicao-reveillon-alemanha.ghtml",
    "f": "G1",
    "d": "2026-12-31",
-   "r": "Reprisada há décadas pela televisão, sempre no dia 31 de dezembro, a comédia britânica é um sucesso de audiência na Alemanha. Picture alliance/dpa via DW Como sempre acontece no último dia do ano na Alemanha, milhões de pessoas vão se reunir na frente da televisão para ver o sketch britânico Dinner for One. A peça cômica em inglês costuma ser exibida em diversas emissoras alemãs ao longo do dia...."
+   "r": "Reprisada há décadas pela televisão, sempre no dia 31 de dezembro, a comédia britânica é um sucesso de audiência na Alemanha. Picture alliance/dpa via DW Como sempre acontece no último dia do ano na Alemanha, milhões de pessoas vão se reunir na frente da televisão para ver o sketch britânico Dinner for One (\"Jantar para um\", em português). A peça cômica em inglês costuma ser exibida em diversas..."
   },
   {
-   "t": "Em mensagem de Ano Novo, Xi Jinping cita Taiwan para defender 'grande reunificação nacional'",
+   "t": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
    "l": "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml",
    "f": "G1",
    "d": "2026-12-31",
-   "r": "Xi Jinping durante mensagem de Ano Novo Xinhua O presidente chinês, Xi Jinping, pediu que mais pessoas em Taiwan participem do que chamou de causa da \"reunificação\" com a ilha, em sua mensagem de Ano-Novo de 2027, transmitida nesta quinta-feira (31). Ele também destacou o impacto de seu encontro histórico, no mês passado, com os líderes dos Estados Unidos e da Rússia. Xi afirmou que \"os filhos e..."
+   "r": "Xi Jinping durante mensagem de Ano Novo Xinhua O presidente da China, Xi Jinping, pediu que mais pessoas em Taiwan participem do que chamou de \"grande causa da reunificação\" nacional, em sua mensagem de Ano Novo. O pronunciamento foi transmitido nesta quinta-feira (31) pela emissora estatal chinesa CCTV. Na mensagem, Xi afirmou que \"os filhos e filhas da nação chinesa compartilham estreitos laços..."
   },
   {
    "t": "Parte da obra de Bertolt Brecht entra em domínio público na Alemanha",
@@ -594,25 +678,11 @@
    "r": "Agora no g1 As comemorações do Ano Novo 2027 acontecem pelo mundo todo. A virada teve início às 7h pelo horário de Brasília, em Kiribati, no Pacífico. Às 8h, a Nova Zelândia deu as boas-vindas a 2027 com uma impressionante queima de fogos na Sky Tower. Duas horas depois, às 10h, a Austrália celebrou a chegada do novo ano com uma festa grandiosa no Porto de Sydney, onde os fogos chamaram atenção..."
   },
   {
-   "t": "Milei comete gafe ao compartilhar foto ao lado de Trump com IA e erro ortográfico e vira alvo de memes; VEJA",
+   "t": "Milei usa IA para retocar foto sua com Trump e vira alvo de memes nas redes sociais; VEJA",
    "l": "https://g1.globo.com/mundo/noticia/2026/12/31/milei-gafe-foto-trump-ia-memes.ghtml",
    "f": "G1",
    "d": "2026-12-31",
    "r": "Foto retocada com IA que o presidente da Argentina, Javier Milei, compartilhou ao lado dos presidentes dos Estados Unidos, Donald Trump, e de El Salvador, Nayib Bukele, em 30 de dezembro de 2026. Divulgação/Javier Milei O presidente da Argentina, Javier Milei, cometeu uma gafe ao compartilhar nas redes sociais na quarta-feira (30) uma foto com o presidente dos Estados Unidos, Donald Trump. A..."
-  },
-  {
-   "t": "EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-investigam-advogada-suspeita-de-seduzir-diplomatas-em-operacao-de-espionagem-a-servico-da-china-diz-new-york-times.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Donald Trump e Xi Jinping durante encontro em Pequim em 14 de maio de 2026 BRENDAN SMIALOWSKI/Pool via REUTERS O Departamento de Justiça dos Estados Unidos investiga uma advogada chinesa suspeita de usar relacionamentos sexuais e amorosos com diplomatas americanos em Pequim para obter informações sigilosas a serviço da inteligência da China, segundo reportagem publicada pelo The New York Times..."
-  },
-  {
-   "t": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/cuba-liberta-lider-opositor.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Manuel Cuesta Morua, líder opositor cubano e integrante do Conselho para a Transição Democrática em Cuba (CTDC). Foto de agosto de 2026. Yamil Lage/AFP O governo cubano libertou na quarta-feira (30) o opositor Manuel Cuesta, conhecido por sua forte liderança na dissidência da ilha. Cuesta havia sido preso na segunda (28) em Havana, pouco depois do ataque americano contra instalações militares. As..."
   },
   {
    "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -622,32 +692,11 @@
    "r": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
   },
   {
-   "t": "Trump sanciona lei de segurança aérea após pior acidente de avião nos EUA em mais de 20 anos",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-sanciona-lei-de-seguranca-aerea-nos-eua-apos-colisao-fatal-entre-aeronaves.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Momento em que helicóptero militar e avião da American Airlines colidem de frente, em janeiro de 2025. Reprodução/ g1 O presidente dos Estados Unidos, Donald Trump, sancionou uma lei de segurança aérea que exigirá que aviões de passageiros sejam equipados com tecnologia capaz de identificar aeronaves próximas, informou a Casa Branca nesta quinta-feira (31). A medida foi motivada pelo acidente..."
-  },
-  {
-   "t": "Irã diz que 13 navios atingiram minas navais e 'pegaram fogo' em Ormuz nas últimas 48h",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-diz-que-13-navios-atingiram-minas-nas-ultimas-duas-noites-perto-de-ormuz.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Navio-petroleiro pega fogo no Estreito de Ormuz após atingir uma mina naval. Foto de novembro de 2026. Reprodução/IRNA O Irã afirmou, nesta quinta-feira (31), que 13 embarcações atingiram minas navais nas duas últimas noites, em uma zona a leste do Estreito de Ormuz que Teerã considera uma área proibida para a navegação. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O Exército..."
-  },
-  {
    "t": "Em discurso de Ano-Novo, Merz alerta contra extremismo e xenofobia",
    "l": "https://www.dw.com/pt-br/em-discurso-de-ano-novo-merz-alerta-contra-extremismo-e-xenofobia/a-80324784?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-31",
    "r": "Mensagem do chanceler federal alemão é marcada por preocupações com a democracia e a economia, além de pedido de união e defesa de reformas na saúde e previdência. Guerra na Ucrânia também foi destaque."
-  },
-  {
-   "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-   "l": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
   },
   {
    "t": "Tour bus crashes in Turkey, killing 23 and injuring 25",
@@ -713,25 +762,11 @@
    "r": "Ao menos 28 pessoas morreram e 60 estão desaparecidas após uma avalanche atingir um vilarejo em uma área da Caxemira administrada pela Índia na madrugada desta quinta-feira (31) e soterrar dezenas de casas. Leia mais (12/31/2026 - 05h41)"
   },
   {
-   "t": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "l": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
-  },
-  {
-   "t": "Trump signs legislation to ban Chinese cars from US market",
-   "l": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
-  },
-  {
    "t": "Trump avalia retomar ataques de grande escala contra Irã",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
    "f": "Folha",
    "d": "2026-12-31",
-   "r": "O presidente dos Estados Unidos , Donald Trump , está ponderando retomar grandes ataques militares contra o Irã , disseram autoridades americanas e de Israel , após semanas de frustração com as ofensivas iranianas no estreito de Hormuz e a ausência de resposta de Teerã para negociações diplomáticas. Leia mais (12/31/2026 - 00h10)"
+   "r": "O presidente dos Estados Unidos , Donald Trump , está ponderando retomar grandes ataques militares contra o Irã , disseram autoridades americanas e de Israel , após semanas de frustração com as ofensivas iranianas no estreito de Hormuz e a ausência de resposta de Teerã às negociações diplomáticas. Leia mais (12/31/2026 - 00h10)"
   },
   {
    "t": "Como entender o mundo de 2026? Jornalistas da Folha indicam o que ler, ver e ouvir para digerir este ano",
@@ -739,34 +774,6 @@
    "f": "Folha",
    "d": "2026-12-31",
    "r": "Um ano complicado no cenário internacional. Difícil apontar qual o último que não foi, é verdade. A Folha convidou colunistas, correspondentes, repórteres e editores para indicar obras que expliquem (ou ao menos tentem explicar) temas importantes deste 2026. Leia mais (12/30/2026 - 23h00)"
-  },
-  {
-   "t": "Netanyahu se recusa a deixar residência oficial, e novo premiê de Israel se abriga em hotel",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-se-recusa-a-deixar-residencia-oficial-e-novo-premie-de-israel-se-abriga-em-hotel.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Gadi Eisenkot pode ter conseguido destituir Binyamin Netanyahu do cargo de primeiro-ministro de Israel , mas, quase três semanas depois de assumir o posto , ainda não conseguiu fazer com que seu antecessor deixe a residência oficial do chefe de governo, segundo informações da imprensa israelense. Leia mais (12/30/2026 - 23h00)"
-  },
-  {
-   "t": "Destino de Cuba ainda depende da política eleitoral nos EUA",
-   "l": "https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/destino-de-cuba-ainda-depende-da-politica-eleitoral-nos-eua.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "O bombardeio da madrugada de segunda-feira (28) em Havana deixou claro que Cuba continua sendo uma questão de política doméstica para os Estados Unidos . A partir do próximo domingo (3), quando os democratas assumirem maioria folgada na Câmara e no Senado, vamos saber se a indignação demonstrada pelo partido que passou os últimos dois anos na oposição vai se traduzir em propostas legislativas..."
-  },
-  {
-   "t": "Lula diz que Trump mente ao justificar ataque dos EUA a Cuba",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/lula-diz-que-trump-mente-ao-justificar-ataque-dos-eua-a-cuba.shtml",
-   "f": "Folha",
-   "d": "2026-12-30",
-   "r": "O presidente Lula (PT) acusou Donald Trump , presidente dos Estados Unidos , de mentir ao justificar que o ataque à Cuba , na segunda (28), ocorreu para destruir instalações militares na capital, Havana. Leia mais (12/30/2026 - 19h45)"
-  },
-  {
-   "t": "Ao menos 4.400 migrantes morreram ou desapareceram em seis rotas marítimas em 2026, diz ONU",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-4400-migrantes-morreram-ou-desapareceram-em-seis-rotas-maritimas-em-2026-diz-onu.shtml",
-   "f": "Folha",
-   "d": "2026-12-30",
-   "r": "Ao menos 4.400 pessoas morreram ou desapareceram desde janeiro em seis das principais rotas marítimas migratórias do mundo, informou a Organização das Nações Unidas ( ONU ) nesta quarta-feira (30). Leia mais (12/30/2026 - 19h42)"
   },
   {
    "t": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
@@ -830,13 +837,6 @@
    "f": "Agência Brasil",
    "d": "2026-12-29",
    "r": "O governo de Cuba reforçou, nesta terça-feira (29), em reunião do Conselho de Segurança das Nações Unidas (ONU), que continuará defendendo o país, o socialismo e a Revolução de 1959 frente às ameaças e à agressão militar dos Estados Unidos (EUA). O embaixador Ernesto Soberón Guzmán negou que o país tenha armas ofensivas e acusa o governo dos EUA de ameaçar a paz e a estabilidade na América Latina. Notícias relacionadas: Na ONU, potências globais questionam agressão dos EUA contra Cuba. Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências. Em carta conjunta, Brasil, Canadá e México defendem soberania cubana. Durante a reunião de emergência do Conselho de Segurança da ONU, órgão responsável por manter a paz mundial, potências como França, Reino Unido, China e Rússia questionaram a agressão dos EUA contra a ilha caribenha . >> Siga o canal da Agência Brasil no WhatsApp O encontro foi convocado a pedido de Cuba, com apoio da China e da Rússia, para discutir o ataque de Washington contra Havana nessa segunda-feira (28). \"Lutar até a morte\" O diplomata de Havana..."
-  },
-  {
-   "t": "Na ONU, potências globais questionam agressão dos EUA contra Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/na-onu-potencias-globais-questionam-agressao-dos-eua-contra-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-29",
-   "r": "Com exceção do próprio Estados Unidos (EUA), os demais membros permanentes do Conselho de Segurança das Nações Unidas (ONU) – China, Rússia, França e Reino Unido - questionaram a agressão militar americana contra Cuba e apontaram que a ação do governo Donald Trump violou o direito internacional. O governo dos EUA, por sua vez, voltou a defender que Cuba seria uma ameaça à segurança dos norte-americanos e acusou o país de buscar se tornarem os “houthis do Caribe”, em alusão ao grupo político e militar do Iêmen, aliados do Irã no Oriente Médio. O governo de Havana nega as acusações, sustentando que não poderia ser uma ameaça à maior potência militar do planeta. Notícias relacionadas: Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba. Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências. As manifestações das cinco potências ocorreram nesta terça-feira (29) na reunião de emergência do Conselho de Segurança da ONU, órgão responsável por manter a paz mundial. O encontro foi convocado a pedido de Cuba e com apoio da China e da Rússia para discutir o..."
   }
  ],
  "europa": [
