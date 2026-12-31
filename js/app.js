@@ -3,8 +3,8 @@ import * as nuvem from './nuvem.js';
 import * as ia from './ia.js';
 import * as cofre from './cofre.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
-import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira } from './arte.js';
-const VERSAO = '1.5.2';
+import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira, filoDorme, cenario, sono, envelope } from './arte.js';
+const VERSAO = '1.6.0';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const http = u => /^https:\/\//.test(u) ? esc(u) : '#';
@@ -19,7 +19,8 @@ const fazendo = {}, erros = {};
 let vez = 0, saindo = false; // vez: muda ao travar ou sair, para descartar cartinhas que cheguem atrasadas
 
 // Títulos ficam sempre em uma linha: se não couber, a letra diminui.
-function caber(raiz) { for (const e of raiz.querySelectorAll('h1,h2,h3')) { e.style.fontSize = ''; let f = parseFloat(getComputedStyle(e).fontSize); while (e.scrollWidth > e.clientWidth && f > 12) e.style.fontSize = (f -= .5) + 'px'; } }
+// A letra só desce para outro tamanho da escala (20, 16, 14), nunca para um tamanho solto.
+function caber(raiz) { for (const e of raiz.querySelectorAll('h1:not(.conta),h2,h3')) { e.style.fontSize = ''; const f = parseFloat(getComputedStyle(e).fontSize); for (const t of [16, 14]) if (t < f && e.scrollWidth > e.clientWidth) e.style.fontSize = t + 'px'; } }
 document.fonts?.ready.then(() => { caber(app); caber(folha); }); addEventListener('resize', () => caber(app));
 function pintar(html, a, novo) {
   const y = app.querySelector('.rola')?.scrollTop || 0, foco = document.activeElement?.dataset?.a;
@@ -104,11 +105,15 @@ const FALTA = {
 // Chave das versões antigas: continua funcionando, e este aviso pede a senha uma vez.
 const proteger = () => cofre.situacao() === 'solta' ? '<div class="palavra"><h3>Proteja a sua chave</h3><p>Confirme a senha uma vez para criptografar a chave do Gemini.</p><button class="btn sol" data-a="ajustes">Confirmar a senha</button></div>' : '';
 // O que aparece quando ainda não há cartinhas: carregando, erro, falta da chave ou falta de internet.
+// Na casa, o aviso mora no cartão da cena, onde a Filó já está.
 function espera(s) {
-  if (falhaBanco && !banco) return `<div class="cartao centro"><div class="fmed">${filo}</div><p>${falhaBanco}</p><button class="btn" data-a="recarregar">Tentar de novo</button></div>`;
-  if (fazendo[s] || !banco) return `<div class="cartao centro" role="status"><div class="fmed voa">${filo}</div><h2>Separando as cartinhas</h2><p>A Filó está lendo os jornais e escrevendo tudo de um jeito fácil. Leva até um minutinho.</p></div>${banco ? `<h2>Manchetes enquanto isso</h2>${cru(s)}` : ''}`;
-  if (!ia.temChave()) return `<div class="cartao centro"><div class="fmed">${filo}</div>${FALTA[cofre.situacao()] || FALTA.vazia}</div><h2>Manchetes de hoje</h2>${cru(s)}`;
-  return `<div class="cartao centro"><div class="fmed">${filo}</div><p>${esc(erros[s] || 'As cartinhas ainda não estão prontas.')}</p><button class="btn" data-a="tentar:${s}">Tentar de novo</button></div><h2>Manchetes de hoje</h2>${cru(s)}`;
+  const m = miolo(s); return `<div class="cartao centro"${m.voa ? ' role="status"' : ''}><div class="fmed${m.voa ? ' voa' : ''}">${filo}</div>${m.h}</div>${m.depois}`;
+}
+function miolo(s) {
+  if (falhaBanco && !banco) return { h: `<p>${falhaBanco}</p><button class="btn" data-a="recarregar">Tentar de novo</button>`, depois: '' };
+  if (fazendo[s] || !banco) return { voa: true, h: '<h2>Separando as cartinhas</h2><p>A Filó está lendo os jornais e escrevendo tudo de um jeito fácil. Leva até um minutinho.</p>', depois: banco ? `<h2>Manchetes enquanto isso</h2>${cru(s)}` : '' };
+  if (!ia.temChave()) return { h: FALTA[cofre.situacao()] || FALTA.vazia, depois: `<h2>Manchetes de hoje</h2>${cru(s)}` };
+  return { h: `<p>${esc(erros[s] || 'As cartinhas ainda não estão prontas.')}</p><button class="btn" data-a="tentar:${s}">Tentar de novo</button>`, depois: `<h2>Manchetes de hoje</h2>${cru(s)}` };
 }
 const palavrinha = (p, s, t = 'Palavrinha') => p && s ? `<div class="palavra"><h3>${t}: ${esc(p)}</h3><p>${esc(s)}</p></div>` : '';
 const rodapeIA = `<p class="mini">Resumos escritos por IA, que às vezes erra. Na dúvida, abra a original.</p>`;
@@ -119,24 +124,43 @@ const nav = () => `<nav class="nav" aria-label="Abas">${MENU.map(([k, n, d]) => 
 const engrenagem = `<button class="redondo eng" data-a="ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button>`;
 const par = (a, v, ops) => `<div class="par">${ops.map(([k, n]) => `<button data-a="${a}:${k}" aria-pressed="${v === k}">${n}</button>`).join('')}</div>`;
 const tela = (titulo, topo, corpo, novo) => pintar(`<div class="tela"><main class="rola"><header class="topo">${titulo}${engrenagem}</header>${topo}<div class="corpo">${corpo}</div></main>${nav()}</div>`, ACOES, novo);
-const heroi = (cls, fala, botoes, arte) => `<div class="heroi ${cls}"><div><p>${fala}</p>${botoes}</div><div class="arte">${arte}</div></div>`;
 const SETA = '<span class="seta"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M8 4l7 7-7 7"/></svg></span>';
+
+// ---------- luz da casa ----------
+// A cena acompanha a hora. Tocar 5 vezes na data testa as três luzes; depois, cada toque passa para a próxima.
+const LUZES = ['manha', 'tarde', 'noite'], NOMES = { manha: 'manhã', tarde: 'tarde', noite: 'noite' };
+let teste = null, toques = 0, soltou = 0;
+const luz = () => { const h = new Date().getHours(); return teste || (h >= 5 && h < 12 ? 'manha' : h >= 12 && h < 18 ? 'tarde' : 'noite'); };
+const textoData = () => teste ? `Teste da luz: ${NOMES[teste]}` : quando();
+function acender() { const c = app.querySelector('.cena[data-luz]'); if (c) c.dataset.luz = luz(); const d = app.querySelector('.data'); if (d) d.textContent = textoData(); }
+function tocarData() {
+  clearTimeout(soltou);
+  if (teste) teste = LUZES[LUZES.indexOf(teste) + 1] || null;
+  else if (++toques >= 5) { teste = LUZES[0]; toques = 0; } else soltou = setTimeout(() => { toques = 0; }, 1500);
+  acender();
+}
+setInterval(acender, 60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) acender(); });
+// Cartão principal: folhas de jornal atrás, a cena em cima e as informações embaixo.
+const palco = (cena, dentro, cls = '') => `<section class="palco ${cls}"><i class="atras"></i><i class="atras"></i><div class="frente">${cena}<div class="miolo">${dentro}</div></div></section>`;
+const casa = () => `<div class="cena" data-luz="${luz()}">${cenario}<div class="mascote"><div class="luz dia">${filo}</div><div class="luz noite">${filoDorme}</div></div>${sono}</div>`;
 
 function tec(novo) {
   const c = fazendo.tec ? null : cartas('tec'), n = c?.length || 0, l = c ? c.filter((_, i) => lida('tec', i)).length : 0;
-  const h = new Date().getHours(), oi = h < 12 ? 'Bom dia!' : h < 18 ? 'Boa tarde!' : 'Boa noite!';
-  const fala = !c ? oi + ' Já trago as cartinhas.' : l === n ? 'Você leu tudo! Que orgulho.' : l ? `Falta${n - l > 1 ? 'm' : ''} ${n - l} cartinha${n - l > 1 ? 's' : ''}.` : `${oi} Tem ${n} cartinha${n > 1 ? 's' : ''}.`;
+  const falta = n - l, prox = c ? c.findIndex((_, i) => !lida('tec', i)) : -1, m = c ? null : miolo('tec'), s = k => k === 1 ? '' : 's';
   const fim = i => lida('tec', i) ? VISTO : SETA;
-  const item = (x, i) => `<button class="${i ? 'item' : 'destaque'}" data-a="ler:${i}"><span class="quadro" style="--c:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></span>${fim(i)}</button>`;
-  tela(`<h1 class="marca" aria-label="Bancinha">${marca}</h1>`, `<div class="cena"><div class="quiosque">${banca}<div class="janela">${filo}</div>${balcao}</div><p class="balao">${fala}</p></div>`,
-    `<div class="oi"><div class="linha"><h2>${quando()}</h2><span>${c ? `${l} de ${n}` : ''}</span></div><p>${c ? (l === n ? 'Todas as cartinhas lidas' : 'Cartinhas lidas') : 'As cartinhas já vêm'}</p><div class="barra"><i style="width:${n ? l / n * 100 : 0}%"></i></div></div>${proteger()}`
-    + (c ? `<h2>Novidades de tecnologia</h2>${c.map(item).join('')}${palavrinha(c.find(x => x.palavra)?.palavra, c.find(x => x.palavra)?.sig, 'Palavrinha do dia')}${rodapeIA}` : espera('tec')) + antigas(), novo);
+  const item = (x, i) => `<button class="item" data-a="ler:${i}"><span class="quadro" style="--c:${cor(x.des)}">${desenho(x.des)}</span><span class="txt"><h3>${esc(x.titulo)}</h3><p>${esc(x.resumo)}</p></span>${fim(i)}</button>`;
+  const dentro = c ? `<h1 class="conta"><b>${falta || n}</b> cartinha${s(falta || n)} ${falta ? 'para ler' : `lida${s(n)}`}</h1>
+    <div class="fila" role="img" aria-label="${l} de ${n} lidas">${c.map((_, i) => envelope(lida('tec', i))).join('')}</div>
+    ${falta ? `<div><p class="det">${l ? 'A próxima é' : 'A primeira é'}</p><h2>${esc(c[prox].titulo)}</h2></div><button class="btn" data-a="ler:${prox}">Abrir a cartinha</button>` : `<p>${vendo ? 'Você leu tudo deste dia.' : 'Você leu tudo. Amanhã tem mais.'}</p>`}` : `<div class="centro"${m.voa ? ' role="status"' : ''}>${m.h}</div>`;
+  tela(`<button class="data" data-a="luz">${textoData()}</button>`, palco(casa(), dentro),
+    proteger() + (c ? `<h2>Todas as cartinhas</h2>${c.map(item).join('')}${palavrinha(c.find(x => x.palavra)?.palavra, c.find(x => x.palavra)?.sig, 'Palavrinha do dia')}${rodapeIA}` : m.depois) + antigas(), novo);
 }
 const VISTO = '<svg class="visto" viewBox="0 0 24 24" role="img" aria-label="Lida"><circle cx="12" cy="12" r="11"/><path d="M7 12l4 4 6-7"/></svg>';
 function noticia(novo) {
   const i = lendo, x = cartas('tec')?.[i]; if (!x) { lendo = null; return tec(true); }
   pintar(`<div class="tela"><main class="rola"><header class="topo"><button class="redondo" data-a="voltar" aria-label="Voltar"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M14 4l-7 7 7 7"/></svg></button><span class="pilula">1 minutinho</span><span class="redondo vazio"></span></header>
-  <div class="capa" style="--c:${cor(x.des)}"><i></i><i></i>${desenho(x.des)}</div>
+  <div class="capa" style="--c:${cor(x.des)}"><i></i>${desenho(x.des)}</div>
   <article class="corpo leitura"><h1>${esc(x.titulo)}</h1><section class="cartao"><h2>O que aconteceu</h2><p>${esc(x.aconteceu)}</p></section>
   <div class="comose"><div>${filo}</div><section><h2>É como se fosse</h2><p>${esc(x.comose)}</p></section></div>
   <section class="cartao"><h2>Por que isso importa</h2><p>${esc(x.importa)}</p></section>${palavrinha(x.palavra, x.sig)}
@@ -146,13 +170,14 @@ function noticia(novo) {
 const PASSO = { aprovou: 'ok', agora: 'ja', depois: '' };
 function politica(novo) {
   const c = fazendo[pol] ? null : cartas(pol);
-  const carta = (x, i) => `<article class="cartao"><div><h2>${esc(x.titulo)}</h2><p class="fato">${esc(x.fato)}</p></div>
+  const carta = (x, i) => `<div><h2>${esc(x.titulo)}</h2><p class="fato">${esc(x.fato)}</p></div>
   ${x.apoia || x.critica ? `<div class="lados"><div class="la"><h3>Quem apoia diz</h3><p>${esc(x.apoia || 'As notícias de hoje não contaram.')}</p></div><div class="lc"><h3>Quem critica diz</h3><p>${esc(x.critica || 'As notícias de hoje não contaram.')}</p></div></div>` : ''}
   ${x.lei ? `<div><h3>O caminho até virar lei</h3><div class="passos">${['Câmara', 'Senado', 'Presidência'].map((n, k) => `<div>${n}<i class="${PASSO[x.lei[k]]}">${x.lei[k] === 'aprovou' ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg>' : k + 1}</i><span>${esc(x.lei[k])}</span></div>`).join('')}</div></div>` : ''}
   <div class="muda"><h3>O que muda para você</h3><p>${esc(x.muda)}</p></div>${x.palavra && x.sig ? `<p class="dic"><b>${esc(x.palavra)}:</b> ${esc(x.sig)}</p>` : ''}
-  <button class="btn rosa" data-a="fontes:${i}">${x.fs.length > 1 ? `Ver as ${x.fs.length} fontes` : 'Ver a fonte'}</button></article>`;
-  tela('<h1>Política</h1>', heroi('hpol', 'O fato primeiro, depois cada lado.', par('pol', pol, [['brasil', 'Brasil'], ['mundo', 'Mundo']]), predio),
-    (c ? (vendo || hoje() !== dia() ? `<p class="mini">${quando()}</p>` : '') + c.map(carta).join('') + rodapeIA : espera(pol)) + antigas(), novo);
+  <button class="btn rosa" data-a="fontes:${i}">${x.fs.length > 1 ? `Ver as ${x.fs.length} fontes` : 'Ver a fonte'}</button>`;
+  const cena = `<div class="cena capitolio">${predio}<div class="mascote">${filo}</div></div>`;
+  tela('<h1>Política</h1>', `<div class="faixa">${par('pol', pol, [['brasil', 'Brasil'], ['mundo', 'Mundo']])}</div>${c ? palco(cena, `<p class="det">${vendo || hoje() !== dia() ? `${quando()}, assunto` : 'Assunto'} 1 de ${c.length}</p>${carta(c[0], 0)}`, 'alto') : ''}`,
+    (c ? c.slice(1).map((x, i) => `<article class="cartao"><p class="det">Assunto ${i + 2} de ${c.length}</p>${carta(x, i + 1)}</article>`).join('') + rodapeIA : espera(pol)) + antigas(), novo);
 }
 
 // ---------- morar fora ----------
@@ -161,9 +186,11 @@ const selo = c => c ? `<span class="selo" style="color:${c.cor}">${c.t}</span>` 
 function morar(novo) {
   const r = respostas(), fs = FICHAS.filter(f => f.lugar === lugar), ns = banco?.[lugar] || [];
   const hsk = Number(r?.hsk || 0);
-  tela('<h1>Morar fora</h1>', heroi('hfora', 'Um passinho por vez.', par('lugar', lugar, [['europa', 'Europa'], ['xangai', 'Xangai']]), filo + passaporte),
+  const carta = (f, cls) => `<button class="ficha ${cls}" data-a="ficha:${f.id}"><span class="cab">${bandeira(f)}<span class="txt"><h2>${f.nome}</h2><p>${f.tipo}</p></span></span><p>${f.texto}</p><span class="linha"><span><b>${f.num()}</b><small>${f.sub()}</small></span>${selo(carimbo(f, r))}</span></button>`;
+  const cena = `<div class="cena viagem">${passaporte}<div class="mascote">${filo}</div></div>`;
+  tela('<h1>Morar fora</h1>', `<div class="faixa">${par('lugar', lugar, [['europa', 'Europa'], ['xangai', 'Xangai']])}</div>${palco(cena, `<p class="det">Um passinho por vez.</p>${carta(fs[0], '')}`)}`,
     `${r ? '' : `<div class="palavra"><h3>Ganhe os seus carimbos</h3><p>São ${PERGUNTAS.length} perguntinhas. As respostas ficam guardadas na sua conta.</p><button class="btn sol" data-a="perguntas">Responder</button></div>`}
-    ${fs.map(f => `<button class="cartao ficha" data-a="ficha:${f.id}"><span class="cab">${bandeira(f)}<span class="txt"><h2>${f.nome}</h2><p>${f.tipo}</p></span></span><p>${f.texto}</p><span class="linha"><span><b>${f.num()}</b><small>${f.sub()}</small></span>${selo(carimbo(f, r))}</span></button>`).join('')}
+    ${fs.slice(1).map(f => carta(f, 'cartao')).join('')}
     ${lugar === 'xangai' && r ? `<div class="palavra"><h3>Seu mandarim até o HSK 4</h3><p>Cada aula no Traço deixa você mais pertinho da bolsa.</p><div class="hsk">${[1, 2, 3, 4].map(n => `<span class="${n <= hsk ? 'ok' : ''}">HSK ${n}</span>`).join('')}</div></div>` : ''}
     ${r ? '<button class="btn claro" data-a="perguntas">Mudar minhas respostas</button>' : ''}
     ${ns.length ? `<h2>Notícias deste caminho</h2>${cru(lugar)}` : ''}<p class="mini">Fichas conferidas em ${CONFERIDO}. As regras mudam: confirme no site oficial antes de decidir.</p>`, novo);
@@ -254,6 +281,7 @@ async function guardarChave(k, b) {
 }
 
 const ACOES = {
+  luz: tocarData,
   ir: k => { if (aba === k && !lendo) $('.rola').scrollTo({ top: 0 }); aba = k; lendo = null; desenhar(true); }, ajustes, guia, dias, perguntas, ficha, fontes,
   ler: i => { lendo = Number(i); desenhar(true); }, voltar: () => { lendo = null; desenhar(true); },
   entendi: () => { E().lidas[`${edicao()}-tec-${lendo}`] = Date.now(); salvar(); lendo = null; desenhar(true); },

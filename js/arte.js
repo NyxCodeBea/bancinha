@@ -9,3 +9,25 @@ const D = {"chip": ["#FFE7A3", "<g fill=\"#1F2340\" stroke=\"#1F2340\" stroke-wi
 export const cor = k => (D[k] || D.chip)[0];
 export const desenho = k => `<svg viewBox="-5 -5 110 110" aria-hidden="true">${(D[k] || D.chip)[1]}</svg>`;
 export const bandeira = f => `<svg class="band" viewBox="0 0 50 38" aria-hidden="true"><rect width="50" height="38" fill="${f.cor}"/><path d="${f.p}" fill="${f.b}"/><path d="${f.q}" fill="${f.c}"/></svg>`;
+
+// ---------- cena da casa ----------
+// A Filó dormindo é a mesma Filó, com os olhos fechados.
+const olhos = /<circle cx="80" cy="77"[\s\S]*?<circle cx="122\.500" cy="74"[^>]*><\/circle>/;
+export const filoDorme = filo.replace(olhos, '<path d="M72 77q8 7 16 0M112 77q8 7 16 0" fill="none" stroke="#1F2340" stroke-width="4.500" stroke-linecap="round"/>');
+const T4 = 'stroke="#1F2340" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"';
+const nuvem = (x, y, e, o = 1) => `<path transform="translate(${x} ${y}) scale(${e})" opacity="${o}" d="M8 30q-10-2-8-11 2-8 11-7Q16 0 28 2q11 2 13 11 13-1 13 9 0 8-9 8z" fill="#FFFDFB"/>`;
+const estrela = (x, y, r) => `<path d="M${x} ${y - r}q${r * .2} ${r * .8} ${r} ${r}q-${r * .8} ${r * .2}-${r} ${r}q-${r * .2}-${r * .8}-${r}-${r}q${r * .8}-${r * .2} ${r}-${r}z" fill="#FFE7A3"/>`;
+const ceu = (nome, a, b, dentro) => `<g class="luz ${nome}"><defs><linearGradient id="ceu-${nome}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect x="-60" width="463" height="216" fill="url(#ceu-${nome})"/>${dentro}</g>`;
+const janela = (x, y) => `<rect x="${x}" y="${y}" width="16" height="20" rx="4" fill="#B7D3FF" ${T4}/>`;
+const acesa = (x, y) => `<rect x="${x}" y="${y}" width="16" height="20" rx="4" fill="#FFD25E" ${T4}/>`;
+export const cenario = `<svg class="cenario" viewBox="0 0 343 216" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+${ceu('manha', '#BFD8FF', '#FFF1E8', `<circle cx="292" cy="58" r="40" fill="#FFE7A3" opacity=".5"/><circle cx="292" cy="58" r="24" fill="#FFC94D" ${T4}/>${nuvem(24, 24, 1)}${nuvem(196, 20, .7, .9)}`)}
+${ceu('tarde', '#FFB48F', '#FFE7A3', `<circle cx="292" cy="92" r="56" fill="#FFF1C9" opacity=".55"/><circle cx="292" cy="92" r="32" fill="#FF8F6B" ${T4}/>${nuvem(28, 28, .9, .75)}${nuvem(206, 24, .7, .75)}`)}
+${ceu('noite', '#262B57', '#6A5BA8', '')}
+<path d="M236 192v-64l28-24 28 24v64z" fill="#FFDCD6" ${T4}/><path d="M284 192v-48l32-24 40 24v48z" fill="#E8DEFF" ${T4}/>${janela(256, 134)}${janela(308, 150)}
+<rect x="-60" y="184" width="463" height="40" fill="#CDEFDD"/><path d="M-60 184h463" ${T4}/>
+<svg x="-22" y="58" width="164" height="135" viewBox="0 0 260 214">BANCA</svg>
+<g class="luz noite"><rect x="-60" width="463" height="224" fill="#262B57" opacity=".34"/><rect x="0" y="100" width="121" height="49" fill="#FFD25E" opacity=".38"/>${acesa(256, 134)}${acesa(308, 150)}<path d="M296 32a24 24 0 1 0 18 40 20 20 0 1 1-18-40z" fill="#FFE7A3" ${T4}/>${estrela(40, 28, 6)}${estrela(92, 16, 4)}${estrela(236, 24, 5)}${estrela(258, 64, 4)}${estrela(16, 60, 4)}</g>
+</svg>`.replace('BANCA', (banca + balcao).replace(/<\/?svg[^>]*>/g, ''));
+export const sono = `<svg class="sono luz noite" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 30h12L4 44h12M22 14h12L22 28h12M36 2h8l-8 9h8" fill="none" stroke="#FFFDFB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+export const envelope = aberta => `<svg viewBox="0 0 40 32" aria-hidden="true"><g ${T4.replace('"4"', '"3"')}>${aberta ? '<path d="M4 14L20 3l16 11v15H4z" fill="#8FE0B8"/><path d="M9 8h22v12l-11 6-11-6z" fill="#FFFDFB"/><path d="M4 15l16 10 16-10" fill="none"/><path d="M15 13l4 4 7-7" fill="none"/>' : '<rect x="3" y="6" width="34" height="23" rx="4" fill="#FFC94D"/><path d="M4 9l16 11L36 9" fill="none"/>'}</g></svg>`;
