@@ -1,6 +1,34 @@
 {
- "em": "2026-12-31T11:20:00+00:00",
+ "em": "2026-12-31T13:30:24+00:00",
  "tec": [
+  {
+   "t": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "l": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+   "f": "Ars Technica",
+   "d": "2026-12-31",
+   "r": "People living in the Amazon sometimes dig up strange lumps while planting their gardens or walking forest trails. They are dark on the outside, pale inside, and soft when they first come out of the ground. Locals call them pães-de-índio, “indigenous breads,” and some say they're good to eat if you slice them and fry them in a pan. For decades,..."
+  },
+  {
+   "t": "The best cars Ars Technica drove in 2026",
+   "l": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+   "f": "Ars Technica",
+   "d": "2026-12-31",
+   "r": "Well, folks, that’s once more around the sun as we move into the middle quarter of the 21st century. I don’t know if I’d describe 2026 as a banner year for the automobile, at least not here in the US. Domestic automakers continue to chase cheap returns from big, inefficient trucks and SUVs. And the various measures taken by the Trump..."
+  },
+  {
+   "t": "2026’s biggest power play",
+   "l": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "f": "The Verge",
+   "d": "2026-12-31",
+   "r": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
+  },
+  {
+   "t": "Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
+   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/31/assistente-de-ia-da-spacex-teria-sido-treinado-indevidamente-com-tecnologia-da-anthropic-musk-minimiza-o-caso.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Elon Musk , CEO da Tesla e da SpaceX e proprietário do X, anteriormente conhecido como Twitter, discursa durante o evento de lançamento do America.gov, um novo site governamental com inteligência artificial, organizado pelo National Design Studio, no Mellon Auditorium em Washington, DC, EUA, em 29 de setembro de 2026 REUTERS/Kylie Cooper Elon Musk..."
+  },
   {
    "t": "How Copenhagen charts a path forward for clean shipping",
    "l": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
@@ -86,13 +114,6 @@
    "r": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los Reprodução O chefe do departamento de Inteligência Artificial da Meta, Alexandr Wang, pediu desculpas após ter trechos de um discurso que fez em um evento privado de tecnologia vazados. Segundo publicação do jornal norte-americano \"The New York..."
   },
   {
-   "t": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-   "l": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-   "f": "Ars Technica",
-   "d": "2026-12-30",
-   "r": "2026 was a year in which gambling on prediction markets boomed across the US, even as operators of prediction markets tried and failed to convince judges that they don't offer gambling at all. Market leader Kalshi boasted in January 2025 of bringing \" 100% legal sports trading to all 50 states ,\" even states that ban or heavily restrict sports..."
-  },
-  {
    "t": "The year AI hacked it all",
    "l": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
    "f": "The Verge",
@@ -105,13 +126,6 @@
    "f": "G1",
    "d": "2026-12-30",
    "r": "Foto de arquivo mostra a sede do Google na Califórnia, nos EUA Marcio Jose Sanchez/AP Um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29). Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente de testes hospedado..."
-  },
-  {
-   "t": "Google pulls yet another Pixel AI feature that it hyped at launch",
-   "l": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-   "f": "The Verge",
-   "d": "2026-12-30",
-   "r": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]"
   },
   {
    "t": "Job titles of the future: Neural implant trainer",
@@ -163,13 +177,6 @@
    "r": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect..."
   },
   {
-   "t": "Politics overrules personal experience: partisanship and antidepressants",
-   "l": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
-   "f": "Ars Technica",
-   "d": "2026-12-29",
-   "r": "Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics. While politics isn't the only factor driving these..."
-  },
-  {
    "t": "XPeng CEO says humanoid robots could become more profitable than its cars",
    "l": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "f": "TechCrunch",
@@ -182,13 +189,6 @@
    "f": "IEEE Spectrum",
    "d": "2026-12-29",
    "r": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free,..."
-  },
-  {
-   "t": "Zuckerberg, Altman, Musk e outros executivos da IA prestarão depoimento ao Congresso dos EUA",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/29/zuckerberg-altman-musk-e-outros-executivos-da-ia-prestarao-depoimento-ao-congresso-dos-eua.ghtml",
-   "f": "G1",
-   "d": "2026-12-29",
-   "r": "Da esquerda para a direita, Mark Zuckerberg, da Meta, Sam Altman, da OpenAI, e Elon Musk, da xAI. Montagem/g1 Cinco dos principais executivos de empresas de tecnologia do mundo, incluindo Elon Musk, Mark Zuckerberg e Sam Altman, comparecerão em 9 de fevereiro ao Congresso dos Estados Unidos, onde os democratas pretendem promover regulações para a..."
   },
   {
    "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -241,6 +241,41 @@
   }
  ],
  "brasil": [
+  {
+   "t": "Lewandowski será convidado para presidir comissão sobre Reforma do Judiciário",
+   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/lewandowski-sera-convidado-para-presidir-comissao-sobre-reforma-do-judiciario.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-titular do Ministério da Justiça, Ricardo Lewandowski, será convidado para presidir uma comissão especial que vai tratar sobre a reforma do Judiciário. A ideia é do advogado Marco Aurélio de Carvalho, que foi indicado nesta quarta-feira (30) para ser o ministro da Justiça no quarto mandato do presidente Lula. A pasta terá o desafio de..."
+  },
+  {
+   "t": "Fachin acolhe pedido do governo Lula e suspende R$ 1,2 bilhão em precatórios",
+   "l": "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "AGU e Funai alegam que a Justiça expediu os precatórios antes do trânsito em julgado da execução. Governo prevê economia de R$ 15 bilhões."
+  },
+  {
+   "t": "Lula sanciona lei que cria taxa de até 3% para serviços de streaming",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-sanciona-lei-que-cria-taxa-de-ate-3-para-servicos-de-streaming/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "Lula vetou a isenção da cota de obras brasileiras para plataformas de streaming com menos de 200 mil usuários ou mais de 700 títulos."
+  },
+  {
+   "t": "BRB suspende transações via Pix após invasão hacker",
+   "l": "https://www.gazetadopovo.com.br/republica/brb-suspende-transacoes-via-pix-apos-invasao-hacker/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "O BRB retomou parcialmente o recebimento via Pix, mas ainda não informou quando os clientes poderão voltar a fazer pagamentos."
+  },
+  {
+   "t": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
+   "l": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Reprodução/TV Mirante O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,89 por litro, será de R$ 0,79 por litro a partir do início de 2027. A decisão foi formalizada por meio de decreto presidencial publicado no..."
+  },
   {
    "t": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
    "l": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
@@ -361,13 +396,6 @@
    "r": "Flávio Bolsonaro (PL-RJ) pediu nesta quarta-feira, 30, que os senadores votem de forma aberta em Rogério Marinho (PL-RN) para a Presidência do Senado Federal. Em publicações no X, ele também criticou o ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes , que negou a aplicação da Lei da Dosimetria à pena do ex-presidente Jair Bolsonaro (PL). Flávio se dirigiu a colegas que “ainda..."
   },
   {
-   "t": "Moraes nega aplicação da Lei da Dosimetria a Filipe Martins; defesa diz que não solicitou benefício",
-   "l": "https://www.gazetadopovo.com.br/republica/moraes-nega-beneficios-da-lei-da-dosimetria-a-filipe-martins/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Moraes rejeitou a redução da pena de Filipe Martins, mas determinou a atualização dos cálculos para avaliar a progressão de regime."
-  },
-  {
    "t": "Após vencer 'fogo amigo', Fonteles assume riscos ao trocar Piauí por MEC, dizem especialistas",
    "l": "https://www1.folha.uol.com.br/poder/2026/12/apos-vencer-fogo-amigo-fonteles-assume-riscos-ao-trocar-piaui-por-mec-dizem-especialistas.shtml",
    "f": "Folha",
@@ -417,39 +445,11 @@
    "r": "A frase que resume o momento geopolítico para o Brasil é a seguinte: “se você não está na mesa do jantar, você é parte do cardápio”. Seu autor é o atual primeiro-ministro do Canadá, Mark Carney , que se tornou um dos mais ácidos críticos de Donald Trump . Ele estava falando das chamadas “potências médias”. Ser jantado por uma superpotência é o que está acontecendo com Cuba , sendo que pouco..."
   },
   {
-   "t": "Lula conclui escolha de ministros e dá ultimato a partidos por votos no Congresso; veja lista",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-fecha-lista-de-ministros-para-quarto-mandato-veja-nomes/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Após semanas de negociações, Lula concluiu a escolha dos 41 integrantes do primeiro escalão do governo. Leia na Gazeta do Povo."
-  },
-  {
-   "t": "Decisão de Moraes dribla Lei da Dosimetria e expõe contradições no caso de Bolsonaro",
-   "l": "https://www.gazetadopovo.com.br/republica/decisao-de-moraes-dribla-lei-da-dosimetria-e-expoe-contradicoes-no-caso-de-bolsonaro/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-30",
-   "r": "Especialistas contestam a interpretação de Alexandre de Moraes sobre a Lei da Dosimetria, que poderia reduzir a pena de 27 anos de Bolsonaro."
-  },
-  {
-   "t": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "Da esquerda para a direita, André Janones, Lula e Janja da Silva Reprodução Internet A primeira-dama Janja da Silva anunciou nesta quarta-feira (30), em uma transmissão na internet ao lado do presidente Luiz Inácio Lula da Silva (PT), que 170 delegações estrangeiras estão confirmadas na posse, marcada para o dia 5 de janeiro. \"Nada mais do que 170 delegações confirmadas. Então é o mundo olhando,..."
-  },
-  {
    "t": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
    "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
    "f": "Agência Brasil",
    "d": "2026-12-30",
    "r": "O presidente Luiz Inácio Lula da Silva anunciou nesta quarta-feira (30) mais 21 nomes para o gabinete ministerial de seu quarto mandato, que tem início no próximo dia 5 de janeiro. Com o anúncio, ficam confirmados 41 ministérios. Entre os anunciados estão o advogado Marco Aurélio de Carvalho para a pasta da Justiça e o governador reeleito do Piauí, o petista Rafael Fonteles, como ministro da Educação. Notícias relacionadas: Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres. Lula anuncia Rui Costa no Ministério de Minas e Energia. Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros. Candidato derrotado ao governo de Pernambuco, o ex-prefeito do Recife João Campos (PSB) será o novo ministro da Ciência e Tecnologia. >> Siga o canal da Agência Brasil no WhatsApp Contrariando uma campanha pública pela manutenção de Marina Silva no governo, Lula decidiu nomear o ex-deputado Jorge Viana para o Meio Ambiente. Com histórico de atuação na área, o deputado eleito Marcelo Freixo (PT) foi anunciado para a pasta dos Direitos Humanos. Bruno Moretti vai..."
-  },
-  {
-   "t": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/30/e-impressionante-a-capacidade-de-inventar-historia-que-os-estados-unidos-tem-diz-lula.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "O presidente brasileiro Luiz Inácio Lula da Silva discursa em coletiva de imprensa após a Cúpula de Líderes do G20 em Doral, no hotel Ritz-Carlton Coconut Grove em Miami, Flórida, EUA, em 15 de dezembro de 2026 REUTERS/Raquel Cunha O presidente Luiz Inácio Lula da Silva (PT) disse nesta quarta-feira (30) em transmissão na internet os Estados Unidos inventam história em uma referência à..."
   },
   {
    "t": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
@@ -559,25 +559,102 @@
  ],
  "mundo": [
   {
-   "t": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+   "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
    "l": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
    "d": "2026-12-31",
    "r": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley."
   },
   {
+   "t": "'Dinner for one', um filme tradição do réveillon na Alemanha",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/dinner-for-one-um-filme-tradicao-do-reveillon-na-alemanha.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Reprisada há décadas pela televisão, sempre no dia 31 de dezembro, a comédia britânica é um sucesso de audiência na Alemanha. Picture alliance/dpa via DW Como sempre acontece no último dia do ano na Alemanha, milhões de pessoas vão se reunir na frente da televisão para ver o sketch britânico Dinner for One. A peça cômica em inglês costuma ser exibida em diversas emissoras alemãs ao longo do dia...."
+  },
+  {
+   "t": "Em mensagem de Ano Novo, Xi Jinping cita Taiwan para defender 'grande reunificação nacional'",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Xi Jinping durante mensagem de Ano Novo Xinhua O presidente chinês, Xi Jinping, pediu que mais pessoas em Taiwan participem do que chamou de causa da \"reunificação\" com a ilha, em sua mensagem de Ano-Novo de 2027, transmitida nesta quinta-feira (31). Ele também destacou o impacto de seu encontro histórico, no mês passado, com os líderes dos Estados Unidos e da Rússia. Xi afirmou que \"os filhos e..."
+  },
+  {
+   "t": "Parte da obra de Bertolt Brecht entra em domínio público na Alemanha",
+   "l": "https://www.dw.com/pt-br/parte-da-obra-de-bertolt-brecht-entra-em-domínio-público-na-alemanha/a-80325320?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-31",
+   "r": "Setenta anos após a morte do dramaturgo alemão, textos poderão ser publicados, adaptados e encenados sem autorização dos herdeiros. Mas algumas de suas peças mais famosas continuarão protegidas por direitos autorais."
+  },
+  {
+   "t": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/ano-novo-2027-fotos-e-videos.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Agora no g1 As comemorações do Ano Novo 2027 acontecem pelo mundo todo. A virada teve início às 7h pelo horário de Brasília, em Kiribati, no Pacífico. Às 8h, a Nova Zelândia deu as boas-vindas a 2027 com uma impressionante queima de fogos na Sky Tower. Duas horas depois, às 10h, a Austrália celebrou a chegada do novo ano com uma festa grandiosa no Porto de Sydney, onde os fogos chamaram atenção..."
+  },
+  {
+   "t": "Milei comete gafe ao compartilhar foto ao lado de Trump com IA e erro ortográfico e vira alvo de memes; VEJA",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/milei-gafe-foto-trump-ia-memes.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Foto retocada com IA que o presidente da Argentina, Javier Milei, compartilhou ao lado dos presidentes dos Estados Unidos, Donald Trump, e de El Salvador, Nayib Bukele, em 30 de dezembro de 2026. Divulgação/Javier Milei O presidente da Argentina, Javier Milei, cometeu uma gafe ao compartilhar nas redes sociais na quarta-feira (30) uma foto com o presidente dos Estados Unidos, Donald Trump. A..."
+  },
+  {
+   "t": "EUA investigam advogada suspeita de seduzir diplomatas em operação de espionagem a serviço da China, diz New York Times",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-investigam-advogada-suspeita-de-seduzir-diplomatas-em-operacao-de-espionagem-a-servico-da-china-diz-new-york-times.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Donald Trump e Xi Jinping durante encontro em Pequim em 14 de maio de 2026 BRENDAN SMIALOWSKI/Pool via REUTERS O Departamento de Justiça dos Estados Unidos investiga uma advogada chinesa suspeita de usar relacionamentos sexuais e amorosos com diplomatas americanos em Pequim para obter informações sigilosas a serviço da inteligência da China, segundo reportagem publicada pelo The New York Times..."
+  },
+  {
+   "t": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/cuba-liberta-lider-opositor.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Manuel Cuesta Morua, líder opositor cubano e integrante do Conselho para a Transição Democrática em Cuba (CTDC). Foto de agosto de 2026. Yamil Lage/AFP O governo cubano libertou na quarta-feira (30) o opositor Manuel Cuesta, conhecido por sua forte liderança na dissidência da ilha. Cuesta havia sido preso na segunda (28) em Havana, pouco depois do ataque americano contra instalações militares. As..."
+  },
+  {
+   "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "l": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-31",
+   "r": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+  },
+  {
+   "t": "Trump sanciona lei de segurança aérea após pior acidente de avião nos EUA em mais de 20 anos",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-sanciona-lei-de-seguranca-aerea-nos-eua-apos-colisao-fatal-entre-aeronaves.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Momento em que helicóptero militar e avião da American Airlines colidem de frente, em janeiro de 2025. Reprodução/ g1 O presidente dos Estados Unidos, Donald Trump, sancionou uma lei de segurança aérea que exigirá que aviões de passageiros sejam equipados com tecnologia capaz de identificar aeronaves próximas, informou a Casa Branca nesta quinta-feira (31). A medida foi motivada pelo acidente..."
+  },
+  {
+   "t": "Irã diz que 13 navios atingiram minas navais e 'pegaram fogo' em Ormuz nas últimas 48h",
+   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-diz-que-13-navios-atingiram-minas-nas-ultimas-duas-noites-perto-de-ormuz.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Navio-petroleiro pega fogo no Estreito de Ormuz após atingir uma mina naval. Foto de novembro de 2026. Reprodução/IRNA O Irã afirmou, nesta quinta-feira (31), que 13 embarcações atingiram minas navais nas duas últimas noites, em uma zona a leste do Estreito de Ormuz que Teerã considera uma área proibida para a navegação. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O Exército..."
+  },
+  {
+   "t": "Em discurso de Ano-Novo, Merz alerta contra extremismo e xenofobia",
+   "l": "https://www.dw.com/pt-br/em-discurso-de-ano-novo-merz-alerta-contra-extremismo-e-xenofobia/a-80324784?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-31",
+   "r": "Mensagem do chanceler federal alemão é marcada por preocupações com a democracia e a economia, além de pedido de união e defesa de reformas na saúde e previdência. Guerra na Ucrânia também foi destaque."
+  },
+  {
+   "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+   "l": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2026-12-31",
+   "r": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
+  },
+  {
    "t": "Tour bus crashes in Turkey, killing 23 and injuring 25",
    "l": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
    "d": "2026-12-31",
-   "r": "The vehicle had been travelling to Georgia for New Year's celerations before it plunge 50ft into a ravine."
-  },
-  {
-   "t": "Após renunciar, cardeal espanhol acusado de abuso sexual contra mulheres pede desculpas por seus 'atos e palavras'",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/cardeal-espanhol-abuso-sexual-mulheres-pede-desculpas-por-atos-e-palavras.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "O cardeal Cristóbal López Romero, da Espanha, caminha após a morte do Papa Francisco, em Roma, Itália, em 22 de abril de 2025 Reuters/Claudia Greco O cardeal espanhol Cristóbal López Romero, ex-arcebispo de Rabat, no Marrocos, pediu perdão nesta quinta-feira (31) \"àqueles que sofreram por minhas palavras e meus atos\", um dia após o Vaticano ter anunciado sua renúncia. Ele é acusado de abuso..."
+   "r": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
   },
   {
    "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -594,13 +671,6 @@
    "r": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
   },
   {
-   "t": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/em-cuba-quem-manda-nao-e-um-homem-so-partido-militares-e-familia-castro-sob-pressao-maxima-dos-eua.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Embora seja o presidente Miguel Díaz-Canel (ao centro) tem sua autonomia questionada. Norlys Perez/Reuters via BBC O ataque dos Estados Unidos contra Cuba na segunda-feira (28/12) levantou várias dúvidas sobre o futuro da ilha, que passa por um período de deterioração de suas Forças Armadas, além de uma profunda crise econômica. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Donald..."
-  },
-  {
    "t": "A origem do Réveillon Carioca, a maior festa de Ano-Novo do mundo",
    "l": "https://www.dw.com/pt-br/a-origem-do-réveillon-carioca-a-maior-festa-de-ano-novo-do-mundo/a-80316892?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
@@ -612,7 +682,7 @@
    "l": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
    "d": "2026-12-31",
-   "r": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited."
+   "r": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
   },
   {
    "t": "Busca pela imortalidade deu origem aos fogos de artifício",
@@ -629,13 +699,6 @@
    "r": "Reprisada há décadas pela televisão, sempre no dia 31 de dezembro, comédia britânica que é praticamente desconhecida em seu país origem é um sucesso de audiência na Alemanha."
   },
   {
-   "t": "Irã diz estar 'mais pronto que nunca' para guerra e que novo ataque dos EUA ameaçaria todo o Oriente Médio",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee Qualquer novo ataque dos Estados Unidos contra o Irã colocaria todo o Oriente Médio em risco e comprometeria os esforços para encerrar a guerra, afirmou nesta quinta-feira (31)..."
-  },
-  {
    "t": "Ônibus cai de penhasco e deixa ao menos 23 mortos na Turquia",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/onibus-cai-de-penhasco-e-deixa-ao-menos-23-mortos-na-turquia.shtml",
    "f": "Folha",
@@ -643,25 +706,11 @@
    "r": "Ao menos 23 pessoas morreram e outras 25 ficaram feridas após um ônibus de turismo sair da pista e cair de um penhasco de cerca de 50 metros na província de Erzurum, no leste da Turquia , nesta quinta-feira (31). Leia mais (12/31/2026 - 05h59)"
   },
   {
-   "t": "Ano Novo 2027: veja a virada pelo mundo",
-   "l": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Ano Novo 2027: veja a virada pelo mundo Confira imagens e vídeos das celebrações de réveillon pelo mundo."
-  },
-  {
-   "t": "Da captura de Maduro a Paris em chamas: os 6 fatos que abalaram a geopolítica em 2026",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/da-captura-de-maduro-a-paris-em-chamas-os-6-fatos-que-abalaram-a-geopolitica-em-2026.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Maduro capturado; post de Trump sobre a Groenlândia; painel de Ali Khamenei; António Guterres (secretário-geral da ONU); protestos em Paris; Donald Trump fala sobre ataque a Cuba. Reprodução e Reuters Novas guerras, invasões, disputas de poder e uma onda de protestos. O ano de 2026 chacoalhou a geopolítica e reconfigurou a ordem mundial. O ano começou com a surpreendente captura de Nicolás..."
-  },
-  {
-   "t": "Ao menos 60 pessoas estariam soterradas após avalanche na Caxemira indiana",
+   "t": "Ao menos 28 pessoas morreram e 60 estão desaparecidas após avalanche na Caxemira indiana",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-60-pessoas-estariam-soterradas-apos-avalanche-na-caxemira-indiana.shtml",
    "f": "Folha",
    "d": "2026-12-31",
-   "r": "Cerca de 60 pessoas estariam soterradas após uma avalanche atingir um vilarejo na Caxemira administrada pela Índia na madrugada desta quinta-feira (31). Segundo o chefe do governo regional, Omar Abdullah, há a possibilidade de que essas pessoas tenham morrido. Leia mais (12/31/2026 - 05h41)"
+   "r": "Ao menos 28 pessoas morreram e 60 estão desaparecidas após uma avalanche atingir um vilarejo em uma área da Caxemira administrada pela Índia na madrugada desta quinta-feira (31) e soterrar dezenas de casas. Leia mais (12/31/2026 - 05h41)"
   },
   {
    "t": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
@@ -671,46 +720,11 @@
    "r": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
   },
   {
-   "t": "Avalanche deixa 65 mortos na Índia, diz governo",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/avalanche-na-india.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Equipes de resgate buscam vítimas soterradas por avalanche na Caxemira indiana Uma avalanche na Caxemira, na Índia, nesta quinta-feira (31) deixou ao menos 65 pessoas mortas, segundo o governo local. Dezenas de pessoas foram soterradas pelo desastre e trabalhos de resgate estão em andamento. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Notícias terríveis chegam de Gurez. O número..."
-  },
-  {
-   "t": "Davi x Golias: compare o abismo entre o poderio militar dos EUA e o arsenal soviético de Cuba",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/davi-x-golias-como-o-poderio-militar-de-cuba-e-eua-se-comparam.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Díaz-Canel diz que Cuba não vai se render jamais No comparativo do poderio militar, EUA e Cuba se encontram em lados opostos do espectro: enquanto Washington detém, por larga margem, o maior orçamento em Defesa do mundo e as Forças Armadas mais poderosas, a ilha cubana de cerca de 10 milhões de habitantes mantém seu efetivo a duras penas, mantém ativos equipamentos da era soviética e sofre com a..."
-  },
-  {
    "t": "Trump signs legislation to ban Chinese cars from US market",
    "l": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
    "d": "2026-12-31",
    "r": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
-  },
-  {
-   "t": "New year ceasefire between Russia and Ukraine appears to be holding",
-   "l": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides."
-  },
-  {
-   "t": "Former Liberia vice-president ordered back to prison over drug charges",
-   "l": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026"
-  },
-  {
-   "t": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/onibus-cai-de-penhasco-na-turquia.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Uma imagem feita por drone mostra um ônibus turístico após ele ter caído de um penhasco na província de Erzurum, no leste da Turquia. Agência de Notícias Ihlas (IHA) via REUTERS A imprensa estatal turca informou que 23 pessoas morreram e 26 ficaram feridas depois que um ônibus de turismo saiu da pista na rodovia de Tortum, perto da cidade de Erzurum, no nordeste da Turquia, na madrugada desta..."
   },
   {
    "t": "Trump avalia retomar ataques de grande escala contra Irã",
@@ -755,14 +769,14 @@
    "r": "Ao menos 4.400 pessoas morreram ou desapareceram desde janeiro em seis das principais rotas marítimas migratórias do mundo, informou a Organização das Nações Unidas ( ONU ) nesta quarta-feira (30). Leia mais (12/30/2026 - 19h42)"
   },
   {
-   "t": "Após ataque à Cuba, Trump reúne apoio de aliados latino-americanos",
+   "t": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
    "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
    "f": "Agência Brasil",
    "d": "2026-12-30",
-   "r": "Após a agressão militar contra Cuba, o presidente Donald Trump reuniu apoio de países latino-americanos do chamado “Escudo das Américas” em encontro na Flórida, nos Estados Unidos (EUA). A reunião resultou em uma declaração, publicada nesta quarta-feira (30) pela Casa Branca, em que os países latino-americanos “reconhecem” as preocupações de segurança do governo norte-americano em relação a Cuba. Notícias relacionadas: Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal. Lula telefona para presidente de Cuba e presta solidariedade . “Nós, Chefes de Estado e de Governo dos países participantes do Escudo das Américas, reconhecemos as preocupações de segurança expressas pelos EUA em relação ao alegado desenvolvimento de capacidades de drones e mísseis em Cuba”, diz o documento . Além do presidente dos EUA, a declaração foi assinada pelos presidentes da Argentina, Bolívia, Colômbia, Costa Rica, República Dominicana, Equador, El Salvador, Guiana, Honduras, Panamá, Paraguai, Peru e Trinidad e Tobago. Segundo o governo Trump, o Chile não assinou devido a “restrições de tempo”...."
+   "r": "Após a agressão militar contra Cuba, o presidente Donald Trump reuniu apoio de países latino-americanos do chamado “Escudo das Américas” em encontro na Flórida, nos Estados Unidos (EUA). A reunião resultou em uma declaração, publicada nesta quarta-feira (30) pela Casa Branca, em que os países latino-americanos “reconhecem” as preocupações de segurança do governo norte-americano em relação a Cuba. Notícias relacionadas: Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal. Lula telefona para presidente de Cuba e presta solidariedade . “Nós, Chefes de Estado e de Governo dos países participantes do Escudo das Américas, reconhecemos as preocupações de segurança expressas pelos EUA em relação ao alegado desenvolvimento de capacidades de drones e mísseis em Cuba”, diz o documento . Além do presidente dos EUA, a declaração foi assinada pelos presidentes da Argentina, Bolívia, Colômbia, Costa Rica, República Dominicana, Equador, El Salvador, Guiana, Honduras, Panamá, Paraguai, Peru e Trinidad e Tobago. Segundo o governo Trump, o Chile não assinou devido a “restrições de tempo”...."
   },
   {
-   "t": "Mais de 100 especialistas dos EUA chamam ataque à Cuba de ilegal",
+   "t": "Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal",
    "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
    "f": "Agência Brasil",
    "d": "2026-12-30",
@@ -788,20 +802,6 @@
    "f": "DW Brasil",
    "d": "2026-12-30",
    "r": "Edifício de quatro andares desabou após explosão em Leverkusen. Polícia investiga morador de 56 anos suspeito de ter provocado o incidente."
-  },
-  {
-   "t": "Goleiro do Santos morre em acidente de lancha em Búzios",
-   "l": "https://www.dw.com/pt-br/goleiro-do-santos-morre-em-acidente-de-lancha-em-búzios/a-80322052?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-30",
-   "r": "Corpo de Diógenes é encontrado após buscas no litoral do Rio de Janeiro. Acidente também mata mãe do jogador, seu filho de 11 meses e a babá da criança."
-  },
-  {
-   "t": "Cresce pressão na Alemanha para proibir venda de fogos de artifício",
-   "l": "https://www.dw.com/pt-br/cresce-pressão-na-alemanha-para-proibir-venda-de-fogos-de-artifício/a-80248980?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-30",
-   "r": "Petição assinada por 3,6 milhões de pessoas pede \"proibição nacional já\" para venda de fogos, que atualmente é liberada no período de Ano-Novo. Para vítimas de ferimentos, médicos e polícia, mais do que passou da hora."
   },
   {
    "t": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
