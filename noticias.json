@@ -1,6 +1,27 @@
 {
- "em": "2027-01-01T11:30:37+00:00",
+ "em": "2027-01-01T13:58:51+00:00",
  "tec": [
+  {
+   "t": "Strange prehistoric squid was the chunkiest of its kind",
+   "l": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+   "f": "Ars Technica",
+   "d": "2027-01-01",
+   "r": "Is it possible to recreate a soft-bodied animal that died millions of years ago based only on a small piece of bone it left behind? While soft tissues are rarely preserved, extinct squid ancestors known as belemnites had a cylindrical, slightly tapered internal skeleton known as a rostrum (not to be confused with the hard beak of existing squid..."
+  },
+  {
+   "t": "Meet the new tech laws of 2027",
+   "l": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "f": "The Verge",
+   "d": "2027-01-01",
+   "r": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]"
+  },
+  {
+   "t": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "l": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "f": "Ars Technica",
+   "d": "2027-01-01",
+   "r": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more time-tested robots in..."
+  },
   {
    "t": "AI is coming up with math that even experts find strange",
    "l": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -86,13 +107,6 @@
    "r": "We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous \"drummer curse.\" One of Spinal Tap's drummers perished in a \"bizarre gardening accident\"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just \"a..."
   },
   {
-   "t": "The Trump Administration doesn't have a science policy; it has four",
-   "l": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-   "f": "Ars Technica",
-   "d": "2026-12-30",
-   "r": "For most of my tenure at Ars, one of the easiest parts of my job has been tracking the science policy environment in the US. It's been easy because, for the most part, it hasn't changed much. Democratic administrations have supported research and wanted to act on the scientific community's conclusions on issues like climate change and pollution;..."
-  },
-  {
    "t": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "l": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
    "f": "GitHub",
@@ -128,13 +142,6 @@
    "r": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse,..."
   },
   {
-   "t": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-   "l": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-   "f": "Ars Technica",
-   "d": "2026-12-30",
-   "r": "Smart device owners have never had it easy. As early adopters of newly connected devices, they sometimes feel like a testing ground, forced to navigate cybersecurity risks , software bugs, inconsistent support, and high prices. In 2026, some of the missteps smart gadget companies made remind us that people can't—and shouldn't—have to navigate..."
-  },
-  {
    "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
    "l": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
    "f": "The Verge",
@@ -147,13 +154,6 @@
    "f": "G1",
    "d": "2026-12-30",
    "r": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los Reprodução O chefe do departamento de Inteligência Artificial da Meta, Alexandr Wang, pediu desculpas após ter trechos de um discurso que fez em um evento privado de tecnologia vazados. Segundo publicação do jornal norte-americano \"The New York..."
-  },
-  {
-   "t": "The year AI hacked it all",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-   "f": "The Verge",
-   "d": "2026-12-30",
-   "r": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]"
   },
   {
    "t": "Google afirma que hacker acessou códigos de dois modelos de IA",
@@ -220,6 +220,20 @@
   }
  ],
  "brasil": [
+  {
+   "t": "Associação de prefeitos pede ao STF que inclua chefes de facções no indulto de Natal de Lula",
+   "l": "https://www.gazetadopovo.com.br/republica/associacao-de-prefeitos-pede-ao-stf-que-inclua-chefes-de-faccoes-no-indulto-de-natal-de-lula/",
+   "f": "Gazeta do Povo",
+   "d": "2027-01-01",
+   "r": "A Associação Nacional dos Prefeitos e Vice-Prefeitos (ANPV) pediu ao STF a derrubada de trechos do decreto de indulto de Natal de Lula."
+  },
+  {
+   "t": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
+   "l": "https://www.gazetadopovo.com.br/republica/fux-propoe-fim-das-turmas-do-stf-e-exigencia-de-oito-votos-para-aprovar-liminares/",
+   "f": "Gazeta do Povo",
+   "d": "2027-01-01",
+   "r": "Luiz Fux propõe mudanças no regimento do STF, incluindo o fim das turmas e a exigência de oito votos para aprovar liminares."
+  },
   {
    "t": "Bolsonaristas criticam deputado do PL que disputa Câmara contra Motta",
    "l": "https://www1.folha.uol.com.br/colunas/painel/2027/01/bolsonaristas-criticam-deputado-do-pl-que-disputa-camara-contra-motta.shtml",
@@ -319,13 +333,6 @@
    "r": "O presidente Lula nomeou o advogado de seu filho para o Ministério da Justiça. Saiba como a escolha repercute na oposição e no STF em 2026."
   },
   {
-   "t": "Vorcaro recebe alta hospitalar e retorna à Papudinha",
-   "l": "https://www.gazetadopovo.com.br/republica/vorcaro-recebe-alta-hospitalar-e-retorna-a-papudinha/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Daniel Vorcaro recebeu alta hospitalar nesta quinta (31) e retorna à prisão, onde aguardará o resultado de uma biópsia."
-  },
-  {
    "t": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
    "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
    "f": "Folha",
@@ -338,13 +345,6 @@
    "f": "Estadão",
    "d": "2026-12-31",
    "r": "BRASÍLIA — O vice-presidente da República, Geraldo Alckmin (PSB), escolheu Álvaro Rogério Duboc Fajardo como secretário-executivo do Ministério da Segurança Pública , pasta que ele vai chefiar a partir de 2027. O anúncio foi feito por meio de nota no site do Palácio do Planalto nesta quinta-feira, 31. Delegado aposentado da Polícia Federal, Duboc foi secretário de Estado de Economia e..."
-  },
-  {
-   "t": "Em mensagem de fim de ano, Fachin defende “choque republicano” e limites à atuação dos Poderes",
-   "l": "https://www.gazetadopovo.com.br/republica/em-mensagem-de-fim-de-ano-fachin-defende-choque-republicano-e-limites-a-atuacao-dos-poderes/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Em mensagem de fim de ano, Fachin defende respeito aos limites constitucionais dos Poderes e fortalecimento da colegialidade no STF."
   },
   {
    "t": "Ex-assessor do Tribunal de Contas de MT desviou R$ 55 milhões em 3 anos, R$ 29 mil por dia, diz PF",
@@ -524,6 +524,90 @@
  ],
  "mundo": [
   {
+   "t": "Raúl Castro pede união em primeira manifestação após ataque dos EUA",
+   "l": "https://www.dw.com/pt-br/raúl-castro-pede-união-em-primeira-manifestação-após-ataque-dos-eua/a-80331756?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Ex-líder de 95 anos afirma que Cuba pode \"superar qualquer obstáculo\", enquanto Donald Trump intensifica pressão pela saída da família Castro da ilha."
+  },
+  {
+   "t": "'Venceremos todos os obstáculos', diz Raúl Castro na primeira declaração desde ataque dos EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2027/01/venceremos-todos-os-obstaculos-diz-raul-castro-na-primeira-declaracao-desde-ataque-dos-eua.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "O ex-líder de Cuba Raúl Castro afirmou, nesta sexta-feira (1º), que a ilha superará \"todos os obstáculos\", em suas primeiras declarações públicas desde o ataque dos Estados Unidos contra Havana . Leia mais (01/01/2027 - 10h11)"
+  },
+  {
+   "t": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "l": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
+  },
+  {
+   "t": "Metas para 2027? Veja seis dicas de como cumpri-las",
+   "l": "https://www.dw.com/pt-br/metas-para-2027-veja-seis-dicas-de-como-cumpri-las/a-67883962?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Parar de fumar, fazer mais exercícios, alimentar-se de maneira saudável. Todos os anos traçamos grandes planos – e, muitas vezes, falhamos miseravelmente. Veja dicas de como abordar metas de maneira realista."
+  },
+  {
+   "t": "Suíça relembra vítimas de incêndio em bar um ano após tragédia",
+   "l": "https://www.dw.com/pt-br/suíça-relembra-vítimas-de-incêndio-em-bar-um-ano-após-tragédia/a-80331663?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Incêndio durante as comemorações na virada de 2025 para 2026 em bar na Suíça deixou 41 mortos e 115 feridos. Investigação ainda está em andamento."
+  },
+  {
+   "t": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/raul-castro-afirma-que-cuba-vencera-todos-os-obstaculos-em-sua-primeira-mensagem-apos-ataque-dos-eua.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Raúl Castro em 1º de maio de 2025 em Havana, Cuba Norlys Perez / Reuters O ex-presidente cubano Raúl Castro instou seus compatriotas a se unir e superar \"todos os obstáculos\" em uma mensagem de Ano-Novo que marca suas primeiras declarações públicas desde o ataque aéreo americano contra Havana. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Enquanto os cubanos recebiam 2027 sem saber..."
+  },
+  {
+   "t": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+   "l": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+  },
+  {
+   "t": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
+   "l": "https://www.dw.com/pt-br/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canadá/a-80331218?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Pouco antes da virada do ano, presidente dos EUA anuncia elevação de 25% par 35% nas tarifas sobre carros e componentes automotivos canadenses. Premiê do Canadá diz que nova tarifa é \"totalmente injustificada\"."
+  },
+  {
+   "t": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Marine Le Pen repaginou o Reunião Nacional em busca de eleitores mais moderados Stephanie Lecocq/REUTERS A União Europeia (UE) se prepara para um ano de eleições decisivas, com a França no centro das atenções, que poderão mudar a configuração de poder político no bloco e arriscam até mesmo paralisar seu processo decisório. A série de eleições ocorre num momento de ascensão de forças eurocéticas,..."
+  },
+  {
+   "t": "Ucrânia e Rússia trocam acusações de violações de trégua",
+   "l": "https://www.dw.com/pt-br/ucrânia-e-rússia-trocam-acusações-de-violações-de-trégua/a-80331035?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Ataques russos mataram pelo menos seis civis e deixaram outros 15 feridos desde o início da trégua de Ano-Novo, segundo o Estado-Maior das Forças Armadas da Ucrânia. Moscou acusa Kiev de lançar ataques com drones."
+  },
+  {
+   "t": "In pictures: World rings in new year with spectacular celebrations",
+   "l": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+  },
+  {
+   "t": "Alemanha: réveillon tem mais de 400 prisões e 2 mortos por fogos",
+   "l": "https://www.dw.com/pt-br/alemanha-réveillon-tem-mais-de-400-prisões-e-2-mortos-por-fogos/a-80330778?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Noite de Ano-Novo foi mais uma vez marcada por fogos lançados contra pedestres e equipes de emergência, incêndios e feridos por artefatos pirotécnicos."
+  },
+  {
    "t": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
    "l": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
    "f": "G1",
@@ -587,27 +671,6 @@
    "r": "Ano Novo 2027: veja a virada no Brasil e no mundo Confira imagens e vídeos das celebrações de réveillon pelo mundo."
   },
   {
-   "t": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
-   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
-   "f": "G1",
-   "d": "2027-01-01",
-   "r": "Integração na Universidade; Projeto 'Livre de Fumar'; Uberlândia; UFU TV Integração/Reprodução O Reino Unido passou a proibir, nesta sexta-feira (1º), a venda de cigarros e outros produtos de tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009, mesmo depois de atingir a maioridade. Segundo a agência de notícias Reuters, o país é o primeiro da Europa e o segundo do mundo a adotar..."
-  },
-  {
-   "t": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "l": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2027-01-01",
-   "r": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
-  },
-  {
-   "t": "Cuba sinaliza abertura para diálogo com os EUA após ataques enquanto amplia presença militar em Havana",
-   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/cuba-dialogo-eua-ataques-presenca-militar-havana.ghtml",
-   "f": "G1",
-   "d": "2027-01-01",
-   "r": "O presidente dos Estados Unidos, Donald Trump, e o presidente de Cuba, Miguel Díaz-Canel. Getty Images O governo de Cuba sinalizou nesta quinta-feira (31) que está aberto a dialogar com os Estados Unidos, três dias após os ataques aéreos ordenados pelo presidente americano, Donald Trump, contra a ilha. Em entrevista à agência de notícias Associated Press (AP), o vice-ministro das Relações..."
-  },
-  {
    "t": "Ataques de Israel matam nove pessoas em Gaza no primeiro dia do ano, diz Hamas",
    "l": "https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml",
    "f": "Folha",
@@ -664,20 +727,6 @@
    "r": "As eleições de 2027 colocarão à prova a força da ultradireita na Europa , a capacidade de reação das forças progressistas e a coesão da União Europeia . França , Itália , Polônia , Finlândia e Grécia terão disputas nacionais, e cinco estados da Alemanha também irão às urnas. Leia mais (12/31/2026 - 23h00)"
   },
   {
-   "t": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "l": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2027-01-01",
-   "r": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
-  },
-  {
-   "t": "South Africans turn to drones to help tackle sky-high crime rate",
-   "l": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2027-01-01",
-   "r": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
-  },
-  {
    "t": "Trump resgata lei anticomunista de 70 anos para reprimir apoiadores de Cuba nos EUA",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-resgata-lei-anticomunista-de-70-anos-para-reprimir-apoiadores-de-cuba-nos-eua.shtml",
    "f": "Folha",
@@ -692,25 +741,11 @@
    "r": "Mais de 65 pessoas morrem e dezenas de casas foram soterradas após fortes nevascas. Mau tempo dificulta resgates em povoado isolado, enquanto moradores protestam contra demora no socorro."
   },
   {
-   "t": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
-   "l": "https://www.dw.com/pt-br/venezuela-um-ano-de-transição-sob-tutela-dos-eua-e-sem-eleições/a-80327683?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Um ano após a captura de Maduro, reformas econômicas avançam no país, mas democratização segue sem prazo. Quais são os limites e riscos do modelo imposto pelos EUA?"
-  },
-  {
    "t": "Trump diz a TV que foi informado de risco de drones de Cuba atingirem seu resort em Mar-a-Lago",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml",
    "f": "Folha",
    "d": "2026-12-31",
    "r": "O presidente dos Estados Unidos , Donald Trump , disse em entrevista à emissora americana NBC News nesta quinta-feira (31) ter sido informado de que drones de Cuba poderiam ter como alvo sua residência em Mar-a-Lago, na Flórida. As informações teriam vindo, segundo ele, de inteligência obtida por Israel. Leia mais (12/31/2026 - 18h03)"
-  },
-  {
-   "t": "Oceania e Ásia recebem 2027 com festas e fogos",
-   "l": "https://www.dw.com/pt-br/oceania-e-ásia-recebem-2027-com-festas-e-fogos/a-80327560?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "De Sydney a Hong Kong, multidões celebram a chegada do Ano-Novo com espetáculos de fogos de artifício, shows e tradições locais."
   },
   {
    "t": "Relatório secreto conclui que Força Aérea dos EUA não estava preparada para guerra no Irã",
@@ -720,46 +755,11 @@
    "r": "Um estudo secreto encomendado pela Força Aérea dos Estados Unidos identificou uma série contundente de falhas de planejamento, definição de alvos e comunicação na fase inicial da guerra no Irã. Segundo o relatório, os problemas deixariam o país vulnerável diante de um adversário mais capaz, como a China. Leia mais (12/31/2026 - 16h47)"
   },
   {
-   "t": "Uruguai oferece a migrantes caminho para residência enquanto vizinhos endurecem fronteiras",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/uruguai-oferece-a-migrantes-caminho-para-residencia-enquanto-vizinhos-endurecem-fronteiras.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Quando Yosbel González deixou Cuba , em 2020, seu filho mais novo tinha apenas 8 meses. Ele percorreu milhares de quilômetros pela Guiana e pelo Brasil antes de chegar ao Uruguai , na esperança de construir uma nova vida e, com o tempo, reunir a família. Leia mais (12/31/2026 - 15h11)"
-  },
-  {
-   "t": "Quem entra e quem sai da Esplanada no novo governo Lula",
-   "l": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Presidente amplia espaço do PT e do Centrão para garantir apoio no Congresso. Nova equipe terá 41 ministros, com Marina Silva e Fernando Haddad de fora e menor participação feminina no quarto mandato do petista."
-  },
-  {
-   "t": "Ciclone causa mortes e deixa mais de 1 milhão sem luz no RS",
-   "l": "https://www.dw.com/pt-br/ciclone-causa-mortes-e-deixa-mais-de-1-milhão-sem-luz-no-rs/a-80327300?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Temporais atingem 165 municípios, deixam duas pessoas mortas e 16 feridos. Em Porto Alegre, ventania provoca cancelamento da festa de Réveillon."
-  },
-  {
    "t": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
    "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
    "f": "Agência Brasil",
    "d": "2026-12-31",
    "r": "O presidente dos Estados Unidos , Donald Trump, impôs tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, na tentativa de reduzir a dependência do país do abastecimento estrangeiro e expandir a indústria doméstica de refino. A tarifa, que provocou uma disparada nos preços globais do metal, dobrará após um ano e deve agravar a escassez na China e em outros lugares fora dos EUA, onde o metal, utilizado nos setores de energia e construção, vem se acumulando em antecipação às tarifas. Notícias relacionadas: Aéreas dos EUA pedem para Trump não taxar aeronaves brasileiras. Indústria brasileira repudia taxação dos Estados Unidos sobre o Brasil. “A competição global por esse metal estrategicamente importante deve se intensificar”, afirmou Ole Hansen, chefe de estratégia de commodities do Saxo Bank. A tarifa poderia melhorar a viabilidade econômica dos projetos de mineração, fundição e refino nos EUA, ao tornar o cobre importado mais caro. No entanto, ela corre o risco de elevar os custos para os fabricantes norte-americanos que dependem do metal, incluindo..."
-  },
-  {
-   "t": "Parte da obra de Bertolt Brecht entra em domínio público na Alemanha",
-   "l": "https://www.dw.com/pt-br/parte-da-obra-de-bertolt-brecht-entra-em-domínio-público-na-alemanha/a-80325320?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Setenta anos após a morte do dramaturgo alemão, textos poderão ser publicados, adaptados e encenados sem autorização dos herdeiros. Mas algumas de suas peças mais famosas continuarão protegidas por direitos autorais."
-  },
-  {
-   "t": "Em discurso de Ano-Novo, Merz alerta contra extremismo e xenofobia",
-   "l": "https://www.dw.com/pt-br/em-discurso-de-ano-novo-merz-alerta-contra-extremismo-e-xenofobia/a-80324784?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Mensagem do chanceler federal alemão é marcada por preocupações com a democracia e a economia, além de pedido de união e defesa de reformas na saúde e previdência. Guerra na Ucrânia também foi destaque."
   },
   {
    "t": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
@@ -774,16 +774,16 @@
    "f": "Agência Brasil",
    "d": "2026-12-30",
    "r": "Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma violação da Carta das Nações Unidas (ONU). “O recurso da força pelos EUA contra Cuba é claramente ilegal. Após os ataques ilegais contra a Venezuela e o Irã, esta é a terceira agressão dos EUA neste ano”, escreveram os estudiosos de universidades norte-americanas como as de Stanford, Boston, Oxford, Yale, Columbia, entre outras. Notícias relacionadas: Lula telefona para presidente de Cuba e presta solidariedade . Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Compõem ainda a lista de assinaturas do documento líderes de associações de direito internacional, de organizações não governamentais e escritórios jurídicos; além de ex-consultores do governo e ex-advogados militares. “[A Carta da ONU] proíbe o recurso à força entre Estados. Um Estado só pode recorrer à força contra outro Estado com a autorização do Conselho de Segurança da ONU, ou em defesa própria ou de outro Estado contra um ataque armado..."
-  },
-  {
-   "t": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
-   "f": "Agência Brasil",
-   "d": "2026-12-30",
-   "r": "O papa Leão XIV fez um apelo para que Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares do governo de Donald Trump ao país caribenho na última segunda-feira (28). A declaração do pontífice ocorreu ao final da audiência geral desta quarta-feira (30), no Vaticano. “Acompanho com profunda preocupação as notícias que chegam de Cuba. É mais urgente do que nunca que autoridades dos Estados Unidos e de Cuba iniciem um diálogo sincero e construtivo para evitar uma iniciativa que possa agravar ainda mais as difíceis condições de um povo já duramente provado por uma grave crise econômica.” Notícias relacionadas: Lula telefona para presidente de Cuba e presta solidariedade . Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Em sua fala, Leão XIV pediu ainda que o bem do povo cubano esteja no centro de todo tipo de consideração e oriente cada decisão a ser tomada. “É necessário superar toda forma de violência e favorecer um caminho de diálogo e de paz, no pleno respeito à dignidade..."
   }
  ],
  "europa": [
+  {
+   "t": "Cidade conhecida como ‘Dubai da África’, cidade de 450 anos reúne arranha-céus, praias paradisíacas, fortalezas portuguesas e não exige visto de turistas brasileiros",
+   "l": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV1ZHQWc0MEd4TDRXdFJkSFNHZDJZZ0tqNGtUVVYyRUFfQ3czUjFZcFlvUnJpTDJzTTdSMDdFZVY5OHRVQjhtNWg4bEpLVjNPeUlVRXVVcmNEQnVaZkV0ekVlNWN6Unp3MTlBSVh2RWFJQnRhMUdzSTBFU281aXJ1TFUtQ0VJOHFWSm1nSnZhak9kRWFyNUJMYmMxQjRiQk5DRjJ5U1FsVTBqajNPNEJTblpNQlp1T0FhMDJUNGkzT3hTTngzT2hEME1JV2xUYk81X3loN2h5MzdEX2k1TFdYSUFydms5YTR5VEtXMGhPNkdxRVk5MFE?oc=5",
+   "f": "Gazeta de São Paulo",
+   "d": "2027-01-01",
+   "r": ""
+  },
   {
    "t": "Violência contra imigrantes, manifestantes e jornalistas marca fim de ano em Portugal",
    "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVUNpRmh0S1BOaV8tVjdHZWFMSDEwRjFlSUJZMGZ0dG1zMWJyVW1vY0NLSnVQZnNvclZ5eVZnSXVwS3RTbkUxNnFzczhzSk5ZWWlhTEY0TlA1ZnU5V2REOWlKYW5ybzZpTExXZzRWQ285czZ6c1YzbE5oOUQtd3dpbHJnbUtva2lBR2VPOFUzVmxfcTNrdzU3ZGZQQmVNOTRYczBVVUpucXlmR05KdXhlb1FYNE1jcnVsMmtwNjB3OXdtd0ZwN3ZLeVhwdnNSbW1MTTZMTUZnY3BzMkRLMzA1ZThn0gHwAUFVX3lxTFA1cnRWQnB4TXNZUVdTcWM3NVFBUk9LQl9sOUNRV2FnbkpJMWFOaDFrTF95SHdGbTN4UXcwcWM3MHJBYjM2NUtWcldCY0o4dm9aVEVZTjJqd1ZvY1hyTlc1TVYzWGlEazhvZ2txMWdmdS1zY3lFUmNrd0lheHY1RkVjdnA0dmdGeEthaW51MEN6UmxNSE1Fb182eWpUUUsza05QVjRJTjN1WndESmJEaXdFZ29OWHhlNmRSN2pjZkloYTdEXzRZaXNSUVFPdjQzcHozRUFaNXpVM25waXNTNFhGOThERTFQWE5vUXNrUG5LSg?oc=5",
@@ -832,13 +832,6 @@
    "f": "Público",
    "d": "2026-12-24",
    "r": ""
-  },
-  {
-   "t": "Portugal Lança Plano para Agilizar Entrada de Imigrantes Qualificados e Investidores",
-   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSWQzVHlSdUVQZW5rcUc0TmJtVW93UVcyRHZyN0RsYlduMlh4UnNRSlJOeE9PWmctYzE1SzZTNi1nOFdia3NqLUNlQ1E2ZDhic3ZQazI0b2kwT1BUc2lnNHhwWHVXbjR4MU44LV9wcUVtcTRCOHczSVZ6aUczWWJBVGoyZmg5WHNmeHRaN21VbDdBUWg2QWZmLUMxY2p0R2U1SWpfYWVHTVpIT0MyazV4RVRhLUtCdTZEeG5qSGVmdnlIdw?oc=5",
-   "f": "Forbes Brasil",
-   "d": "2026-12-23",
-   "r": ""
   }
  ],
  "xangai": [
@@ -885,17 +878,17 @@
    "r": ""
   },
   {
-   "t": "Koreans Become Shanghai's Largest Group of Foreign Tourists",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXBZdnpHZnRrcF91OE5hQVJUZWh4ME84MlV2anROVWJLRGFUMjdhbE56VmZxSVBsMkkxbjdmUDJwMFQ5eFFtaWl2OGxiZnA1eU04X0pWQ2gtam1IeTBDWlhwLTlvZE1BaDhKVVFxNmNINTBVY0JQcUlzUzRadnNpM2IzZVBpS0Q1VlpLdUxJN0FlNXEtLUdJYVdOWXBkN3hGMlE?oc=5",
-   "f": "Seoul Economic Daily",
-   "d": "2026-12-27",
-   "r": ""
-  },
-  {
    "t": "Campus salon guides intl students to Shanghai multilingual service portal",
    "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15VWxpWHpyRW4tZHU2Y3dFUm03U3hWQ2VJel96SFRRQzJBTDhGT3BheG8yR1RqX0UzSW8xNExPaXB2T21wX2Z3a2NNU25kVG14MWVNZkEtTHVuRUlMdEs0?oc=5",
    "f": "上海交通大学 新闻网",
    "d": "2026-12-22",
+   "r": ""
+  },
+  {
+   "t": "China to issue 'K-visa' to attract foreign talent in the IT sector",
+   "l": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XZDR3VUdlVlpNazFTSWV2SWNhWGh5cUFXY18wcU5TYWhxWVJZUERadXRnSFRlX08tdm5xb0QwcmNKZFZxODM4Wkp5dHFBVl9RbUJjXzBmV2lhczdQcU40V0J1LUtDWlhldGVIVktENklnM1JsdHBUbTB4MFk?oc=5",
+   "f": "TechPana",
+   "d": "2026-12-20",
    "r": ""
   }
  ]
