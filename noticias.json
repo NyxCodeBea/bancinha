@@ -1,5 +1,5 @@
 {
- "em": "2027-01-01T17:17:11+00:00",
+ "em": "2027-01-01T17:54:23+00:00",
  "tec": [
   {
    "t": "Bacterial debris can reset cells' internal clocks",
@@ -7,6 +7,13 @@
    "f": "Ars Technica",
    "d": "2027-01-01",
    "r": "In nearly every cell in the human body, a handful of proteins rise and fall in a cycle that takes about 24 hours and acts as an internal clock. These cellular clocks stay matched to the outside world by taking cues from things like light, temperature, and mealtimes. Now, a team led by biologists Priya Crosby and Jacqueline Kimmey at the University..."
+  },
+  {
+   "t": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "l": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "f": "The Verge",
+   "d": "2027-01-01",
+   "r": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]"
   },
   {
    "t": "China propõe lei para controlar riscos extremos da IA",
@@ -226,13 +233,6 @@
    "r": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or countering flagrant AI abuse,..."
   },
   {
-   "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-   "l": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-   "f": "The Verge",
-   "d": "2026-12-30",
-   "r": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]"
-  },
-  {
    "t": "Diretor da Meta pede desculpas após chamar humanos de 'retardados' e dizer que IA vai substituí-los",
    "l": "https://g1.globo.com/tecnologia/noticia/2026/12/30/diretor-da-meta-pede-desculpas-apos-chamar-humanos-de-retardados-e-dizer-que-ia-vai-substitui-los.ghtml",
    "f": "G1",
@@ -291,6 +291,13 @@
  ],
  "brasil": [
   {
+   "t": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
+   "l": "https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "O ministro Luiz Fux , do STF (Supremo Tribunal Federal), propõe extinguir as duas turmas da corte, ampliar as restrições às decisões individuais dos ministros e transferir para a primeira instância a execução das penas impostas pelo tribunal. Leia mais (01/01/2027 - 14h46)"
+  },
+  {
    "t": "PT terá os maiores orçamentos em 2027, mas Centrão ficará com ministérios mais recheados de emendas",
    "l": "https://www.estadao.com.br/politica/pt-maiores-orcamentos-centrao-ministerios-emendas/",
    "f": "Estadão",
@@ -305,7 +312,7 @@
    "r": "O presidente Luiz Inácio Lula da Silva (PT) vetou nesta quinta-feira (31) uma regra da Lei de Diretrizes Orçamentárias (LDO) de 2027 que previa que o Executivo arcasse sozinho com contingenciamento de gastos feitos para levar o resultado das contas públicas ao centro da meta fiscal. Com isso, Legislativo, Judiciário, Ministério Público da União e Defensoria Pública da União também poderão ter..."
   },
   {
-   "t": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodkas",
+   "t": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodcas",
    "l": "https://www1.folha.uol.com.br/poder/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
    "f": "Folha",
    "d": "2027-01-01",
@@ -459,13 +466,6 @@
    "r": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões de quimioterapia. Anunciada para o Ministério do Desenvolvimento Social, ela contou em vídeo que a operação não deixou vestígios da doença e que a última sessão ocorreu em dezembro...."
   },
   {
-   "t": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "A deputada federal Gleisi Hoffmann ( PT ), futura ministra do Desenvolvimento Social, disse nas redes sociais nesta quinta-feira (31) que retirou um tumor do intestino e que encerrou uma sequência de quimioterapia. Leia mais (12/31/2026 - 16h12)"
-  },
-  {
    "t": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
    "l": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
    "f": "G1",
@@ -576,16 +576,30 @@
    "f": "Agência Senado",
    "d": "2026-12-30",
    "r": "O presidente da República, Luiz Inácio Lula da Silva, sancionou sem vetos nesta terça-feira (29) a lei que estabelece novos parâmetros de segurança e saúde para os motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade competente, serão adotadas como referência para as características construtivas e técnicas dos veículos, sem prejuízo das demais normas de segurança e saúde no trabalho. A Lei 15.618, de 2026, que altera o Código de Trânsito Brasileiro (CTB), foi publicada no Diário Oficial da União (DOU) desta quarta-feira (30) e já está em vigor. A norma teve origem no Projeto de Lei (PL) 1.134/2025, do deputado federal Reginaldo Lopes (PT-MG), aprovado pelo Senado em 8 de dezembro, sob a relatoria do senador Laércio Oliveira (PP-SE). Segundo o relator, a medida é especialmente relevante para o setor agropecuário. No transporte de cargas dentro das propriedades rurais, em áreas não abertas à circulação pública, como no deslocamento da safra do campo até o armazém, caminhões e máquinas agrícolas podem transportar cargas com peso ou dimensões..."
-  },
-  {
-   "t": "EBC terá programação especial para cobertura da posse e de shows",
-   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ebc-tera-programacao-especial-para-cobertura-da-posse-e-de-shows",
-   "f": "Agência Brasil",
-   "d": "2026-12-30",
-   "r": "A Empresa Brasil de Comunicação (EBC) prepara uma programação especial para a próxima terça-feira (5), quando acontece a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. A partir das 8h, a TV Brasil abre a cobertura ao vivo, acompanhando as solenidades oficiais até por volta das 14h30. Notícias relacionadas: EBC esclarece Justiça sobre a transmissão da posse presidencial. Planalto afirma que segurança para a posse de Lula está garantida. À noite, a partir das 20h, a emissora e a Rádio Nacional transmitem os shows do Festival do Brasil, direto da Esplanada dos Ministérios. Cobertura da posse A cobertura da cerimônia terá apresentação dos jornalistas Guilherme Portanova e Lara Fonseca na TV, um especial jornalístico com todos os detalhes da posse, que também será disponibilizado para as emissoras da Rede Nacional de Comunicação Pública (RNCP). O programa terá reportagens, entrevistas, entradas ao vivo de repórteres em diferentes pontos de Brasília e a participação de comentaristas especializados em ciência política, história política brasileira e..."
   }
  ],
  "mundo": [
+  {
+   "t": "Cubanos começam 2027 com apreensão após ataque dos EUA; regime reforça presença militar",
+   "l": "https://www1.folha.uol.com.br/mundo/2027/01/cubanos-comecam-2027-com-apreensao-apos-ataque-dos-eua-regime-reforca-presenca-militar.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "Cubanos começaram o ano de 2027 nesta sexta-feira (1º) em estado de alerta e com a segurança reforçada após o ataque dos Estados Unidos contra a ilha . Segundo relatos de agências internacionais, a capital, Havana, vivia um clima de tensão diante do temor de uma nova ofensiva americana. Leia mais (01/01/2027 - 14h42)"
+  },
+  {
+   "t": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "l": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+  },
+  {
+   "t": "Aeroporto da era nazista vira centro de disputa por moradias em Berlim",
+   "l": "https://www.dw.com/pt-br/aeroporto-da-era-nazista-vira-centro-de-disputa-por-moradias-em-berlim/a-80332303?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Transformado em parque, antigo terminal divide opiniões entre defensores da preservação ambiental e partidários da construção de milhares de apartamentos."
+  },
   {
    "t": "Powerful storm threatens second tornado near Los Angeles",
    "l": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -606,13 +620,6 @@
    "f": "BBC",
    "d": "2027-01-01",
    "r": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
-  },
-  {
-   "t": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodkas",
-   "l": "https://www1.folha.uol.com.br/mundo/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
-   "f": "Folha",
-   "d": "2027-01-01",
-   "r": "Um quadro bordado de fios de seda com a imagem oficial do presidente Luiz Inácio Lula da Silva (PT) . Esse foi um dos cerca de 30 presentes dados pela China ao petista neste mandato, o país que mais presenteou o chefe do Executivo brasileiro ao longo dos últimos quatro anos. Leia mais (01/01/2027 - 13h00)"
   },
   {
    "t": "Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
@@ -655,13 +662,6 @@
    "f": "Folha",
    "d": "2027-01-01",
    "r": "O ex-líder de Cuba Raúl Castro afirmou, nesta sexta-feira (1º), que a ilha superará \"todos os obstáculos\", em suas primeiras declarações públicas desde o ataque dos Estados Unidos contra Havana . Leia mais (01/01/2027 - 10h11)"
-  },
-  {
-   "t": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "l": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2027-01-01",
-   "r": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
   },
   {
    "t": "Metas para 2027? Veja seis dicas de como cumpri-las",
@@ -718,13 +718,6 @@
    "f": "BBC",
    "d": "2027-01-01",
    "r": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
-  },
-  {
-   "t": "Alemanha: réveillon tem mais de 400 prisões e 2 mortos por fogos",
-   "l": "https://www.dw.com/pt-br/alemanha-réveillon-tem-mais-de-400-prisões-e-2-mortos-por-fogos/a-80330778?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2027-01-01",
-   "r": "Noite de Ano-Novo foi mais uma vez marcada por fogos lançados contra pedestres e equipes de emergência, incêndios e feridos por artefatos pirotécnicos."
   },
   {
    "t": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
@@ -856,22 +849,15 @@
   },
   {
    "t": "Ano novo, regras novas: o que muda para brasileiros que querem a cidadania portuguesa",
-   "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmhVRG1lcVkwR0RNUnVWV0FhRzlfc21rVXhQSTl2MlEzXzlGVkRKSFNPeHd4YllhVkVyWGdjeG04SnVQdlQ5OFNUZFpyQ1NrZ1RRZS1vb3F6ZlJqNHJMV1hpRnBwODAwaHZGa004Sk5EcVR1Y3Y4R3dfeF9FcXc1cl9nOFZqcVRnTGNJaVlEZS1sVlNBTzhOU1AzSGxmb200VGJKbEpicjc3ZHZ0d0NxaVYxX05VZGlaR2ZnQ2pkcDNZSVVzRG1jcUdXZw?oc=5",
+   "l": "https://www.publico.pt/2026/12/31/publico-brasil/noticia/ano-novo-regras-novas-muda-brasileiros-querem-cidadania-portuguesa-2199917",
    "f": "Público",
    "d": "2026-12-31",
-   "r": ""
+   "r": "Diversas mudanças estão no horizonte para 2027: quem pedir a nacionalidade terá de comprovar renda, ler uma declaração e passar por provas que ainda não têm data, formato nem preço definidos."
   },
   {
    "t": "Violência contra imigrantes, manifestantes e jornalistas marca fim de ano em Portugal",
    "l": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVUNpRmh0S1BOaV8tVjdHZWFMSDEwRjFlSUJZMGZ0dG1zMWJyVW1vY0NLSnVQZnNvclZ5eVZnSXVwS3RTbkUxNnFzczhzSk5ZWWlhTEY0TlA1ZnU5V2REOWlKYW5ybzZpTExXZzRWQ285czZ6c1YzbE5oOUQtd3dpbHJnbUtva2lBR2VPOFUzVmxfcTNrdzU3ZGZQQmVNOTRYczBVVUpucXlmR05KdXhlb1FYNE1jcnVsMmtwNjB3OXdtd0ZwN3ZLeVhwdnNSbW1MTTZMTUZnY3BzMkRLMzA1ZThn0gHwAUFVX3lxTFA1cnRWQnB4TXNZUVdTcWM3NVFBUk9LQl9sOUNRV2FnbkpJMWFOaDFrTF95SHdGbTN4UXcwcWM3MHJBYjM2NUtWcldCY0o4dm9aVEVZTjJqd1ZvY1hyTlc1TVYzWGlEazhvZ2txMWdmdS1zY3lFUmNrd0lheHY1RkVjdnA0dmdGeEthaW51MEN6UmxNSE1Fb182eWpUUUsza05QVjRJTjN1WndESmJEaXdFZ29OWHhlNmRSN2pjZkloYTdEXzRZaXNSUVFPdjQzcHozRUFaNXpVM25waXNTNFhGOThERTFQWE5vUXNrUG5LSg?oc=5",
    "f": "O GLOBO",
-   "d": "2026-12-31",
-   "r": ""
-  },
-  {
-   "t": "Portugal reforça política de imigração e brasileiros devem ficar atentos às exigências de vistos",
-   "l": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNbXpFWkhFaU5IMjNaZEZDdzB5Q0M4RXNvUHI3VHpENDZ0cXl4OEo3ZXAzODRKRkRsRERHRUQwVVA0YW43YlNpM014MVpMU2JveVRCMmFHc2Y0N21jNHNNM05nXzNEZzVTdThPRHhPZDdtX3BTRERiLXBCQ0NFLWE4Y3FTcnE3TldYR2ZRY0ZCX3BsTEtmNExoNnN1U3lQanV6Y0xDVkJzcUx6T09PZ2Q3ZGNCek1QbmEzekk0dm1FZDJYdm54VnJOaE91MVBPbmlTYVEtT1k3dGM4SlM0di0xZGdVSDB6cXA2Q2VaNWZTMTJGLXJOdFVxNjdwSVJmSnJZVE4yWUVTOENuSFJYWExvMEhvODNZQQ?oc=5",
-   "f": "R7 Entretenimento",
    "d": "2026-12-31",
    "r": ""
   },
@@ -890,6 +876,13 @@
    "r": ""
   },
   {
+   "t": "Portugal reforça política de imigração e brasileiros devem ficar atentos às exigências de vistos",
+   "l": "https://entretenimento.r7.com/vivaavida/prisma/passaporte-para-o-mundo/portugal-reforca-politica-de-imigracao-e-brasileiros-devem-ficar-atentos-as-exigencias-de-vistos-para-2027-31122026/",
+   "f": "R7 Entretenimento",
+   "d": "2026-12-30",
+   "r": "Ampliação da documentação criminal e indefinição sobre a retomada do visto para procura de trabalho exigem planejamento ..."
+  },
+  {
    "t": "Cidadania italiana: falhas nos consulados levam reforma de volta à Corte Constitucional",
    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdklBWGNvRi0wRHlkT3NoNDQ2S3h4Njk0alpfcVZ4RjlmU2ZVWXQ2OXhHOTNUM3g0UzRPNDZzS1JDaWxESk5haFZCc3g3Z09RbkdWQkFNd0hjc1F3ZDcxTFVCV09wck9BMlNJVEZIX2ZSclBwcVlSSjlwX3pyeXBvdnJjU19kYXVHQ3dab0NTZjE?oc=5",
    "f": "Italianismo",
@@ -898,10 +891,17 @@
   },
   {
    "t": "Imigração na Europa: o que mudou em 2026 e o que esperar de 2027",
-   "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHBKV0hIRnV1T09SR19ONFlMdm5VQlNkT2hzaDR0dVM2VzlJSmgxWHl6bEJKRmtIS2dSMkUzM1B1Z2cxRDVGOXUzbnA2bVhJcWxWdi1BNG9sVlhtNFJMUndFRXJ1a3N1QWd4QjNFUzd6RjdNRXlqYXdaZHJxUm9FQmxrMHJmdExVczBoR0tld3hRZXYzaWJQaGhrNm1HQUluVURid3hYT19lVWxN?oc=5",
-   "f": "Portal Revista Kdea 360",
+   "l": "https://jornaldeararaquara.com.br/imigracao-na-europa-o-que-mudou-em-2026-e-o-que-esperar-de-2027/",
+   "f": "Jornal de Araraquara",
    "d": "2026-12-29",
-   "r": ""
+   "r": "Portal de notícias local de Araraquara SP. Equipe profissional pronta para manter seus leitores bem informados."
+  },
+  {
+   "t": "A vida na corda bamba: imigração, burocracia e a narrativa da culpa em Portugal",
+   "l": "https://www.avante.pt/pt/2770/emdestaque/186260/A-vida-na-corda-bamba-imigração-burocracia-e-a-narrativa-da-culpa-em-Portugal.htm",
+   "f": "Avante!",
+   "d": "2026-12-29",
+   "r": "Enquanto o País discute se os imigrantes «roubam» vagas nos hospitais ou nas escolas, milhares de trabalhadores imigrantes vivem num limbo administrativo que os impede de arrendar casa, assinar contra ..."
   },
   {
    "t": "Brasileiros aguardam a volta do visto de procura de trabalho em Portugal",
@@ -911,18 +911,18 @@
    "r": ""
   },
   {
-   "t": "Aperto na cidadania na Europa expõe filhos de brasileiros sem nacionalidade",
-   "l": "https://news.google.com/rss/articles/CBMickFVX3lxTE04RFgzbzktT2NMSmViTFV1a0RCTmpLZnFkVGhLWGcxQ21OSDNjdWhiUVNCN0xueDZoeFRFeUttOVI3cTRqbGQ5Rk5XbzFkTGlONkNVZlAzWmMwaWMtRmIzNHNvLTlMQy1nNGUyWG01S2pIdw?oc=5",
-   "f": "Italianismo",
+   "t": "Fundada por portugueses em 1576, esta capital africana fala a nossa língua, dispensa visto de turista para brasileiros e tenta entrar no mapa do turismo",
+   "l": "https://www.correiobraziliense.com.br/cbradar/fundada-portugueses-1576-esta-capital-africana-fala-nossa/",
+   "f": "Correio Braziliense",
    "d": "2026-12-29",
-   "r": ""
+   "r": "Luanda, capital de Angola, fala português e não exige visto de turista de brasileiros. Veja a história, as regras de entrada e os cuidados."
   },
   {
-   "t": "Golden Visa em Portugal tem novas regras que podem mudar perfil dos investimentos",
-   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLVplRzBLZTl1Mi1BOEgzaDVRYUdXQUVRcHJyc2VtWlBvWkVSVFlvOThUUHlDdTJnYlh3cFNVbnRaNldDQ29zZklvS2llUFdneDJDdHByMjZJM3lGZlFwaExIMWxrZGk4OWFNb3ZDZ09pR3J6Y2FtUHQyd3JqSF9POWlTZW5vUUJiUjQ4TmNoR08xemNCQzdvWWI1Z3M5Ri1mbHd4bF9lbTFXa0hCX0pJRXRzYzk1Y1lzd3BWQy1qRENsTW1rM3fSAcsBQVVfeXFMTjlITmtrZHNOVVBzX3puMkFHRUhleHRYb0Npajlta01EWDduZlNiTVphZzJyUHRYQWxYMHhFd2hyMmJIN1RPa3pSZWpGcFZnNnNsaUxTRVJpNEExc2c4YTViV1RWSzg5bElkdEM4RFh1cnQ0R0g5M2NLREM1Ukx6Y0V6Y05zTlNMLVhKaTFjNUZleG1WMmxySVFSd1B4ZDF4ZkpUNXJUS1VJbHowVUtHSUExcW5NWGRhVFVpNFF6bnV3VDA3bF8zcHBxZE0?oc=5",
-   "f": "InfoMoney",
+   "t": "Aperto na cidadania na Europa expõe filhos de brasileiros sem nacionalidade",
+   "l": "https://italianismo.com.br/brasileiros-sem-nacionalidade-europa/",
+   "f": "Italianismo",
    "d": "2026-12-29",
-   "r": ""
+   "r": "Diplomatas identificam crianças e jovens sem cidadania do país onde nasceram e sem registro nos consulados do Brasil."
   },
   {
    "t": "Golden visa em 2026: Portugal sobe prazo de cidadania para 10 anos",
@@ -932,11 +932,18 @@
    "r": ""
   },
   {
-   "t": "Espanha se prepara para novo governo e futuro da dupla cidadania com Itália é incerto",
-   "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kSzN4Tzd1SGxrdnJ6ME45QmtrX0pvdERrc1JXaGxQOHJma2dtUjY5VFMwNlNGWUdaREViMkxSRDlvSVhnRXZyaU43UjJfdTJYakk0a1Z1ZUZ2bHA0SC1Xb2NnbFhfRnZ5b1NEbU1DZzNtRjNxbHZEZWlzQQ?oc=5",
-   "f": "Italianismo",
-   "d": "2026-12-28",
-   "r": ""
+   "t": "Portugal acumula quase 700 mil pedidos de nacionalidade à espera de decisão",
+   "l": "https://www.panrotas.com.br/mercado/destinos/2026/12/portugal-acumula-quase-700-mil-pedidos-de-nacionalidade-a-espera-de-decisao_234742.html",
+   "f": "PANROTAS",
+   "d": "2026-12-29",
+   "r": "Dimensão da fila voltou ao debate público após petição sobre cumprimento dos prazos legais - Confira na íntegra no Portal PANROTAS!"
+  },
+  {
+   "t": "Golden Visa em Portugal tem novas regras que podem mudar perfil dos investimentos",
+   "l": "https://www.infomoney.com.br/minhas-financas/golden-visa-em-portugal-tem-novas-regras-que-podem-mudar-perfil-dos-investimentos/",
+   "f": "InfoMoney",
+   "d": "2026-12-29",
+   "r": "Mudanças atingem mercado de fundos de cerca de 2 bilhões de euros e podem estimular antecipação de pedidos de residência por investidores brasileiros ..."
   }
  ],
  "xangai": [
