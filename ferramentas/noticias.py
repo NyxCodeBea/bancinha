@@ -7,6 +7,10 @@ from email.utils import parsedate_to_datetime
 def google(q, br=True):
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q, **({"hl": "pt-BR", "gl": "BR", "ceid": "BR:pt-419"} if br else {"hl": "en-US", "gl": "US", "ceid": "US:en"})})
 
+# O Google Notícias só manda o título. O Bing manda também um pedaço do texto, e a Filó precisa dele para explicar sem adivinhar.
+def bing(q, br=True):
+    return "https://www.bing.com/news/search?" + urllib.parse.urlencode({"q": q, "format": "rss", "qft": 'sortbydate="1"', **({"setlang": "pt-BR", "cc": "BR"} if br else {"setlang": "en-US", "cc": "US"})})
+
 # setor: (dias, máximo total, [(fonte, endereço, máximo por fonte, letras do resumo)])
 # Agência Brasil, Câmara e Senado são públicas e deixam reproduzir o texto: delas vem um pedaço maior.
 SETORES = {
@@ -38,10 +42,14 @@ SETORES = {
         ("DW Brasil", "https://rss.dw.com/rdf/rss-br-all", 8, 400),
         ("G1", "https://g1.globo.com/rss/g1/mundo/", 8, 400),
         ("Folha", "https://feeds.folha.uol.com.br/mundo/rss091.xml", 8, 400)]),
-    "europa": (14, 14, [("", google(q + " when:14d"), 40, 0) for q in (
+    "europa": (14, 16, [("", bing(q), 15, 500) for q in (
+        "visto Portugal brasileiros", "cidadania portuguesa brasileiros", "imigração Portugal AIMA", "visto Espanha brasileiros", "Alemanha visto trabalho brasileiros", "cidadania italiana brasileiros", "morar na Europa brasileiros visto", "nômade digital visto Europa", "ETIAS brasileiros")]
+        + [("", google(q + " when:14d"), 40, 0) for q in (
         "visto brasileiros (Portugal OR Espanha OR Alemanha)", "imigração Portugal AIMA", "imigração Espanha visto residência", "Alemanha visto trabalho estrangeiros",
         "brasileiros cidadania (Itália OR Portugal OR Espanha)", "Europa visto trabalho (Irlanda OR Itália OR Holanda OR França) brasileiros", "\"nômade digital\" visto Europa", "ETIAS OR Schengen brasileiros")]),
-    "xangai": (30, 14, [("", google(q + " when:30d", br), 40, 0) for q, br in (
+    "xangai": (30, 16, [("", bing(q, br), 15, 500) for q, br in (
+        ("Shanghai international students scholarship", False), ("Shanghai foreigners visa work", False), ("China K visa", False), ("China work permit foreigners", False), ("bolsa de estudos China brasileiros", True), ("visto China brasileiros", True))]
+        + [("", google(q + " when:30d", br), 40, 0) for q, br in (
         ("Shanghai (visa OR scholarship OR foreigners OR \"international students\")", False), ("China (\"K visa\" OR \"work permit\" OR \"foreign talent\")", False),
         ("China scholarship international students 2027", False), ("bolsa de estudos China brasileiros", True), ("China visto brasileiros", True), ("Xangai brasileiros estudar OR trabalhar", True))]),
 }
@@ -83,8 +91,10 @@ def ler(setor, nome, url, maximo, letras, dias):
         d = data(c.get("pubDate") or c.get("published") or c.get("date") or c.get("updated"))
         link = (c.get("link") or "").strip()
         if "redir.folha.com.br" in link and "*" in link: link = link.split("*", 1)[1]
+        if "bing.com/news/apiclick" in link: link = link.replace("http://", "https://", 1)
         if not d or not link.startswith("https://") or d > AGORA + timedelta(hours=6) or AGORA - d > timedelta(days=dias): continue
-        t, fonte = limpo(c.get("title"), 200), nome or limpo(c.get("source"), 40)
+        if "bing.com/news/apiclick" in link: link = (urllib.parse.parse_qs(urllib.parse.urlparse(link).query).get("url") or [""])[0].replace("http://", "https://", 1)
+        t, fonte = limpo(c.get("title"), 200), nome or limpo(c.get("source") or c.get("Source"), 40)
         if not nome and fonte and t.endswith(" - " + fonte): t = t[:-len(fonte) - 3]
         if not t or (setor in FILTRO and not FILTRO[setor](t)): continue
         r = max((limpo(c.get(k), letras) for k in ("subtitle", "description", "summary", "encoded")), key=len) if letras else ""
@@ -109,7 +119,9 @@ for setor, (dias, total, fontes) in SETORES.items():
         fica = []
         for x in itens:
             p = palavras(x["t"])
-            if not any(parecida(p, q) for _, q in fica): fica.append((x, p))
+            igual = next((i for i, (_, q) in enumerate(fica) if parecida(p, q)), None)
+            if igual is None: fica.append((x, p))
+            elif x["r"] and not fica[igual][0]["r"]: fica[igual] = (x, p)
         itens = [x for x, _ in fica]
     for x in itens: del x["_"]
     novo[setor] = itens[:total] or velho.get(setor, [])
