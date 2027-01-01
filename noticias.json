@@ -1,6 +1,20 @@
 {
- "em": "2027-01-01T13:58:51+00:00",
+ "em": "2027-01-01T16:36:59+00:00",
  "tec": [
+  {
+   "t": "Meet the NSA's top secret hidden figures: the Queens of Code",
+   "l": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+   "f": "Ars Technica",
+   "d": "2027-01-01",
+   "r": "Ask someone to name a historical female computer scientist and they'll likely point to Ada Lovelace, Grace Hopper, or Margaret Hamilton . Very few people would cite Dottie Toplitzky Blum, Virginia Jenkins Riley, or Nancy Welker, all of whom worked for the US National Security Agency (NSA) as computer programmers during the 1960s, 1970s, and 1980s...."
+  },
+  {
+   "t": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "l": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "f": "Ars Technica",
+   "d": "2027-01-01",
+   "r": "We haven't seen much about the second season of Ahsoka since the first teaser dropped during last summer's D23 fan event. Disney+ chose to ring in the new year by dropping a full trailer for the eight-episode season and it looks like S2 is going to be action-packed. (Spoilers for S1 below.) Previously : The Jedi Padawan of Anakin Skywalker, Ahsoka..."
+  },
   {
    "t": "Strange prehistoric squid was the chunkiest of its kind",
    "l": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
@@ -72,13 +86,6 @@
    "r": "People living in the Amazon sometimes dig up strange lumps while planting their gardens or walking forest trails. They are dark on the outside, pale inside, and soft when they first come out of the ground. Locals call them pães-de-índio, “indigenous breads,” and some say they're good to eat if you slice them and fry them in a pan. For decades,..."
   },
   {
-   "t": "The best cars Ars Technica drove in 2026",
-   "l": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-   "f": "Ars Technica",
-   "d": "2026-12-31",
-   "r": "Well, folks, that’s once more around the sun as we move into the middle quarter of the 21st century. I don’t know if I’d describe 2026 as a banner year for the automobile, at least not here in the US. Domestic automakers continue to chase cheap returns from big, inefficient trucks and SUVs. And the various measures taken by the Trump..."
-  },
-  {
    "t": "2026’s biggest power play",
    "l": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
    "f": "The Verge",
@@ -98,13 +105,6 @@
    "f": "G1",
    "d": "2026-12-31",
    "r": "g1 no É de Casa: Veja como proteger seus dados em caso de roubo ou perda de celular 🍾 Vai curtir o Réveillon em algum show ou festa? Em meio à diversão, também surge a preocupação com a segurança dos pertences, especialmente do celular, que guarda uma série de informações pessoais. Por isso, o g1 reuniu dicas para proteger seu celular antes e..."
-  },
-  {
-   "t": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-   "l": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-   "f": "Ars Technica",
-   "d": "2026-12-30",
-   "r": "We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band's infamous \"drummer curse.\" One of Spinal Tap's drummers perished in a \"bizarre gardening accident\"; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just \"a..."
   },
   {
    "t": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
@@ -203,23 +203,58 @@
    "f": "Google",
    "d": "2026-12-29",
    "r": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
-  },
-  {
-   "t": "6 ways to stick to your 2027 resolutions with Search",
-   "l": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-   "f": "Google",
-   "d": "2026-12-28",
-   "r": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
-  },
-  {
-   "t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-   "l": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-   "f": "GitHub",
-   "d": "2026-12-28",
-   "r": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved..."
   }
  ],
  "brasil": [
+  {
+   "t": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+   "l": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "O presidente Luiz Inácio Lula da Silva (PT) vetou nesta quinta-feira (31) uma regra da Lei de Diretrizes Orçamentárias (LDO) de 2027 que previa que o Executivo arcasse sozinho com contingenciamento de gastos feitos para levar o resultado das contas públicas ao centro da meta fiscal. Com isso, Legislativo, Judiciário, Ministério Público da União e Defensoria Pública da União também poderão ter..."
+  },
+  {
+   "t": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodkas",
+   "l": "https://www1.folha.uol.com.br/poder/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "Um quadro bordado de fios de seda com a imagem oficial do presidente Luiz Inácio Lula da Silva (PT) . Esse foi um dos cerca de 30 presentes dados pela China ao petista neste mandato, o país que mais presenteou o chefe do Executivo brasileiro ao longo dos últimos quatro anos. Leia mais (01/01/2027 - 13h00)"
+  },
+  {
+   "t": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+   "l": "https://www.estadao.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
+   "f": "Estadão",
+   "d": "2027-01-01",
+   "r": "O ministro Luiz Fux , do Supremo Tribunal Federal (STF) , encaminhou ao presidente da Corte, ministro Edson Fachin , uma proposta de emenda ao Regimento Interno do STF na qual defende acabar com as turmas e limitar as decisões individuais do tribunal. O documento tem 91 páginas e propõe, entre outras mudanças, extinguir a Primeira e a Segunda Turmas do STF e concentrar no Plenário, físico ou..."
+  },
+  {
+   "t": "Pessimismo dos brasileiros com o ano novo bate recorde, diz Datafolha",
+   "l": "https://www.gazetadopovo.com.br/republica/pessimismo-dos-brasileiros-com-o-ano-novo-bate-recorde-diz-datafolha/",
+   "f": "Gazeta do Povo",
+   "d": "2027-01-01",
+   "r": "O percentual de brasileiros que acreditam que sua situação pessoal será pior em 2027 do que em 2026 chegou a 21%, segundo pesquisa Datafolha."
+  },
+  {
+   "t": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+   "f": "Agência Brasil",
+   "d": "2027-01-01",
+   "r": "A posse para o quarto mandato do presidente Luiz Inácio Lula da Silva, em Brasília, se aproxima. Pela primeira vez, a cerimônia cívico-popular será realizada em 5 de janeiro, e não no 1º dia do ano, em razão de mudanças na Constituição aprovadas em 2021. A Secretaria de Estado de Segurança Pública do Distrito Federal espera que cerca de 1 milhão de pessoas se reúnam na capital ao longo dos dias de programação, entre o réveillon e a data da cerimônia oficial. O cálculo é que o público alcance de 300 mil a 500 mil pessoas simultaneamente nos momentos de maior concentração, na Esplanada dos Ministérios, entre moradores do DF, visitantes, autoridades e profissionais da imprensa. De avião, em caravanas de ônibus e carros, os participantes começam a chegar à capital federal. Mas, uma dupla de gaúchos fez diferente. Na tarde do dia 31 de dezembro, o professor da Escola Técnica Mesquita de Porto Alegre, João Marcelo Pereira dos Santos, de 61 anos, e o ambientalista e educador popular, Antônio Pedro Figueiredo, de 68 anos, chegaram com suas bicicletas, após percorrerem cerca de 2 mil..."
+  },
+  {
+   "t": "Chefe da PRF já discute nomes para equipe e articula permanência no cargo no Lula 4",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2027/01/chefe-da-prf-ja-discute-nomes-para-equipe-e-articula-permanencia-no-cargo-no-lula-4.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "Diante da possível mudança nos comandos das corporações policiais no Lula 4, o atual diretor-geral da PRF ( Polícia Rodoviária Federal ), Antônio Fernando Souza, se articula para permanecer no cargo e já discute eventuais nomes para compor a nova equipe. Leia mais (01/01/2027 - 12h00)"
+  },
+  {
+   "t": "Conheça o Reels da Silva, personagem viral que ironiza os políticos influencers",
+   "l": "https://www.estadao.com.br/politica/conheca-o-reels-da-silva-personagem-viral-que-ironiza-os-politicos-influencers/",
+   "f": "Estadão",
+   "d": "2027-01-01",
+   "r": "Em um jingle viral, ele é chamado de “cara família” e promete emprego, moradia e combate à corrupção. Vestindo uma camiseta verde e amarela sob o terno, sorri no meio do povo e arrisca coreografias de funk. A cena rende milhões de visualizações nas redes sociais. A estética é familiar, mas é só um esquete. Se o Reels da Silva parece ser real, é por usar os mesmos chavões de políticos que existem,..."
+  },
   {
    "t": "Associação de prefeitos pede ao STF que inclua chefes de facções no indulto de Natal de Lula",
    "l": "https://www.gazetadopovo.com.br/republica/associacao-de-prefeitos-pede-ao-stf-que-inclua-chefes-de-faccoes-no-indulto-de-natal-de-lula/",
@@ -246,7 +281,7 @@
    "l": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
    "f": "Estadão",
    "d": "2027-01-01",
-   "r": "O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato não só com uma indicação pendente para o Supremo Tribunal Federal (STF) , mas também com três no Superior Tribunal de Justiça (STJ) e uma no Tribunal Superior Eleitoral (TSE) . Já no primeiro ano de mandato, serão abertas mais duas vagas no STJ e uma no TSE. Duas vagas também serão abertas no Superior Tribunal Militar (STM) ...."
+   "r": "BRASÍLIA — O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato não só com uma indicação pendente para o Supremo Tribunal Federal (STF) , mas também com três no Superior Tribunal de Justiça (STJ) e uma no Tribunal Superior Eleitoral (TSE) . Já no primeiro ano de mandato, serão abertas mais duas vagas no STJ e uma no TSE. Duas vagas também serão abertas no Superior Tribunal..."
   },
   {
    "t": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
@@ -326,32 +361,11 @@
    "r": "Se 2026 foi ano de gastos, eleição e polarização, 2027 deveria ser o de contenção, acomodação e união, mas será? Lula chega ao seu último mandato na Presidência com desafios enormes, num mundo conturbado, o ataque a Cuba pressionando as Américas e um Congresso cada vez mais dono do Orçamento – e do governo. As principais indicações de Lula para seu quarto mandato têm cara e nome, mas não são..."
   },
   {
-   "t": "Lula nomeia advogado do próprio filho para chefiar o Ministério da Justiça",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "O presidente Lula nomeou o advogado de seu filho para o Ministério da Justiça. Saiba como a escolha repercute na oposição e no STF em 2026."
-  },
-  {
    "t": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
    "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
    "f": "Folha",
    "d": "2026-12-31",
    "r": "O presidente do PSD , Gilberto Kassab , agora ministro das Cidades do governo Lula (PT), trata a filiação do senador Eduardo Gomes ( PL -TO) como certa e garante a aliados que a bancada do partido no Senado ficará com seis integrantes em 2027. Leia mais (12/31/2026 - 18h00)"
-  },
-  {
-   "t": "Alckmin escolhe delegado que comandou plano anticrime no ES como nº 2 do Ministério da Segurança",
-   "l": "https://www.estadao.com.br/politica/alckmin-escolhe-delegado-que-comandou-plano-anticrime-no-es-como-n-2-do-ministerio-seguranca-npr/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "BRASÍLIA — O vice-presidente da República, Geraldo Alckmin (PSB), escolheu Álvaro Rogério Duboc Fajardo como secretário-executivo do Ministério da Segurança Pública , pasta que ele vai chefiar a partir de 2027. O anúncio foi feito por meio de nota no site do Palácio do Planalto nesta quinta-feira, 31. Delegado aposentado da Polícia Federal, Duboc foi secretário de Estado de Economia e..."
-  },
-  {
-   "t": "Ex-assessor do Tribunal de Contas de MT desviou R$ 55 milhões em 3 anos, R$ 29 mil por dia, diz PF",
-   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ex-assessor-do-tribunal-de-contas-de-mt-desviou-r-55-milhoes-em-3-anos-r-29-mil-por-dia-diz-pf/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "A Polícia Federal descobriu que o ex-assessor jurídico comissionado do Tribunal de Contas de Mato Grosso , Gustavo Fernandes da Silva, desviou da Corte fiscal R$ 54,95 milhões entre 17 de janeiro de 2023 e 7 de outubro passado. Gustavo é alvo da Operação Tomada de Contas , investigação sobre esquema de peculato e corrupção que teria sido instalado no TCE-MT. A informação sobre os resgates..."
   },
   {
    "t": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
@@ -382,20 +396,6 @@
    "r": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada Gleisi Hoffmann (PT-PR) revelou nesta quinta-feira (31) que passou por uma cirurgia de emergência para a retirada de um tumor no intestino e concluiu, neste mês de dezembro, um tratamento com quimioterapia. Em vídeo publicado no Instagram, a petista afirmou que o tumor foi retirado integralmente, mas que, por precaução e em razão da..."
   },
   {
-   "t": "Acervo da Presidência ganha 36 obras de arte contemporâneas em 2026",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/acervo-da-presidencia-ganha-36-obras-de-arte-contemporaneas-em-2026.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "O acervo da Presidência, que reúne os itens do Palácio do Planalto e do Palácio da Alvorada , recebeu a doação de 36 obras de arte contemporâneas no ano de 2026. Leia mais (12/31/2026 - 15h00)"
-  },
-  {
-   "t": "Fonteles justifica renúncia no Piauí dizendo atender a chamado de Lula em ministério e pede confiança",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "O futuro ministro da Educação do governo Lula ( PT ), Rafael Fonteles (PT), justificou, nesta quinta-feira (31), sua decisão de trocar o Governo do Piauí, para o qual foi reeleito em outubro, pelo comando da pasta. Leia mais (12/31/2026 - 13h07)"
-  },
-  {
    "t": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
    "l": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
    "f": "G1",
@@ -408,13 +408,6 @@
    "f": "G1",
    "d": "2026-12-31",
    "r": "Logo depois que foi divulgada a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de manter a pena de 27 anos e três meses de prisão do ex-presidente Jair Bolsonaro, os aliados de Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) avaliaram que as candidaturas dos dois nomes da oposição ganham força na disputa contra Davi Alcolumbre (União-AP) pela presidência do Senado...."
-  },
-  {
-   "t": "Lewandowski será convidado para presidir comissão sobre reforma do Judiciário",
-   "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/lewandowski-sera-convidado-para-presidir-comissao-sobre-reforma-do-judiciario.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-titular do Ministério da Justiça, Ricardo Lewandowski, será convidado para presidir uma comissão especial que vai tratar sobre a reforma do Judiciário. A ideia é do advogado Marco Aurélio de Carvalho, que foi indicado nesta quarta-feira (30) para ser o ministro da Justiça no quarto mandato do presidente Lula. A pasta terá o desafio de..."
   },
   {
    "t": "Lula diz que buscará posto para Marina Silva a nível internacional",
@@ -506,23 +499,51 @@
    "f": "Agência Brasil",
    "d": "2026-12-30",
    "r": "A Empresa Brasil de Comunicação (EBC) prepara uma programação especial para a próxima terça-feira (5), quando acontece a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. A partir das 8h, a TV Brasil abre a cobertura ao vivo, acompanhando as solenidades oficiais até por volta das 14h30. Notícias relacionadas: EBC esclarece Justiça sobre a transmissão da posse presidencial. Planalto afirma que segurança para a posse de Lula está garantida. À noite, a partir das 20h, a emissora e a Rádio Nacional transmitem os shows do Festival do Brasil, direto da Esplanada dos Ministérios. Cobertura da posse A cobertura da cerimônia terá apresentação dos jornalistas Guilherme Portanova e Lara Fonseca na TV, um especial jornalístico com todos os detalhes da posse, que também será disponibilizado para as emissoras da Rede Nacional de Comunicação Pública (RNCP). O programa terá reportagens, entrevistas, entradas ao vivo de repórteres em diferentes pontos de Brasília e a participação de comentaristas especializados em ciência política, história política brasileira e..."
-  },
-  {
-   "t": "Áudio: Comissão de Constituição e Justiça analisou quase 300 matérias em 2026",
-   "l": "https://www12.senado.leg.br/noticias/audios/2026/12/comissao-de-constituicao-e-justica-analisou-quase-300-materias-em-2026",
-   "f": "Agência Senado",
-   "d": "2026-12-30",
-   "r": "Em 23 reuniões ao longo de 2026, a Comissão de Constituição, Justiça e Cidadania do Senado (CCJ) analisou mais de 280 matérias. Foram propostas de emenda à Constituição, projetos de lei, projetos de resolução e indicações de autoridade. Entre os destaques, a aprovação das PECs da Segurança Pública (PEC 18/2025) e do fim da jornada 6X1 (PEC 221/2019) e a rejeição da PEC da Blindagem (PEC 3/2021)."
-  },
-  {
-   "t": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
-   "l": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
-   "f": "Agência Senado",
-   "d": "2026-12-30",
-   "r": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) de terça-feira (29). A Lei 15.616, de 2026, entra em vigor um ano após a publicação e tem origem no projeto de lei (PL) 2.331/2022, do senador Nelsinho Trad (PSD-MS), aprovado pelo Senado em 9 de dezembro, com relatório do senador Eduardo Gomes (PL-TO). A legislação abrange serviços de vídeo sob demanda, como a Netflix, plataformas de compartilhamento de vídeos, como YouTube e TikTok, e serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham sede no exterior. Conteúdo nacional A cota de conteúdo nacional nos serviços de vídeo sob demanda começará em 2% na entrada em vigor da lei e aumentará 1,6 ponto percentual por ano até atingir 10%. Pelo menos metade da cota deverá ser preenchida por..."
   }
  ],
  "mundo": [
+  {
+   "t": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "l": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+  },
+  {
+   "t": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodkas",
+   "l": "https://www1.folha.uol.com.br/mundo/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "Um quadro bordado de fios de seda com a imagem oficial do presidente Luiz Inácio Lula da Silva (PT) . Esse foi um dos cerca de 30 presentes dados pela China ao petista neste mandato, o país que mais presenteou o chefe do Executivo brasileiro ao longo dos últimos quatro anos. Leia mais (01/01/2027 - 13h00)"
+  },
+  {
+   "t": "Jogador brasileiro Arthur Sales, do Mamelodi Sundowns, morre após choque de cabeça em treino",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/jogador-brasileiro-arthur-sales-do-mamelodi-sundonws-morre.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Morre jogador Arthur Salles, do Mamelodi Sundowns, aos 24 anos O jogador brasileiro Arthur Sales, do Mamelodi Sundowns, teve a morte anunciada nesta sexta-feira (1º). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Ele estava internado desde o dia 19 de dezembro após um choque de cabeça durante um treino. O clube havia informado que Sales passou por uma cirurgia de emergência logo..."
+  },
+  {
+   "t": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "l": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+  },
+  {
+   "t": "Ataques israelenses deixam mais de dez mortos em Gaza no 1° dia do ano",
+   "l": "https://www.dw.com/pt-br/ataques-israelenses-deixam-mais-de-dez-mortos-em-gaza-no-1°-dia-do-ano/a-80331868?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "Entre as vítimas estão sete integrantes de uma mesma família, incluindo uma criança de 4 anos. Mortes elevam para pelo menos 100 o número de palestinos mortos desde a posse do primeiro-ministro Gadi Eisenkot."
+  },
+  {
+   "t": "As war drags on, what are Russians' hopes and fears for 2027?",
+   "l": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+  },
   {
    "t": "Raúl Castro pede união em primeira manifestação após ataque dos EUA",
    "l": "https://www.dw.com/pt-br/raúl-castro-pede-união-em-primeira-manifestação-após-ataque-dos-eua/a-80331756?maca=bra-rss-br-all-1030-rdf",
@@ -615,13 +636,6 @@
    "r": "Da bicicleta ao carro voador: a revolução na China que atropela o ocidente Reprodução O presidente dos EUA, Donald Trump, sancionou uma lei que proíbe a importação, a fabricação e a venda de carros chineses nos Estados Unidos até pelo menos 2042, informou a Casa Branca. A decisão foi tomada depois que parlamentares manifestaram preocupação com questões de segurança nacional e com os empregos no..."
   },
   {
-   "t": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "l": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2027-01-01",
-   "r": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
-  },
-  {
    "t": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
    "l": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
    "f": "G1",
@@ -640,7 +654,7 @@
    "l": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "f": "BBC",
    "d": "2027-01-01",
-   "r": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
+   "r": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
   },
   {
    "t": "Ano de eleições decisivas pode ter profundo impacto na UE",
@@ -650,11 +664,11 @@
    "r": "França, onde Marine Le Pen lidera pesquisas, é a mais importante, mas também Itália, onde Georgia Meloni é desafiada à direita, e Polônia realizarão pleitos decisivos para equilíbrio de forças na UE."
   },
   {
-   "t": "Ataques de Israel matam 12 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
+   "t": "Ataques de Israel matam 15 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
    "l": "https://g1.globo.com/mundo/noticia/2027/01/01/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autoridades-palestinas.ghtml",
    "f": "G1",
    "d": "2027-01-01",
-   "r": "Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 12 pessoas na Faixa de Gaza nesta sexta-feira (1º), entre elas duas crianças, segundo autoridades palestinas. Disparos de artilharia atingiram uma casa e mataram sete pessoas, incluindo as duas crianças e uma..."
+   "r": "Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 15 pessoas na Faixa de Gaza nesta sexta-feira (1º), entre elas duas crianças, segundo autoridades palestinas. Disparos de artilharia atingiram uma casa e mataram sete pessoas, incluindo as duas crianças e uma..."
   },
   {
    "t": "Papa Leão XIV alerta contra a 'adoração do poder' em missa de Ano Novo",
@@ -662,13 +676,6 @@
    "f": "G1",
    "d": "2027-01-01",
    "r": "O Papa Leão 14 celebra uma missa para marcar o Dia Mundial da Paz na Basílica de São Pedro, no Vaticano. Remo Casilli / REUTERS O papa Leão XIV alertou contra a \"adoração do poder\" durante a missa de Ano Novo, nesta sexta-feira (1º), na Basílica de São Pedro, no Vaticano. Diante de centenas de fiéis, o pontífice afirmou que nem a busca pelo domínio sobre os outros nem o avanço tecnológico são..."
-  },
-  {
-   "t": "Ano Novo 2027: veja a virada no Brasil e no mundo",
-   "l": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
-   "f": "G1",
-   "d": "2027-01-01",
-   "r": "Ano Novo 2027: veja a virada no Brasil e no mundo Confira imagens e vídeos das celebrações de réveillon pelo mundo."
   },
   {
    "t": "Ataques de Israel matam nove pessoas em Gaza no primeiro dia do ano, diz Hamas",
@@ -682,7 +689,7 @@
    "l": "https://www1.folha.uol.com.br/mundo/2027/01/advogada-teria-usado-sexo-para-espionar-diplomatas-dos-eua-na-china.shtml",
    "f": "Folha",
    "d": "2027-01-01",
-   "r": "O Departamento de Justiça vem investigando como uma advogada que trabalhava para um importante escritório de advocacia americano usou secretamente o cargo para tentar comprometer diplomatas dos Estados Unidos em Pequim, envolvendo-se sexualmente com eles a mando da inteligência chinesa, segundo pessoas a par do caso. Leia mais (01/01/2027 - 04h00)"
+   "r": "O Departamento de Justiça vem investigando como uma advogada que trabalhava para um importante escritório de advocacia americano usou de forma secreta o cargo para tentar comprometer diplomatas dos Estados Unidos em Pequim, envolvendo-se sexualmente com eles a mando da inteligência chinesa, segundo pessoas a par do caso. Leia mais (01/01/2027 - 04h00)"
   },
   {
    "t": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
@@ -697,20 +704,6 @@
    "f": "BBC",
    "d": "2027-01-01",
    "r": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-  },
-  {
-   "t": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "l": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2027-01-01",
-   "r": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-  },
-  {
-   "t": "California's Rose Parade postponed for first time ever over relentless storm",
-   "l": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2027-01-01",
-   "r": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
   },
   {
    "t": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
@@ -734,25 +727,11 @@
    "r": "O governo Trump resgatou nesta quinta-feira (31) uma legislação anticomunista de 70 anos atrás, da era de forte perseguição à esquerda nos Estados Unidos , para potencialmente atingir apoiadores do regime de Cuba no país. Leia mais (12/31/2026 - 21h32)"
   },
   {
-   "t": "Avalanche deixa dezenas de mortos na Caxemira indiana",
-   "l": "https://www.dw.com/pt-br/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana/a-80328330?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Mais de 65 pessoas morrem e dezenas de casas foram soterradas após fortes nevascas. Mau tempo dificulta resgates em povoado isolado, enquanto moradores protestam contra demora no socorro."
-  },
-  {
    "t": "Trump diz a TV que foi informado de risco de drones de Cuba atingirem seu resort em Mar-a-Lago",
    "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml",
    "f": "Folha",
    "d": "2026-12-31",
    "r": "O presidente dos Estados Unidos , Donald Trump , disse em entrevista à emissora americana NBC News nesta quinta-feira (31) ter sido informado de que drones de Cuba poderiam ter como alvo sua residência em Mar-a-Lago, na Flórida. As informações teriam vindo, segundo ele, de inteligência obtida por Israel. Leia mais (12/31/2026 - 18h03)"
-  },
-  {
-   "t": "Relatório secreto conclui que Força Aérea dos EUA não estava preparada para guerra no Irã",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/relatorio-secreto-conclui-que-forca-aerea-dos-eua-nao-estava-preparada-para-guerra-no-ira.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Um estudo secreto encomendado pela Força Aérea dos Estados Unidos identificou uma série contundente de falhas de planejamento, definição de alvos e comunicação na fase inicial da guerra no Irã. Segundo o relatório, os problemas deixariam o país vulnerável diante de um adversário mais capaz, como a China. Leia mais (12/31/2026 - 16h47)"
   },
   {
    "t": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
