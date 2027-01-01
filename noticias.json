@@ -1,6 +1,34 @@
 {
- "em": "2026-12-31T16:20:03+00:00",
+ "em": "2027-01-01T11:30:37+00:00",
  "tec": [
+  {
+   "t": "AI is coming up with math that even experts find strange",
+   "l": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "f": "TechCrunch",
+   "d": "2026-12-31",
+   "r": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+  },
+  {
+   "t": "Engineer Turns Basic Computer Science Into a Family Board Game",
+   "l": "https://spectrum.ieee.org/computer-science-board-game",
+   "f": "IEEE Spectrum",
+   "d": "2026-12-31",
+   "r": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRADE: Member ALMA MATERS: Drexel University,..."
+  },
+  {
+   "t": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "l": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "f": "TechCrunch",
+   "d": "2026-12-31",
+   "r": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+  },
+  {
+   "t": "App e site da Caixa ficam fora do ar a poucas horas do fim das apostas da Mega da Virada",
+   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/31/app-da-caixa-sofre-instabilidade-nesta-quinta-feira.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "App da Caixa Reprodução/Caixa O site e o aplicativo da Caixa apresentam instabilidade nesta quinta-feira (31) e chegam a ficar fora do ar em alguns momentos. O problema ocorre a poucas horas do encerramento das apostas da Mega da Virada 2026, previsto para as 22h. Às 19h30, ao abrir o aplicativo, o usuário se deparava com a mensagem: \"Sala de..."
+  },
   {
    "t": "AI-powered approach could unlock more powerful magnets for fusion energy",
    "l": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
@@ -42,13 +70,6 @@
    "f": "G1",
    "d": "2026-12-31",
    "r": "Elon Musk , CEO da Tesla e da SpaceX e proprietário do X, anteriormente conhecido como Twitter, discursa durante o evento de lançamento do America.gov, um novo site governamental com inteligência artificial, organizado pelo National Design Studio, no Mellon Auditorium em Washington, DC, EUA, em 29 de setembro de 2026 REUTERS/Kylie Cooper Elon Musk..."
-  },
-  {
-   "t": "How Copenhagen charts a path forward for clean shipping",
-   "l": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-   "f": "MIT Technology Review",
-   "d": "2026-12-31",
-   "r": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of..."
   },
   {
    "t": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
@@ -142,34 +163,6 @@
    "r": "Foto de arquivo mostra a sede do Google na Califórnia, nos EUA Marcio Jose Sanchez/AP Um hacker ainda não identificado acessou e copiou os códigos de dois modelos de inteligência artificial (IA) do Gemini, informou o Google nesta terça-feira (29). Segundo a empresa, a invasão ocorreu nos dias 24 e 25 de dezembro em um ambiente de testes hospedado..."
   },
   {
-   "t": "Job titles of the future: Neural implant trainer",
-   "l": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-   "f": "MIT Technology Review",
-   "d": "2026-12-30",
-   "r": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body..."
-  },
-  {
-   "t": "Here are the climate highs and lows of 2026",
-   "l": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-   "f": "MIT Technology Review",
-   "d": "2026-12-30",
-   "r": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and..."
-  },
-  {
-   "t": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-   "l": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-   "f": "MIT Technology Review",
-   "d": "2026-12-30",
-   "r": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at the advances that we..."
-  },
-  {
-   "t": "VÍDEO: Veja as notícias mais inusitadas (e reais) de 2026, de estátua do Diabo a alerta de 'misantropia'",
-   "l": "https://g1.globo.com/tecnologia/noticia/2026/12/30/video-veja-as-noticias-mais-inusitadas-e-reais-de-2026-de-estatua-do-diabo-a-alerta-de-misantropia.ghtml",
-   "f": "G1",
-   "d": "2026-12-30",
-   "r": "As notícias mais inusitadas (e reais) de 2026 O ano de 2026 rendeu histórias incomuns. Uma estátua de 11 metros do diabo no Ceará, um padre que relatou conselhos a uma noiva para desistir do casamento e um candidato da Fuvest que usou palavras rebuscadas demais na redação estão entre os casos que chamaram a atenção. Neste vídeo, o g1 reúne cinco..."
-  },
-  {
    "t": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
    "l": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
    "f": "TechCrunch",
@@ -189,27 +182,6 @@
    "f": "IEEE Spectrum",
    "d": "2026-12-29",
    "r": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more wafers are at risk, suspect..."
-  },
-  {
-   "t": "XPeng CEO says humanoid robots could become more profitable than its cars",
-   "l": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-   "f": "TechCrunch",
-   "d": "2026-12-29",
-   "r": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
-  },
-  {
-   "t": "Teen Mentors Open the Door to STEM Research",
-   "l": "https://spectrum.ieee.org/teen-mentors-stem-research",
-   "f": "IEEE Spectrum",
-   "d": "2026-12-29",
-   "r": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free,..."
-  },
-  {
-   "t": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "l": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "f": "TechCrunch",
-   "d": "2026-12-29",
-   "r": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
   },
   {
    "t": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -238,71 +210,190 @@
    "f": "Google",
    "d": "2026-12-28",
    "r": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+  },
+  {
+   "t": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "l": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "f": "GitHub",
+   "d": "2026-12-28",
+   "r": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could produce similar symptoms, making troubleshooting difficult and recovery more complicated than it needed to be. GitHub's infrastructure has evolved..."
   }
  ],
  "brasil": [
+  {
+   "t": "Bolsonaristas criticam deputado do PL que disputa Câmara contra Motta",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2027/01/bolsonaristas-criticam-deputado-do-pl-que-disputa-camara-contra-motta.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "Deputados federais do PL têm feito críticas ao colega de bancada Luiz Philippe de Orleans e Bragança (PL-SP), candidato à Presidência da Câmara contra Hugo Motta ( Republicanos -PB). Leia mais (01/01/2027 - 06h00)"
+  },
+  {
+   "t": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
+   "l": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
+   "f": "Estadão",
+   "d": "2027-01-01",
+   "r": "O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato não só com uma indicação pendente para o Supremo Tribunal Federal (STF) , mas também com três no Superior Tribunal de Justiça (STJ) e uma no Tribunal Superior Eleitoral (TSE) . Já no primeiro ano de mandato, serão abertas mais duas vagas no STJ e uma no TSE. Duas vagas também serão abertas no Superior Tribunal Militar (STM) ...."
+  },
+  {
+   "t": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
+   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
+   "f": "Estadão",
+   "d": "2027-01-01",
+   "r": "Aliados da ex-ministra Marina Silva discutem um “prêmio de consolação” para a atual deputada, com a confirmação do ex-senador Jorge Viana (PT-AC) à frente do Meio Ambiente no quarto mandato do presidente Luiz Inácio Lula da Silva . Uma possibilidade em análise no Palácio do Planalto é criar, para acomodar a ex-ministra, o cargo de enviada especial para o Clima do governo, nos moldes do que o..."
+  },
+  {
+   "t": "Aliados de Lula e nomes da direita deixam o Senado após derrotas eleitorais",
+   "l": "https://www.gazetadopovo.com.br/republica/aliados-de-lula-e-nomes-da-direita-deixam-o-senado-apos-derrotas-eleitorais/",
+   "f": "Gazeta do Povo",
+   "d": "2027-01-01",
+   "r": "Conheça os 10 figurões derrotados na eleição para o Senado. Veja quem são os aliados de Lula e nomes da direita que deixam o Congresso na próxima legislatura."
+  },
+  {
+   "t": "Bancada da direita projeta ofensiva legislativa sobre anistia e regras do STF",
+   "l": "https://www.gazetadopovo.com.br/republica/bancada-da-direita-projeta-ofensiva-legislativa-sobre-anistia-e-regras-do-stf/",
+   "f": "Gazeta do Povo",
+   "d": "2027-01-01",
+   "r": "Conheça as prioridades da direita no Congresso em 2027, incluindo o projeto de anistia, mudanças no STF e a redução da maioridade penal para 16 anos."
+  },
+  {
+   "t": "Elmano de Freitas, no Ceará, enfrenta desafio de se desvincular da imagem de Camilo Santana",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/elmano-de-freitas-no-ceara-enfrenta-desafio-de-se-desvincular-da-imagem-de-camilo-santana.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "O governador reeleito do Ceará , Elmano de Freitas ( PT ), terá como desafio em seu segundo mandato criar uma identidade própria que vá além do padrinho político Camilo Santana (PT). Diante de um Ciro Gomes ( PSDB ) que tende a se recolher após a derrota nas urnas em primeiro turno, o petista também terá que lidar com o avanço da direita bolsonarista no estado. Leia mais (12/31/2026 - 23h00)"
+  },
+  {
+   "t": "Tarcísio 2 tem de investir R$ 342 mi por dia e cumprir uma promessa por semana para atender plano eleitoral",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/tarcisio-2-tem-de-investir-r-342-mi-por-dia-e-cumprir-uma-promessa-por-semana-para-atender-plano-eleitoral.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "O governador de São Paulo , Tarcísio de Freitas (Republicanos), começa o mandato que pretende cacifá-lo para a disputa pela Presidência com uma lista de 216 promessas para cumprir nos próximos quatro anos, segundo levantamento feito pela Folha a partir do plano de governo que ele apresentou à Justiça Eleitoral na campanha. Leia mais (12/31/2026 - 23h00)"
+  },
+  {
+   "t": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras para a distribuição de processos e investigações. O texto também prevê que decisões do Plenário tenham, em regra, o apoio de pelo menos seis dos onze ministros. Para conceder medidas..."
+  },
+  {
+   "t": "Daniel Vorcaro tem alta e deixa hospital em Brasília após dois dias internado com dores abdominais",
+   "l": "https://www.estadao.com.br/politica/daniel-vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-npr/",
+   "f": "Estadão",
+   "d": "2026-12-31",
+   "r": "BRASÍLIA — O ex-banqueiro Daniel Vorcaro teve alta hospitalar e deixou o DF Star de Brasília, onde estava internado havia dois dias após sentir dores abdominais, nesta quinta-feira, 31. A informação foi publicada inicialmente pelo portal g1 . “O Hospital DF Star informa que o paciente Daniel Vorcaro recebeu alta hospitalar. Deverá seguir o tratamento clínico para melhora dos sintomas. Aguardará o..."
+  },
+  {
+   "t": "10 figurões derrotados que não farão parte do Senado em 2027",
+   "l": "https://www.gazetadopovo.com.br/republica/10-figuroes-derrotados-que-nao-farao-parte-do-senado-em-2027/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "Dos 40 senadores que vão estrear no Senado, 16 são do PL e farão oposição ao presidente Lula. As outras 24 vagas estão pulverizadas entre 12 partidos. Elegeram três senadores cada o Novo, que também será oposição ao petista, o PP, o União Brasil, o MDB e o PT. Terão dois novos senadores o PSB e o Republicanos, e contarão com mais um senador PDT, PSD, Rede, Podemos e PSDB."
+  },
+  {
+   "t": "Cinco exemplos do Brasil que vai dando certo, e que poderiam nos inspirar para 2027",
+   "l": "https://www.estadao.com.br/politica/fernando-schuler/cinco-exemplos-do-brasil-que-vai-dando-certo-e-que-poderiam-nos-inspirar-para-2027/",
+   "f": "Estadão",
+   "d": "2026-12-31",
+   "r": "O que dá certo no Brasil? A provocação é uma constante para o colunista Fernando Schüler, que detalha, neste vídeo, alguns exemplos de projetos em execução pelo País que mostram que existem, sim, ilhas de excelência Brasil afora. Schüler destaca alguns programas e projetos em funcionamento no Brasil são modelos internacionais e poderiam inspirar, inclusive, governos dentro do próprio Brasil e a..."
+  },
+  {
+   "t": "Anistia, mudanças no STF e maioridade penal: os desafios da direita no Congresso",
+   "l": "https://www.gazetadopovo.com.br/republica/anistia-mudancas-no-stf-e-maioridade-penal-os-desafios-da-direita-no-congresso/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "Anistia aos condenados pelo 8 de janeiro, mudanças no STF e redução da maioridade penal estão entre as prioridades da direita no Congresso"
+  },
+  {
+   "t": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo?",
+   "l": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
+   "f": "Estadão",
+   "d": "2026-12-31",
+   "r": "Se 2026 foi ano de gastos, eleição e polarização, 2027 deveria ser o de contenção, acomodação e união, mas será? Lula chega ao seu último mandato na Presidência com desafios enormes, num mundo conturbado, o ataque a Cuba pressionando as Américas e um Congresso cada vez mais dono do Orçamento – e do governo. As principais indicações de Lula para seu quarto mandato têm cara e nome, mas não são..."
+  },
+  {
+   "t": "Lula nomeia advogado do próprio filho para chefiar o Ministério da Justiça",
+   "l": "https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "O presidente Lula nomeou o advogado de seu filho para o Ministério da Justiça. Saiba como a escolha repercute na oposição e no STF em 2026."
+  },
+  {
+   "t": "Vorcaro recebe alta hospitalar e retorna à Papudinha",
+   "l": "https://www.gazetadopovo.com.br/republica/vorcaro-recebe-alta-hospitalar-e-retorna-a-papudinha/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "Daniel Vorcaro recebeu alta hospitalar nesta quinta (31) e retorna à prisão, onde aguardará o resultado de uma biópsia."
+  },
+  {
+   "t": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "O presidente do PSD , Gilberto Kassab , agora ministro das Cidades do governo Lula (PT), trata a filiação do senador Eduardo Gomes ( PL -TO) como certa e garante a aliados que a bancada do partido no Senado ficará com seis integrantes em 2027. Leia mais (12/31/2026 - 18h00)"
+  },
+  {
+   "t": "Alckmin escolhe delegado que comandou plano anticrime no ES como nº 2 do Ministério da Segurança",
+   "l": "https://www.estadao.com.br/politica/alckmin-escolhe-delegado-que-comandou-plano-anticrime-no-es-como-n-2-do-ministerio-seguranca-npr/",
+   "f": "Estadão",
+   "d": "2026-12-31",
+   "r": "BRASÍLIA — O vice-presidente da República, Geraldo Alckmin (PSB), escolheu Álvaro Rogério Duboc Fajardo como secretário-executivo do Ministério da Segurança Pública , pasta que ele vai chefiar a partir de 2027. O anúncio foi feito por meio de nota no site do Palácio do Planalto nesta quinta-feira, 31. Delegado aposentado da Polícia Federal, Duboc foi secretário de Estado de Economia e..."
+  },
+  {
+   "t": "Em mensagem de fim de ano, Fachin defende “choque republicano” e limites à atuação dos Poderes",
+   "l": "https://www.gazetadopovo.com.br/republica/em-mensagem-de-fim-de-ano-fachin-defende-choque-republicano-e-limites-a-atuacao-dos-poderes/",
+   "f": "Gazeta do Povo",
+   "d": "2026-12-31",
+   "r": "Em mensagem de fim de ano, Fachin defende respeito aos limites constitucionais dos Poderes e fortalecimento da colegialidade no STF."
+  },
+  {
+   "t": "Ex-assessor do Tribunal de Contas de MT desviou R$ 55 milhões em 3 anos, R$ 29 mil por dia, diz PF",
+   "l": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ex-assessor-do-tribunal-de-contas-de-mt-desviou-r-55-milhoes-em-3-anos-r-29-mil-por-dia-diz-pf/",
+   "f": "Estadão",
+   "d": "2026-12-31",
+   "r": "A Polícia Federal descobriu que o ex-assessor jurídico comissionado do Tribunal de Contas de Mato Grosso , Gustavo Fernandes da Silva, desviou da Corte fiscal R$ 54,95 milhões entre 17 de janeiro de 2023 e 7 de outubro passado. Gustavo é alvo da Operação Tomada de Contas , investigação sobre esquema de peculato e corrupção que teria sido instalado no TCE-MT. A informação sobre os resgates..."
+  },
+  {
+   "t": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
+   "l": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões de quimioterapia. Anunciada para o Ministério do Desenvolvimento Social, ela contou em vídeo que a operação não deixou vestígios da doença e que a última sessão ocorreu em dezembro...."
+  },
+  {
+   "t": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
+   "l": "https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "A deputada federal Gleisi Hoffmann ( PT ), futura ministra do Desenvolvimento Social, disse nas redes sociais nesta quinta-feira (31) que retirou um tumor do intestino e que encerrou uma sequência de quimioterapia. Leia mais (12/31/2026 - 16h12)"
+  },
+  {
+   "t": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política ambiental conduzida por Marina Silva e disse esperar contar com os conselhos da ex-ministra à frente da pasta. Em publicação no X, Viana declarou estar \"muito feliz e honrado\" com o..."
+  },
+  {
+   "t": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
+   "l": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
+   "f": "G1",
+   "d": "2026-12-31",
+   "r": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada Gleisi Hoffmann (PT-PR) revelou nesta quinta-feira (31) que passou por uma cirurgia de emergência para a retirada de um tumor no intestino e concluiu, neste mês de dezembro, um tratamento com quimioterapia. Em vídeo publicado no Instagram, a petista afirmou que o tumor foi retirado integralmente, mas que, por precaução e em razão da..."
+  },
+  {
+   "t": "Acervo da Presidência ganha 36 obras de arte contemporâneas em 2026",
+   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/acervo-da-presidencia-ganha-36-obras-de-arte-contemporaneas-em-2026.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "O acervo da Presidência, que reúne os itens do Palácio do Planalto e do Palácio da Alvorada , recebeu a doação de 36 obras de arte contemporâneas no ano de 2026. Leia mais (12/31/2026 - 15h00)"
+  },
   {
    "t": "Fonteles justifica renúncia no Piauí dizendo atender a chamado de Lula em ministério e pede confiança",
    "l": "https://www1.folha.uol.com.br/poder/2026/12/fonteles-justifica-renuncia-no-piaui-dizendo-atender-a-chamado-de-lula-em-ministerio-e-pede-confianca.shtml",
    "f": "Folha",
    "d": "2026-12-31",
    "r": "O futuro ministro da Educação do governo Lula ( PT ), Rafael Fonteles (PT), justificou, nesta quinta-feira (31), sua decisão de trocar o Governo do Piauí, para o qual foi reeleito em outubro, pelo comando da pasta. Leia mais (12/31/2026 - 13h07)"
-  },
-  {
-   "t": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o do PT, mas a distribuição desigual de espaços entre as siglas do grupo e em relação ao tamanho dos petistas no Congresso Nacional já é motivo de reclamações nos bastidores e ameaças de rebelião na votação de matérias mais..."
-  },
-  {
-   "t": "Moraes libera três irmãos de Michelle para passar o Réveillon com Bolsonaro",
-   "l": "https://www.gazetadopovo.com.br/republica/moraes-libera-tres-irmaos-de-michelle-para-passar-o-reveillon-com-bolsonaro/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Defesa de Bolsonaro alegou que os irmãos de Michelle não têm veículo próprio e que a oferta reduzida de transporte na madrugada representar"
-  },
-  {
-   "t": "Motta e Alcolumbre abusam do poder para se reeleger",
-   "l": "https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/motta-e-alcolumbre-abusam-do-poder-para-se-reeleger.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Os presidentes da Câmara e do Senado são dois entusiastas do fim da reeleição para chefes dos Executivos nas instâncias federal, estadual e municipal. Leia mais (12/31/2026 - 12h21)"
-  },
-  {
-   "t": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin , divulgou uma mensagem de fim de ano em que afirma que o Brasil precisa de um \"choque republicano\" e diz que a \"ética\" e o fortalecimento da colegialidade devem estar no centro da agenda da corte. Leia mais (12/31/2026 - 12h21)"
-  },
-  {
-   "t": "Lula prioriza indicados do Sudeste e terá ministro mais novo e ministra mais velha dos 4 governos",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Quando Benedita da Silva (PT-RJ) assumiu o Ministério da Assistência e Promoção Social, em janeiro de 2003, no primeiro governo do presidente Lula ( PT ), João Campos (PSB-PE) tinha nove anos. Leia mais (12/31/2026 - 12h00)"
-  },
-  {
-   "t": "Liderança da minoria na Câmara dos Deputados gera impasse no PL",
-   "l": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Um impasse no PL adiou a definição sobre a liderança da minoria na Câmara dos Deputados a partir do ano que vem. Leia mais (12/31/2026 - 12h00)"
-  },
-  {
-   "t": "STJ mantém preso torcedor do Bahia acusado de vazar operação policial",
-   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/stj-mantem-preso-torcedor-do-bahia-acusado-de-vazar-operacao-policial/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "O presidente do Superior Tribunal de Justiça (STJ) , ministro Luis Felipe Salomão , negou liberdade a um integrante de uma torcida organizada do Esporte Clube Bahia acusado de vazar informações sobre uma operação policial contra dirigentes da entidade. Segundo o Ministério Público da Bahia, o presidente, o vice-presidente e outros diretores da torcida organizada integrariam um grupo criminoso que..."
-  },
-  {
-   "t": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia",
-   "l": "https://www1.folha.uol.com.br/poder/2026/12/esquerda-comemora-decisao-de-moraes-de-manter-pena-de-bolsonaro-nikolas-diz-que-insistira-na-anistia.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Lideranças do PT e do PSOL comemoraram nas redes sociais a decisão do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), de negar a redução da pena do ex-presidente Jair Bolsonaro ( PL ) com base na Lei da Dosimetria . Leia mais (12/31/2026 - 11h49)"
   },
   {
    "t": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
@@ -312,25 +403,11 @@
    "r": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou, em uma mensagem de fim de ano, que a confiança da sociedade no Judiciário \"depende da conduta de seus integrantes\" e da \"integridade na administração de recursos públicos\". No texto, divulgado nesta quinta (31), no encerramento de 2026, o magistrado coloca a ética no centro da agenda do Judiciário e defende a..."
   },
   {
-   "t": "Governo Lula reduz desconto na gasolina e mantém desoneração até janeiro",
-   "l": "https://www.gazetadopovo.com.br/republica/governo-lula-reduz-desconto-na-gasolina-e-mantem-desoneracao-ate-janeiro/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "A redução do desconto na gasolina terá impacto fiscal de R$ 1,78 bilhão. Subsídios aos combustíveis já custaram cerca de R$ 75 bilhões."
-  },
-  {
    "t": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
    "l": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml",
    "f": "G1",
    "d": "2026-12-31",
    "r": "Logo depois que foi divulgada a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de manter a pena de 27 anos e três meses de prisão do ex-presidente Jair Bolsonaro, os aliados de Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) avaliaram que as candidaturas dos dois nomes da oposição ganham força na disputa contra Davi Alcolumbre (União-AP) pela presidência do Senado...."
-  },
-  {
-   "t": "PF prepara operação nacional para reforçar segurança da posse de Lula",
-   "l": "https://www.gazetadopovo.com.br/republica/pf-prepara-operacao-nacional-para-reforcar-seguranca-da-posse-de-lula/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Operação terá equipes antibombas, helicópteros e drones. Polícia Federal também reforçará o controle migratório em todo o país."
   },
   {
    "t": "Lewandowski será convidado para presidir comissão sobre reforma do Judiciário",
@@ -340,109 +417,11 @@
    "r": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-titular do Ministério da Justiça, Ricardo Lewandowski, será convidado para presidir uma comissão especial que vai tratar sobre a reforma do Judiciário. A ideia é do advogado Marco Aurélio de Carvalho, que foi indicado nesta quarta-feira (30) para ser o ministro da Justiça no quarto mandato do presidente Lula. A pasta terá o desafio de..."
   },
   {
-   "t": "Fachin acolhe pedido do governo Lula e suspende R$ 1,2 bilhão em precatórios",
-   "l": "https://www.gazetadopovo.com.br/republica/fachin-acolhe-pedido-do-governo-lula-e-suspende-r-12-bilhao-em-precatorios/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "AGU e Funai alegam que a Justiça expediu os precatórios antes do trânsito em julgado da execução. Governo prevê economia de R$ 15 bilhões."
-  },
-  {
-   "t": "Lula sanciona lei que cria taxa de até 3% para serviços de streaming",
-   "l": "https://www.gazetadopovo.com.br/republica/lula-sanciona-lei-que-cria-taxa-de-ate-3-para-servicos-de-streaming/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "Lula vetou a isenção da cota de obras brasileiras para plataformas de streaming com menos de 200 mil usuários ou mais de 700 títulos."
-  },
-  {
-   "t": "BRB suspende transações via Pix após invasão hacker",
-   "l": "https://www.gazetadopovo.com.br/republica/brb-suspende-transacoes-via-pix-apos-invasao-hacker/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "O BRB retomou parcialmente o recebimento via Pix, mas ainda não informou quando os clientes poderão voltar a fazer pagamentos."
-  },
-  {
-   "t": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
-   "l": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Reprodução/TV Mirante O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,89 por litro, será de R$ 0,79 por litro a partir do início de 2027. A decisão foi formalizada por meio de decreto presidencial publicado no..."
-  },
-  {
-   "t": "Split payment: alvo de críticas no Brasil, sistema semelhante já funciona em outros países; veja exemplos",
-   "l": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "drazen_zigic/Freepik Contestado por empresários no Brasil, o chamado \"split payment\", em criação para viabilizar o recolhimento de tributos sobre o consumo em tempo real para o governo, estados e municípios nas operações entre empresas e reduzir a sonegação fiscal, já é realidade em outros países, embora com características diferentes. 🔎 A principal crítica é que, ao separar imediatamente a parte..."
-  },
-  {
-   "t": "Presença recorde de idosos nas urnas reforça importância de eleitorado com histórico de mobilizações",
-   "l": "https://www.estadao.com.br/politica/presenca-recorde-de-idosos-nas-urnas-reforca-importancia-de-eleitorado-com-historico-de-mobilizacoes/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": ""
-  },
-  {
-   "t": "Posse será ‘a toque de caixa’ no Planalto, mas Lula pretende prestigiar Trabuco na Fazenda",
-   "l": "https://www.estadao.com.br/politica/coluna-do-estadao/posse-sera-a-toque-de-caixa-no-planalto-mas-lula-pretende-prestigiar-trabuco-na-fazenda/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "O presidente Luiz Inácio Lula da Silva fará uma posse “a toque de caixa” dos ministros do novo governo no Palácio do Planalto, mas deve prestigiar a cerimônia em que Luiz Carlos Trabuco , futuro titular da Fazenda, será empossado individualmente. A transmissão de cargo será no dia 7 de janeiro, às 9h30, segundo apurou a Coluna do Estadão/Broadcast Político . O governo ainda cuida dos detalhes. A..."
-  },
-  {
-   "t": "Ministério ‘anti-impeachment’ de Lula mostra que presidente sabe que terá último mandato turbulento",
-   "l": "https://www.estadao.com.br/politica/ricardo-correa/ministerio-anti-impeachment-de-lula-mostra-que-presidente-sabe-que-tera-ultimo-mandato-turbulento/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "Com todos os 41 nomes anunciados por Lula para o ministério de seu quarto mandato, é possível perceber que o presidente da República sabe a encrenca que o espera nos próximos quatro anos. A lista de nomes é mais “casca grossa” que nos mandatos anteriores, com escolhidos que farão parte de uma tropa de choque “anti-impeachment”, pintada para a guerra diante de um Parlamento difícil e de uma..."
-  },
-  {
-   "t": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-   "l": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "A ex-ministra do Meio Ambiente Marina Silva (Rede) usou as redes sociais na noite desta quarta-feira, 30, para rebater a declaração de Lula de que ela estaria cansada para continuar ocupando o cargo. A declaração foi feita após o presidente a deixar de fora do governo e confirmar Jorge Viana para a liderança da pasta. “Toda vez que eu fui presidente, eu convidei a Marina. Acho que ela está..."
-  },
-  {
-   "t": "Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Lula anuncia 21 nomes de novos ministros O presidente Luiz Inácio Lula da Silva (PT) concluiu nesta quarta-feira (30) a montagem dos ministérios do próximo governo. Lula reservou ao próprio partido a maior fatia dos ministérios de seu quarto mandato, que começa em janeiro de 2027. Dos 41 cargos do primeiro escalão, 19 serão ocupados por integrantes do PT. LISTA: veja quem são os 41 ministros do..."
-  },
-  {
-   "t": "Ministro Alexandre de Moraes rejeita diminuição da pena de Jair Bolsonaro",
-   "l": "https://www.gazetadopovo.com.br/republica/ministro-alexandre-de-moraes-rejeita-diminuicao-da-pena-de-jair-bolsonaro/",
-   "f": "Gazeta do Povo",
-   "d": "2026-12-31",
-   "r": "O ministro Alexandre de Moraes manteve a pena de 27 anos de Jair Bolsonaro, rejeitando benefícios da Lei da Dosimetria por considerar seu papel de liderança."
-  },
-  {
-   "t": "Marina rebate Lula após ficar fora do novo governo: 'Concordar que estou cansada seria concordar que cansei de viver'",
-   "l": "https://g1.globo.com/politica/noticia/2026/12/30/marina-rebate-lula-apos-ficar-fora-do-novo-governo.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Marina Silva rebate Lula após ficar fora de ministério A ex-ministra do Meio Ambiente Marina Silva rebateu, nesta quarta-feira (30), uma declaração do presidente Luiz Inácio Lula da Silva (PT) de que ela estaria cansada de ocupar o cargo. A manifestação ocorreu após Marina ficar de fora da equipe ministerial do quarto mandato do petista. Em uma publicação nas redes sociais, Marina afirmou que não..."
-  },
-  {
-   "t": "Flávio pede votos para Marinho para Presidência do Senado após Moraes manter pena de Bolsonaro",
-   "l": "https://www.estadao.com.br/politica/flavio-bolsonaro-pede-voto-aberto-marinho-senado-defende-impeachment-moraes-nprp/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "Flávio Bolsonaro (PL-RJ) pediu nesta quarta-feira, 30, que os senadores votem de forma aberta em Rogério Marinho (PL-RN) para a Presidência do Senado Federal. Em publicações no X, ele também criticou o ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes , que negou a aplicação da Lei da Dosimetria à pena do ex-presidente Jair Bolsonaro (PL). Flávio se dirigiu a colegas que “ainda..."
-  },
-  {
    "t": "Lula diz que buscará posto para Marina Silva a nível internacional",
    "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
    "f": "Agência Brasil",
    "d": "2026-12-31",
    "r": "O presidente Luiz Inácio Lula da Silva disse nesta quarta-feira (30) que irá buscar um posto para que a ex-ministra do Meio Ambiente Marina Silva represente o Brasil a nível internacional. “Acho que a Marina é uma das pessoas mais respeitadas no mundo na questão ambiental”, disse Lula durante live semanal ao lado do deputado André Janones (Rede-MG). Notícias relacionadas: Lula anuncia mais 21 nomes para compor ministério; veja lista completa. “Quero escarafunchar uma coisa importante em nível internacional para que a Marina possa representar o Brasil”. A fala de Lula ocorreu após o anúncio de mais 21 nomes para compor o primeiro escalão do seu quarto mandato , que começa em 5 de janeiro, quando ele toma posse. Ao todo, foram confirmados 41 ministérios. Uma campanha para que Marina Silva continuasse como ministra do Meio Ambiente chegou a ser promovida em redes sociais pela base eleitoral do presidente, mas o nome dela acabou ficando de fora. Para comandar a pasta, Lula acabou escolhendo o engenheiro florestal Jorge Viana, ex-governador e ex-senador do Acre, mesmo estado de Marina...."
-  },
-  {
-   "t": "Lula sanciona lei do streaming com vetos e contribuição de até 3% sobre faturamento de plataformas",
-   "l": "https://www.estadao.com.br/politica/lula-sanciona-lei-streaming-vetos-contribuicao-faturamento-plataformas-nprp/",
-   "f": "Estadão",
-   "d": "2026-12-31",
-   "r": "O presidente Luiz Inácio Lula da Silva (PT) sancionou com vetos nesta semana a Lei 15.616/2026, que regulamenta o funcionamento de plataformas de streaming . Ela foi publicada em edição extra do Diário Oficial da União na terça-feira, 29, e entra em vigor um ano após a publicação. Pelas regras previstas na nova lei, plataformas que operam no Brasil terão de reservar pelo menos 10% de seus..."
   },
   {
    "t": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
@@ -541,36 +520,225 @@
    "f": "Agência Senado",
    "d": "2026-12-30",
    "r": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente da República, Luiz Inácio Lula da Silva, e publicada em edição extra do Diário Oficial da União (DOU) de terça-feira (29). A Lei 15.616, de 2026, entra em vigor um ano após a publicação e tem origem no projeto de lei (PL) 2.331/2022, do senador Nelsinho Trad (PSD-MS), aprovado pelo Senado em 9 de dezembro, com relatório do senador Eduardo Gomes (PL-TO). A legislação abrange serviços de vídeo sob demanda, como a Netflix, plataformas de compartilhamento de vídeos, como YouTube e TikTok, e serviços de televisão pela internet que atendam usuários no Brasil, mesmo que as empresas tenham sede no exterior. Conteúdo nacional A cota de conteúdo nacional nos serviços de vídeo sob demanda começará em 2% na entrada em vigor da lei e aumentará 1,6 ponto percentual por ano até atingir 10%. Pelo menos metade da cota deverá ser preenchida por..."
-  },
-  {
-   "t": "Brasília terá dois pontos facultativos por causa da posse presidencial",
-   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
-   "f": "Agência Brasil",
-   "d": "2026-12-29",
-   "r": "Brasília terá ponto facultativo nos dias 4 e 5 de janeiro para os servidores públicos que atuam em órgãos e entidades da administração pública federal na Esplanada dos Ministérios , devido à preparação e à realização das solenidades de posse da Presidência da República, no quarto do presidente reeleito Luiz Inácio Lula da Silva, agendada para a próxima terça-feira (5). Os dois pontos facultativos têm abrangência restrita a Brasília. Notícias relacionadas: EBC esclarece Justiça sobre a transmissão da posse presidencial. Planalto afirma que segurança para a posse de Lula está garantida. Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro. As datas constam no calendário oficial de feriados nacionais e pontos facultativos em 2027 divulgado nesta terça-feira (29) pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI). >> Siga o canal da Agência Brasil no WhatsApp A antecipação do calendário tem a função de permitir que os órgãos públicos federais planejem suas atividades ao longo do ano, além de dar previsibilidade aos servidores públicos e à população que..."
-  },
-  {
-   "t": "Esplanada dos Ministérios ficará fechada desta quarta até 6 de janeiro",
-   "l": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/esplanada-dos-ministerios-ficara-fechada-desta-quarta-ate-6-de-janeiro",
-   "f": "Agência Brasil",
-   "d": "2026-12-29",
-   "r": "O governo do Distrito Federal (GDF) determinou o fechamento da Esplanada dos Ministérios das 23h de quarta-feira (30) até o dia 6 de janeiro de 2027. Em nota, o GDF informou que o objetivo é reforçar a segurança durante o Réveillon e o período de preparação para a posse presidencial. A decisão foi tomada após a identificação de uma mochila aparentemente abandonada no local, na última segunda-feira (28). A operação, coordenada pela Secretaria de Segurança Pública, reúne forças de segurança e órgãos de mobilidade, saúde e fiscalização. O esquema prevê monitoramento permanente pelo Centro Integrado de Operações de Brasília, com apoio do programa DF 360, que integra imagens de câmeras e permite acompanhar a movimentação de pessoas e veículos, além de orientar a atuação das equipes em campo. Notícias relacionadas: EBC esclarece atuação na cobertura da posse. Planalto afirma que segurança para a posse de Lula está garantida. Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula. Ainda de acordo com o comunicado, a área será cercada por gradis e tapumes, com controle de acesso..."
   }
  ],
  "mundo": [
   {
-   "t": "Israel investiga oficiais do Exército por suposto uso de palestinos como escudos humanos em Gaza",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/israel-investiga-oficiais-exercito-palestinos-escudos-humanos-gaza.ghtml",
+   "t": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
    "f": "G1",
-   "d": "2026-12-31",
-   "r": "Soldado de Israel em operação na Faixa de Gaza. Foto de dezembro de 2023. Forças de Defesa de Israel As autoridades israelenses interrogaram três oficiais do Exército suspeitos de permitir o uso de civis palestinos como escudos humanos em Gaza durante a guerra, informaram veículos de comunicação israelenses nesta quinta-feira (31). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Há..."
+   "d": "2027-01-01",
+   "r": "Da bicicleta ao carro voador: a revolução na China que atropela o ocidente Reprodução O presidente dos EUA, Donald Trump, sancionou uma lei que proíbe a importação, a fabricação e a venda de carros chineses nos Estados Unidos até pelo menos 2042, informou a Casa Branca. A decisão foi tomada depois que parlamentares manifestaram preocupação com questões de segurança nacional e com os empregos no..."
   },
   {
-   "t": "Hong Kong realiza maior espetáculo de drones de sua história às vésperas de 2027",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/hong-kong-realiza-maior-espetaculo-de-drones-de-sua-historia-as-vesperas-de-2027.shtml",
+   "t": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "l": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+  },
+  {
+   "t": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/equipes-de-resgate-buscam-sobreviventes-avalanche-himalaia-caxemira.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Esta fotografia, partilhada pela Força Aérea Indiana, mostra uma equipa de resgate a carregar suprimentos num helicóptero após uma enorme avalanche ter atingido o Vale de Gurez, provavelmente há alguns dias, na Caxemira controlada pela Índia, na sexta-feira, 1 de janeiro de 2027. Indian Air Force via AP via AP Equipes de resgate buscam sobreviventes e corpos em meio a espessas camadas de neve..."
+  },
+  {
+   "t": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/o-historico-de-intervencoes-dos-eua-na-america-latina.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Protesto contra os ataques dos EUA à Venezuela e a prisão de Nicolás Maduro na cidade de Nova York REUTERS/Jeenah Moon Recente ataque dos Estados Unidos a Cuba é mais um capítulo de uma longa história de intervenções militares e influência política americana na região, que ocorre há mais de 200 anos, com vários exemplos durante a Guerra Fria. Os Estados Unidos afirmaram nesta segunda-feira..."
+  },
+  {
+   "t": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "l": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
+  },
+  {
+   "t": "Ano de eleições decisivas pode ter profundo impacto na UE",
+   "l": "https://www.dw.com/pt-br/ano-de-eleições-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2027-01-01",
+   "r": "França, onde Marine Le Pen lidera pesquisas, é a mais importante, mas também Itália, onde Georgia Meloni é desafiada à direita, e Polônia realizarão pleitos decisivos para equilíbrio de forças na UE."
+  },
+  {
+   "t": "Ataques de Israel matam 12 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/ataques-de-israel-matam-12-pessoas-em-gaza-entre-elas-duas-criancas-dizem-autoridades-palestinas.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Funeral dos membros da família al-Khalili, mortos em ataques israelenses, segundo o Ministério da Saúde palestino, na cidade de Gaza Dawoud Abu Alkas / REUTERS Ataques de Israel mataram 12 pessoas na Faixa de Gaza nesta sexta-feira (1º), entre elas duas crianças, segundo autoridades palestinas. Disparos de artilharia atingiram uma casa e mataram sete pessoas, incluindo as duas crianças e uma..."
+  },
+  {
+   "t": "Papa Leão XIV alerta contra a 'adoração do poder' em missa de Ano Novo",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/papa-leao-xiv-alerta-contra-a-adoracao-do-poder-em-missa-de-ano-novo.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "O Papa Leão 14 celebra uma missa para marcar o Dia Mundial da Paz na Basílica de São Pedro, no Vaticano. Remo Casilli / REUTERS O papa Leão XIV alertou contra a \"adoração do poder\" durante a missa de Ano Novo, nesta sexta-feira (1º), na Basílica de São Pedro, no Vaticano. Diante de centenas de fiéis, o pontífice afirmou que nem a busca pelo domínio sobre os outros nem o avanço tecnológico são..."
+  },
+  {
+   "t": "Ano Novo 2027: veja a virada no Brasil e no mundo",
+   "l": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Ano Novo 2027: veja a virada no Brasil e no mundo Confira imagens e vídeos das celebrações de réveillon pelo mundo."
+  },
+  {
+   "t": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "Integração na Universidade; Projeto 'Livre de Fumar'; Uberlândia; UFU TV Integração/Reprodução O Reino Unido passou a proibir, nesta sexta-feira (1º), a venda de cigarros e outros produtos de tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009, mesmo depois de atingir a maioridade. Segundo a agência de notícias Reuters, o país é o primeiro da Europa e o segundo do mundo a adotar..."
+  },
+  {
+   "t": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "l": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+  },
+  {
+   "t": "Cuba sinaliza abertura para diálogo com os EUA após ataques enquanto amplia presença militar em Havana",
+   "l": "https://g1.globo.com/mundo/noticia/2027/01/01/cuba-dialogo-eua-ataques-presenca-militar-havana.ghtml",
+   "f": "G1",
+   "d": "2027-01-01",
+   "r": "O presidente dos Estados Unidos, Donald Trump, e o presidente de Cuba, Miguel Díaz-Canel. Getty Images O governo de Cuba sinalizou nesta quinta-feira (31) que está aberto a dialogar com os Estados Unidos, três dias após os ataques aéreos ordenados pelo presidente americano, Donald Trump, contra a ilha. Em entrevista à agência de notícias Associated Press (AP), o vice-ministro das Relações..."
+  },
+  {
+   "t": "Ataques de Israel matam nove pessoas em Gaza no primeiro dia do ano, diz Hamas",
+   "l": "https://www1.folha.uol.com.br/mundo/2027/01/ataques-de-israel-matam-nove-pessoas-em-gaza-no-primeiro-dia-do-ano-diz-hamas.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "Ataques israelenses na Faixa de Gaza deixaram nove mortos nesta sexta-feira (1º), segundo autoridades de saúde palestinas. Leia mais (01/01/2027 - 05h33)"
+  },
+  {
+   "t": "Advogada teria usado sexo para espionar diplomatas dos EUA na China",
+   "l": "https://www1.folha.uol.com.br/mundo/2027/01/advogada-teria-usado-sexo-para-espionar-diplomatas-dos-eua-na-china.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "O Departamento de Justiça vem investigando como uma advogada que trabalhava para um importante escritório de advocacia americano usou secretamente o cargo para tentar comprometer diplomatas dos Estados Unidos em Pequim, envolvendo-se sexualmente com eles a mando da inteligência chinesa, segundo pessoas a par do caso. Leia mais (01/01/2027 - 04h00)"
+  },
+  {
+   "t": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "l": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression."
+  },
+  {
+   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "l": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+  },
+  {
+   "t": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "l": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
+  },
+  {
+   "t": "California's Rose Parade postponed for first time ever over relentless storm",
+   "l": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
+  },
+  {
+   "t": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/cuba-aposta-na-resistencia-para-frustrar-plano-de-trump-de-derrubar-regime.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "A aposta de Washington é que a força militar pode fazer Havana ceder. Em vez disso, os dirigentes cubanos dão sinais de que preferem morrer lutando. \"Sempre fomos muito coerentes: se tivermos de pagar o preço mais alto, pagaremos\", disse nesta semana o embaixador de Cuba no México, Eugenio Martínez Enríquez. \"Um dos dois lados terá de ceder, e não seremos nós.\" Leia mais (12/31/2026 - 23h00)"
+  },
+  {
+   "t": "Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/eleicoes-em-2027-testam-avanco-da-ultradireita-na-europa-e-continuidade-de-milei.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "As eleições de 2027 colocarão à prova a força da ultradireita na Europa , a capacidade de reação das forças progressistas e a coesão da União Europeia . França , Itália , Polônia , Finlândia e Grécia terão disputas nacionais, e cinco estados da Alemanha também irão às urnas. Leia mais (12/31/2026 - 23h00)"
+  },
+  {
+   "t": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "l": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+  },
+  {
+   "t": "South Africans turn to drones to help tackle sky-high crime rate",
+   "l": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+   "f": "BBC",
+   "d": "2027-01-01",
+   "r": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it."
+  },
+  {
+   "t": "Trump resgata lei anticomunista de 70 anos para reprimir apoiadores de Cuba nos EUA",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-resgata-lei-anticomunista-de-70-anos-para-reprimir-apoiadores-de-cuba-nos-eua.shtml",
+   "f": "Folha",
+   "d": "2027-01-01",
+   "r": "O governo Trump resgatou nesta quinta-feira (31) uma legislação anticomunista de 70 anos atrás, da era de forte perseguição à esquerda nos Estados Unidos , para potencialmente atingir apoiadores do regime de Cuba no país. Leia mais (12/31/2026 - 21h32)"
+  },
+  {
+   "t": "Avalanche deixa dezenas de mortos na Caxemira indiana",
+   "l": "https://www.dw.com/pt-br/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana/a-80328330?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-31",
+   "r": "Mais de 65 pessoas morrem e dezenas de casas foram soterradas após fortes nevascas. Mau tempo dificulta resgates em povoado isolado, enquanto moradores protestam contra demora no socorro."
+  },
+  {
+   "t": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
+   "l": "https://www.dw.com/pt-br/venezuela-um-ano-de-transição-sob-tutela-dos-eua-e-sem-eleições/a-80327683?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-31",
+   "r": "Um ano após a captura de Maduro, reformas econômicas avançam no país, mas democratização segue sem prazo. Quais são os limites e riscos do modelo imposto pelos EUA?"
+  },
+  {
+   "t": "Trump diz a TV que foi informado de risco de drones de Cuba atingirem seu resort em Mar-a-Lago",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml",
    "f": "Folha",
    "d": "2026-12-31",
-   "r": "Uma frota de 5.000 drones iluminou o Porto de Victoria, em Hong Kong , nesta quarta-feira (30), formando imagens coloridas inspiradas na cultura chinesa enquanto a cidade se preparava para receber 2027. Leia mais (12/31/2026 - 12h47)"
+   "r": "O presidente dos Estados Unidos , Donald Trump , disse em entrevista à emissora americana NBC News nesta quinta-feira (31) ter sido informado de que drones de Cuba poderiam ter como alvo sua residência em Mar-a-Lago, na Flórida. As informações teriam vindo, segundo ele, de inteligência obtida por Israel. Leia mais (12/31/2026 - 18h03)"
+  },
+  {
+   "t": "Oceania e Ásia recebem 2027 com festas e fogos",
+   "l": "https://www.dw.com/pt-br/oceania-e-ásia-recebem-2027-com-festas-e-fogos/a-80327560?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-31",
+   "r": "De Sydney a Hong Kong, multidões celebram a chegada do Ano-Novo com espetáculos de fogos de artifício, shows e tradições locais."
+  },
+  {
+   "t": "Relatório secreto conclui que Força Aérea dos EUA não estava preparada para guerra no Irã",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/relatorio-secreto-conclui-que-forca-aerea-dos-eua-nao-estava-preparada-para-guerra-no-ira.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Um estudo secreto encomendado pela Força Aérea dos Estados Unidos identificou uma série contundente de falhas de planejamento, definição de alvos e comunicação na fase inicial da guerra no Irã. Segundo o relatório, os problemas deixariam o país vulnerável diante de um adversário mais capaz, como a China. Leia mais (12/31/2026 - 16h47)"
+  },
+  {
+   "t": "Uruguai oferece a migrantes caminho para residência enquanto vizinhos endurecem fronteiras",
+   "l": "https://www1.folha.uol.com.br/mundo/2026/12/uruguai-oferece-a-migrantes-caminho-para-residencia-enquanto-vizinhos-endurecem-fronteiras.shtml",
+   "f": "Folha",
+   "d": "2026-12-31",
+   "r": "Quando Yosbel González deixou Cuba , em 2020, seu filho mais novo tinha apenas 8 meses. Ele percorreu milhares de quilômetros pela Guiana e pelo Brasil antes de chegar ao Uruguai , na esperança de construir uma nova vida e, com o tempo, reunir a família. Leia mais (12/31/2026 - 15h11)"
+  },
+  {
+   "t": "Quem entra e quem sai da Esplanada no novo governo Lula",
+   "l": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-31",
+   "r": "Presidente amplia espaço do PT e do Centrão para garantir apoio no Congresso. Nova equipe terá 41 ministros, com Marina Silva e Fernando Haddad de fora e menor participação feminina no quarto mandato do petista."
+  },
+  {
+   "t": "Ciclone causa mortes e deixa mais de 1 milhão sem luz no RS",
+   "l": "https://www.dw.com/pt-br/ciclone-causa-mortes-e-deixa-mais-de-1-milhão-sem-luz-no-rs/a-80327300?maca=bra-rss-br-all-1030-rdf",
+   "f": "DW Brasil",
+   "d": "2026-12-31",
+   "r": "Temporais atingem 165 municípios, deixam duas pessoas mortas e 16 feridos. Em Porto Alegre, ventania provoca cancelamento da festa de Réveillon."
   },
   {
    "t": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
@@ -580,90 +748,6 @@
    "r": "O presidente dos Estados Unidos , Donald Trump, impôs tarifa de 15% sobre as importações de cobre refinado a partir de 1º de janeiro, na tentativa de reduzir a dependência do país do abastecimento estrangeiro e expandir a indústria doméstica de refino. A tarifa, que provocou uma disparada nos preços globais do metal, dobrará após um ano e deve agravar a escassez na China e em outros lugares fora dos EUA, onde o metal, utilizado nos setores de energia e construção, vem se acumulando em antecipação às tarifas. Notícias relacionadas: Aéreas dos EUA pedem para Trump não taxar aeronaves brasileiras. Indústria brasileira repudia taxação dos Estados Unidos sobre o Brasil. “A competição global por esse metal estrategicamente importante deve se intensificar”, afirmou Ole Hansen, chefe de estratégia de commodities do Saxo Bank. A tarifa poderia melhorar a viabilidade econômica dos projetos de mineração, fundição e refino nos EUA, ao tornar o cobre importado mais caro. No entanto, ela corre o risco de elevar os custos para os fabricantes norte-americanos que dependem do metal, incluindo..."
   },
   {
-   "t": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/viagem-no-tempo-37-voos-vao-decolar-em-2027-e-pousar-em-2026-entenda.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Avião no céu Leonardo Barreto/g1 Imagina poder comemorar a chegada de 2027 duas vezes? Segundo dados do AirNav Radar, site especializado em monitoramento aéreo, 37 voos têm decolagem prevista para 1º de janeiro de 2027 e pouso em 31 de dezembro de 2026. São 18 aeronaves de passageiros e 19 de carga. AO VIVO: Veja a comemoração da virada pelo mundo ✈️ O fenômeno é possível por causa dos fusos..."
-  },
-  {
-   "t": "Regime de Cuba muda detenção de líder opositor para prisão domiciliar após ataques dos EUA",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/regime-de-cuba-muda-detencao-de-lider-opositor-para-prisao-domiciliar-apos-ataques-dos-eua.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "O regime de Cuba transferiu para prisão domiciliar o líder opositor Manuel Cuesta Morúa, detido pouco depois do ataque dos Estados Unidos contra a ilha, informou nesta quinta-feira (31) o Conselho para a Transição Democrática em Cuba (CTDC), presidido por Cuesta Morúa. Leia mais (12/31/2026 - 12h20)"
-  },
-  {
-   "t": "Why has the US banned Chinese cars?",
-   "l": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-  },
-  {
-   "t": "EUA x Cuba: veículos militares e soldados são posicionados em Havana",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/veiculos-militares-armados-e-soldados-sao-posicionados-na-capital-de-cuba.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Militares e veículo blindado posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Veículos militares armados e soldados foram vistos posicionados em vários pontos estratégicos de Havana, capital de Cuba, nesta quinta-feira (31), segundo três testemunhas da agência de notícias Reuters. A movimentação ocorre em meio ao reforço da presença militar pelas Forças..."
-  },
-  {
-   "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-   "l": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
-  },
-  {
-   "t": "California's Rose Parade postponed for first time ever over relentless storm",
-   "l": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning."
-  },
-  {
-   "t": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/inteligencia-eua-nao-tem-indicios-cuba-desenvolvendo-misseis-diz-agencia.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Inteligência dos EUA contradiz Trump, diz agência Avaliações dos serviços de Inteligência dos Estados Unidos não corroboram afirmações feitas nesta semana pelo presidente Donald Trump de que Cuba está desenvolvendo mísseis \"sofisticados\" e capazes de atingir os país, segundo a agência de notícias Reuters. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Em conversa com jornalistas na..."
-  },
-  {
-   "t": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "O Irã afirmou nesta quinta-feira (31) que estava pronto para uma volta à guerra aberta, após relatos de que o presidente dos Estados Unidos , Donald Trump , teria se reunido com altos funcionários da área de segurança para discutir os próximos passos no conflito, incluindo uma possível retomada da ação militar. Leia mais (12/31/2026 - 10h53)"
-  },
-  {
-   "t": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "No último dia de uma troca de prisioneiros de guerra, a Rússia afirmou nesta quinta-feira (31) que estava cumprindo rigorosamente o cessar-fogo de Ano-Novo na Ucrânia , mas acusou Kiev de violá-lo. Leia mais (12/31/2026 - 10h38)"
-  },
-  {
-   "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "l": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
-  },
-  {
-   "t": "'Dinner for one', o filme que é tradição do réveillon na Alemanha",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/dinner-for-one-filme-tradicao-reveillon-alemanha.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Reprisada há décadas pela televisão, sempre no dia 31 de dezembro, a comédia britânica é um sucesso de audiência na Alemanha. Picture alliance/dpa via DW Como sempre acontece no último dia do ano na Alemanha, milhões de pessoas vão se reunir na frente da televisão para ver o sketch britânico Dinner for One (\"Jantar para um\", em português). A peça cômica em inglês costuma ser exibida em diversas..."
-  },
-  {
-   "t": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Xi Jinping durante mensagem de Ano Novo Xinhua O presidente da China, Xi Jinping, pediu que mais pessoas em Taiwan participem do que chamou de \"grande causa da reunificação\" nacional, em sua mensagem de Ano Novo. O pronunciamento foi transmitido nesta quinta-feira (31) pela emissora estatal chinesa CCTV. Na mensagem, Xi afirmou que \"os filhos e filhas da nação chinesa compartilham estreitos laços..."
-  },
-  {
    "t": "Parte da obra de Bertolt Brecht entra em domínio público na Alemanha",
    "l": "https://www.dw.com/pt-br/parte-da-obra-de-bertolt-brecht-entra-em-domínio-público-na-alemanha/a-80325320?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
@@ -671,109 +755,11 @@
    "r": "Setenta anos após a morte do dramaturgo alemão, textos poderão ser publicados, adaptados e encenados sem autorização dos herdeiros. Mas algumas de suas peças mais famosas continuarão protegidas por direitos autorais."
   },
   {
-   "t": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/ano-novo-2027-fotos-e-videos.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Agora no g1 As comemorações do Ano Novo 2027 acontecem pelo mundo todo. A virada teve início às 7h pelo horário de Brasília, em Kiribati, no Pacífico. Às 8h, a Nova Zelândia deu as boas-vindas a 2027 com uma impressionante queima de fogos na Sky Tower. Duas horas depois, às 10h, a Austrália celebrou a chegada do novo ano com uma festa grandiosa no Porto de Sydney, onde os fogos chamaram atenção..."
-  },
-  {
-   "t": "Milei usa IA para retocar foto sua com Trump e vira alvo de memes nas redes sociais; VEJA",
-   "l": "https://g1.globo.com/mundo/noticia/2026/12/31/milei-gafe-foto-trump-ia-memes.ghtml",
-   "f": "G1",
-   "d": "2026-12-31",
-   "r": "Foto retocada com IA que o presidente da Argentina, Javier Milei, compartilhou ao lado dos presidentes dos Estados Unidos, Donald Trump, e de El Salvador, Nayib Bukele, em 30 de dezembro de 2026. Divulgação/Javier Milei O presidente da Argentina, Javier Milei, cometeu uma gafe ao compartilhar nas redes sociais na quarta-feira (30) uma foto com o presidente dos Estados Unidos, Donald Trump. A..."
-  },
-  {
-   "t": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "l": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-  },
-  {
    "t": "Em discurso de Ano-Novo, Merz alerta contra extremismo e xenofobia",
    "l": "https://www.dw.com/pt-br/em-discurso-de-ano-novo-merz-alerta-contra-extremismo-e-xenofobia/a-80324784?maca=bra-rss-br-all-1030-rdf",
    "f": "DW Brasil",
    "d": "2026-12-31",
    "r": "Mensagem do chanceler federal alemão é marcada por preocupações com a democracia e a economia, além de pedido de união e defesa de reformas na saúde e previdência. Guerra na Ucrânia também foi destaque."
-  },
-  {
-   "t": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "l": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
-  },
-  {
-   "t": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "l": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
-  },
-  {
-   "t": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-   "l": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "There have been several deadly crowd-related incidents in Nigeria during the festive season."
-  },
-  {
-   "t": "A origem do Réveillon Carioca, a maior festa de Ano-Novo do mundo",
-   "l": "https://www.dw.com/pt-br/a-origem-do-réveillon-carioca-a-maior-festa-de-ano-novo-do-mundo/a-80316892?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Hoje um megaevento turístico, Réveillon nas areias de Copacabana traça suas origens na mobilização de um pai de santo umbandista na virada de 1949 para 1950"
-  },
-  {
-   "t": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-   "l": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-   "f": "BBC",
-   "d": "2026-12-31",
-   "r": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
-  },
-  {
-   "t": "Busca pela imortalidade deu origem aos fogos de artifício",
-   "l": "https://www.dw.com/pt-br/busca-pela-imortalidade-deu-origem-aos-fogos-de-artifício/a-80280158?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Celebrar a paz, demonstrar poder e inspirar admiração: fogos de artifício estão presentes em vários momentos da humanidade há séculos. Fórmula pirotécnica veio da China antiga."
-  },
-  {
-   "t": "\"Dinner for one\", uma peculiar tradição do réveillon alemão",
-   "l": "https://www.dw.com/pt-br/dinner-for-one-uma-peculiar-tradição-do-réveillon-alemão/a-36961238?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-31",
-   "r": "Reprisada há décadas pela televisão, sempre no dia 31 de dezembro, comédia britânica que é praticamente desconhecida em seu país origem é um sucesso de audiência na Alemanha."
-  },
-  {
-   "t": "Ônibus cai de penhasco e deixa ao menos 23 mortos na Turquia",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/onibus-cai-de-penhasco-e-deixa-ao-menos-23-mortos-na-turquia.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Ao menos 23 pessoas morreram e outras 25 ficaram feridas após um ônibus de turismo sair da pista e cair de um penhasco de cerca de 50 metros na província de Erzurum, no leste da Turquia , nesta quinta-feira (31). Leia mais (12/31/2026 - 05h59)"
-  },
-  {
-   "t": "Ao menos 28 pessoas morreram e 60 estão desaparecidas após avalanche na Caxemira indiana",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-60-pessoas-estariam-soterradas-apos-avalanche-na-caxemira-indiana.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Ao menos 28 pessoas morreram e 60 estão desaparecidas após uma avalanche atingir um vilarejo em uma área da Caxemira administrada pela Índia na madrugada desta quinta-feira (31) e soterrar dezenas de casas. Leia mais (12/31/2026 - 05h41)"
-  },
-  {
-   "t": "Trump avalia retomar ataques de grande escala contra Irã",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "O presidente dos Estados Unidos , Donald Trump , está ponderando retomar grandes ataques militares contra o Irã , disseram autoridades americanas e de Israel , após semanas de frustração com as ofensivas iranianas no estreito de Hormuz e a ausência de resposta de Teerã às negociações diplomáticas. Leia mais (12/31/2026 - 00h10)"
-  },
-  {
-   "t": "Como entender o mundo de 2026? Jornalistas da Folha indicam o que ler, ver e ouvir para digerir este ano",
-   "l": "https://www1.folha.uol.com.br/mundo/2026/12/como-entender-o-mundo-de-2026-jornalistas-da-folha-indicam-o-que-ler-ver-e-ouvir-para-digerir-este-ano.shtml",
-   "f": "Folha",
-   "d": "2026-12-31",
-   "r": "Um ano complicado no cenário internacional. Difícil apontar qual o último que não foi, é verdade. A Folha convidou colunistas, correspondentes, repórteres e editores para indicar obras que expliquem (ou ao menos tentem explicar) temas importantes deste 2026. Leia mais (12/30/2026 - 23h00)"
   },
   {
    "t": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
@@ -790,53 +776,11 @@
    "r": "Mais de 100 especialistas em direito internacional sediados nos Estados Unidos (EUA) classificaram a agressão militar do governo Donald Trump contra Cuba como “ilegal” e uma violação da Carta das Nações Unidas (ONU). “O recurso da força pelos EUA contra Cuba é claramente ilegal. Após os ataques ilegais contra a Venezuela e o Irã, esta é a terceira agressão dos EUA neste ano”, escreveram os estudiosos de universidades norte-americanas como as de Stanford, Boston, Oxford, Yale, Columbia, entre outras. Notícias relacionadas: Lula telefona para presidente de Cuba e presta solidariedade . Brasil condena ataques dos EUA a Cuba: “flagrante violação”. Compõem ainda a lista de assinaturas do documento líderes de associações de direito internacional, de organizações não governamentais e escritórios jurídicos; além de ex-consultores do governo e ex-advogados militares. “[A Carta da ONU] proíbe o recurso à força entre Estados. Um Estado só pode recorrer à força contra outro Estado com a autorização do Conselho de Segurança da ONU, ou em defesa própria ou de outro Estado contra um ataque armado..."
   },
   {
-   "t": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
-   "l": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-30",
-   "r": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos."
-  },
-  {
-   "t": "Rússia e Ucrânia trocam prisioneiros em meio a ataques",
-   "l": "https://www.dw.com/pt-br/rússia-e-ucrânia-trocam-prisioneiros-em-meio-a-ataques/a-80322967?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-30",
-   "r": "Enquanto 700 militares são libertados, bombardeios deixam mortos e provocam apagões. Nova trégua de 48 horas está prevista para o Ano-Novo."
-  },
-  {
-   "t": "Bombeiros encontram oito mortos após desabamento de prédio na Alemanha",
-   "l": "https://www.dw.com/pt-br/bombeiros-encontram-oito-mortos-após-desabamento-de-prédio-na-alemanha/a-80322381?maca=bra-rss-br-all-1030-rdf",
-   "f": "DW Brasil",
-   "d": "2026-12-30",
-   "r": "Edifício de quatro andares desabou após explosão em Leverkusen. Polícia investiga morador de 56 anos suspeito de ter provocado o incidente."
-  },
-  {
    "t": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
    "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-xiv-pede-dialogo-urgente-entre-eua-e-cuba",
    "f": "Agência Brasil",
    "d": "2026-12-30",
    "r": "O papa Leão XIV fez um apelo para que Estados Unidos e Cuba iniciem um diálogo urgente após os ataques militares do governo de Donald Trump ao país caribenho na última segunda-feira (28). A declaração do pontífice ocorreu ao final da audiência geral desta quarta-feira (30), no Vaticano. “Acompanho com profunda preocupação as notícias que chegam de Cuba. É mais urgente do que nunca que autoridades dos Estados Unidos e de Cuba iniciem um diálogo sincero e construtivo para evitar uma iniciativa que possa agravar ainda mais as difíceis condições de um povo já duramente provado por uma grave crise econômica.” Notícias relacionadas: Lula telefona para presidente de Cuba e presta solidariedade . Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Em sua fala, Leão XIV pediu ainda que o bem do povo cubano esteja no centro de todo tipo de consideração e oriente cada decisão a ser tomada. “É necessário superar toda forma de violência e favorecer um caminho de diálogo e de paz, no pleno respeito à dignidade..."
-  },
-  {
-   "t": "Lula telefona para presidente de Cuba e presta solidariedade",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
-   "f": "Agência Brasil",
-   "d": "2026-12-30",
-   "r": "O presidente Luiz Inácio Lula da Silva telefonou nesta terça-feira (29) para o presidente de Cuba, Miguel Díaz-Canel, para prestar solidariedade após os ataques dos Estados Unidos a Havana. De acordo com o Palácio do Planalto, Lula criticou a omissão do Conselho de Segurança da Organização das Nações Unidas (ONU) e condenou o uso do poder econômico e bélico contra a soberania da ilha caribenha. Notícias relacionadas: Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU. ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Na ONU, potências globais questionam agressão dos EUA contra Cuba. O presidente também defendeu que os países da América Latina e o Caribe \"permaneçam como zona de paz e cooperação\". Durante a conversa, o presidente de Cuba citou a carta enviada por Lula à ONU para condenar os ataques e agradeceu o apoio do governo brasileiro. Entenda Na madrugada de segunda-feira (28), os Estados Unidos bombardearam Havana, capital do país. Os ataques começaram às 3h no horário de Cuba, 4h no horário de Brasília. Para justificar os ataques, o..."
-  },
-  {
-   "t": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
-   "f": "Agência Brasil",
-   "d": "2026-12-29",
-   "r": "O governo brasileiro classificou a justificativa dos Estados Unidos (EUA) para atacar Cuba de “ficção”, durante reunião do Conselho de Segurança das Nações Unidas (ONU) realizada nesta terça-feira (29). No discurso, o embaixador do Brasil Sérgio França Danese reforçou a posição do país de condenar “veementemente” a agressão militar dos EUA contra Cuba, “em flagrante violação do direito internacional”. Notícias relacionadas: ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina. Na ONU, potências globais questionam agressão dos EUA contra Cuba. Em carta conjunta, Brasil, Canadá e México defendem soberania cubana. “A alegação de um país de que se sente ameaçado não justifica uma agressão militar. Os firmes princípios do direito internacional não admitem exceções baseadas em interesses geopolíticos, preferências ideológicas ou ambições econômicas. A justificativa para a ação militar de ontem nos parece, no mínimo, uma ficção”, afirmou. A maioria dos países da região presentes na reunião de hoje do Conselho de Segurança da ONU criticou a ação dos EUA e pediu o fim das..."
-  },
-  {
-   "t": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
-   "l": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
-   "f": "Agência Brasil",
-   "d": "2026-12-29",
-   "r": "O governo de Cuba reforçou, nesta terça-feira (29), em reunião do Conselho de Segurança das Nações Unidas (ONU), que continuará defendendo o país, o socialismo e a Revolução de 1959 frente às ameaças e à agressão militar dos Estados Unidos (EUA). O embaixador Ernesto Soberón Guzmán negou que o país tenha armas ofensivas e acusa o governo dos EUA de ameaçar a paz e a estabilidade na América Latina. Notícias relacionadas: Na ONU, potências globais questionam agressão dos EUA contra Cuba. Reino Unido diz não poder apoiar ataque a Cuba por falta de evidências. Em carta conjunta, Brasil, Canadá e México defendem soberania cubana. Durante a reunião de emergência do Conselho de Segurança da ONU, órgão responsável por manter a paz mundial, potências como França, Reino Unido, China e Rússia questionaram a agressão dos EUA contra a ilha caribenha . >> Siga o canal da Agência Brasil no WhatsApp O encontro foi convocado a pedido de Cuba, com apoio da China e da Rússia, para discutir o ataque de Washington contra Havana nessa segunda-feira (28). \"Lutar até a morte\" O diplomata de Havana..."
   }
  ],
  "europa": [
@@ -876,17 +820,17 @@
    "r": ""
   },
   {
+   "t": "Portugal dará incentivos financeiros para imigrantes retornarem aos países de origem",
+   "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT0pfMXBjblhoY2RlQXY1X1Q3LTEyc2lJa2ZRRjJpS2w4RWF4dlloZmlOQmVmNGVPNHQzWnlLQ1VrRTZPX1JfV2dZVkl1cE5MdVZmUHpmSXd2VEEyVjFjMV9GMFNlUHNLS2YwdlJlS0k4WjZMLW12eDh1STZSOFRWMDE4OU1GR2gxNU1GRVZ5Q2M5WXM1TEpPVDBLZ3BSdkZjZGhRS0xFelN2d0llWWhUS2JOUnk3MDVrWHo0dDFQN2F3dV8ydWVSSXNaMGdVa2ZSQ2Vr?oc=5",
+   "f": "Público",
+   "d": "2026-12-26",
+   "r": ""
+  },
+  {
    "t": "Portugal vai criar novo Visto Gold, agora para apoiar a integração de imigrantes",
    "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR080ZEF1R0tKMU9ueGo0eVI0MGwtaHpXSzdmLUxtWFh5VVlNRWpsRUJONFlyRFlQbzRmdGo4QjhZQ0tLUUxzTDdWUHkzYVI1V1BubWE2SWhGV0VESXVBNDJoZFJxTHNVMHRhZDBSSGJDWkVkWjBaMEVvUFRXWXVZZDNqUHZKMVg0WTB1bDdnREttSUg3QVFyQTJ1eUtVQmdBVmVENnJKejZGaUJ4TTRDQW1jT1dZdF82X2JGSlF5M1VXdXJQa1hv?oc=5",
    "f": "Público",
    "d": "2026-12-24",
-   "r": ""
-  },
-  {
-   "t": "Não é Argentina, nem Portugal: o país que virou destino de brasileiros porque o real vale mais lá e a entrada dispensa visto",
-   "l": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWlhFaW9GdmhoVmdEWlRmQlVBZVZXa3haM0F2ZkRKcVZ1NS0zSE9raXprZThyam9LMm1zVDN5bG8weXplYURGLWdSZWt5Y0E5Vks1QmUxVlNzUGUxSlNOZTZ0Z3ZraFg5Tnk3TmJhaUk3TFFtamgtb2oyY0dBcmRPNDNuUzI1VTFkd2N3NnRCOXdJMm5KX1BDamtubDNadHZrNkY0MjBOOV9xTzdqXzQzZHI5T29WaG9jTk44WHg2ZFBZSnVYVDNMT3hTME1lM0NmSmJBMURQRm5NYlpfbGt0eU5qSnE1THFPM3A2MnFB?oc=5",
-   "f": "Portal 6",
-   "d": "2026-12-23",
    "r": ""
   },
   {
