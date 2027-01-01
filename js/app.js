@@ -4,8 +4,9 @@ import * as ia from './ia.js';
 import * as cofre from './cofre.js';
 import { FICHAS, PERGUNTAS, CONFERIDO, carimbo } from './fichas.js';
 import { semGente } from './palavras.js';
+import { memoria, frescas, repete } from './repetidas.js';
 import { filo, banca, balcao, predio, passaporte, marca, desenho, cor, bandeira, filoDorme, cenario, sono, envelope } from './arte.js';
-const VERSAO = '1.6.1';
+const VERSAO = '1.7.0';
 const $ = s => document.querySelector(s), app = $('#app'), folha = $('#folha');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ler = t => esc(semGente(t)); // para tudo o que vem de jornal ou da IA
@@ -76,7 +77,10 @@ const cartas = (s, d = edicao()) => E().ed[d]?.[s]?.itens || null;
 const lida = (s, i, d = edicao()) => (E().lidas[`${d}-${s}-${i}`] || 0) >= (E().ed[d]?.[s]?.ts ?? Infinity);
 // Edição com poucas cartinhas é refeita, no máximo duas vezes, para não gastar a cota.
 const POUCO = { tec: 4, brasil: 2, mundo: 2 };
-const pronta = (s, d) => { const e = E().ed[d]?.[s]; return !!e && (e.itens.length >= POUCO[s] || (e.vezes || 0) >= 2); };
+const pronta = (s, d) => { const e = E().ed[d]?.[s]; 
+  // A edição de hoje feita antes da 1.7.0 é refeita uma vez, só se repetiu notícia de outro dia.
+  if (e && !e.r && d === hoje() && e.itens.some(c => repete(c, memoria(E().ed, d, s)))) return false;
+  return !!e && (e.itens.length >= POUCO[s] || (e.vezes || 0) >= 2); };
 async function buscar() {
   try { const r = await fetch('noticias.json', { cache: 'no-cache', signal: AbortSignal.timeout(12000) }); if (!r.ok) throw 0; banco = await r.json(); falhaBanco = ''; }
   catch { falhaBanco = 'Não consegui buscar as notícias. Confira a internet.'; }
@@ -87,10 +91,12 @@ async function preparar(s, denovo) {
   const d = hoje(), n = vez, s0 = saidas; fazendo[s] = true; erros[s] = ''; desenhar(false);
   try {
     if (!banco[s]?.length) throw new Error('Hoje não chegou notícia deste assunto.');
-    const itens = await (s === 'tec' ? ia.tecnologia(banco.tec) : ia.politica(banco[s], s));
+    const m = memoria(E().ed, d, s), novas = frescas(banco[s], m);
+    if (!novas.length) throw new Error('Hoje ainda não chegou notícia nova deste assunto.');
+    const itens = await (s === 'tec' ? ia.tecnologia(novas, m) : ia.politica(novas, s, m));
     if (n !== vez) return;
-    const e = E().ed[d]?.[s], vezes = (e?.vezes || 0) + 1;
-    if (!pronta(s, d)) { if (!e || itens.length > e.itens.length) (E().ed[d] ||= {})[s] = { ts: Date.now(), itens, vezes }; else e.vezes = vezes; salvar(); }
+    const e = E().ed[d]?.[s], vezes = e && !e.r ? 1 : (e?.vezes || 0) + 1;
+    if (!pronta(s, d)) { if (!e || !e.r || itens.length > e.itens.length) (E().ed[d] ||= {})[s] = { ts: Date.now(), itens, vezes, r: 1 }; else e.vezes = vezes; salvar(); }
   } catch (e) {
     if (n !== vez) return; erros[s] = e.message || 'Não deu certo agora. Tente de novo.';
     if (s0 !== saidas && !document.hidden && !denovo) { fazendo[s] = false; return preparar(s, true); } // o celular cortou o pedido quando o app saiu da tela
@@ -100,7 +106,16 @@ async function preparar(s, denovo) {
 const dataLonga = k => { const t = dataDe(k).toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' }).replace('-feira', ''); return t[0].toUpperCase() + t.slice(1); };
 const quando = () => vendo ? `Cartinhas de ${dataLonga(vendo).split(', ')[1]}` : banco && hoje() !== dia() ? `Cartinhas de ${dataLonga(hoje()).split(', ')[1]}` : dataLonga(dia());
 
-const cru = s => (banco?.[s] || []).slice(0, 12).map(x => `<a class="cru" href="${http(x.l)}" target="_blank" rel="noopener noreferrer"><b>${ler(x.t)}</b><span>${esc(x.f)}</span></a>`).join('');
+// Dia da notícia: hoje, ontem ou a data.
+const ontem = () => { const t = new Date(); t.setDate(t.getDate() - 1); return dia(t); };
+const diaDela = d => !d ? '' : d >= dia() ? 'hoje' : d === ontem() ? 'ontem' : dataLonga(d).split(', ')[1];
+const manchetes = l => l.map(x => `<a class="cru" href="${http(x.l)}" target="_blank" rel="noopener noreferrer"><b>${ler(x.t)}</b><span>${[esc(x.f), diaDela(x.d)].filter(Boolean).join(' · ')}</span></a>`).join('');
+const cru = s => manchetes(frescas(banco?.[s] || [], memoria(E().ed, hoje(), s)).slice(0, 12));
+// Morar fora: as de hoje e ontem em cima; o resto vem depois, com a data, para não parecer novo.
+function caminho(l) {
+  const novas = l.filter(x => x.d >= ontem()), velhas = l.filter(x => x.d < ontem());
+  return (novas.length ? `<h2>Notícias novas</h2>${manchetes(novas)}` : l.length ? '<p class="mini">Hoje não saiu notícia nova deste caminho.</p>' : '') + (velhas.length ? `<h2>Dos últimos dias</h2>${manchetes(velhas)}` : '');
+}
 const FALTA = {
   vazia: '<h2>Falta a chave da Filó</h2><p>Ela usa uma chave grátis do Google para explicar as notícias para você.</p><button class="btn" data-a="ajustes">Colocar a chave</button><button class="link" data-a="guia">Como crio a minha?</button>',
   trancada: '<h2>A Filó precisa da senha</h2><p>Sua chave está guardada na conta. Confirme a senha para usar neste aparelho. Se você trocou a senha, use a nova.</p><button class="btn" data-a="ajustes">Confirmar a senha</button>',
@@ -196,7 +211,7 @@ function morar(novo) {
     ${fs.slice(1).map(f => carta(f, 'cartao')).join('')}
     ${lugar === 'xangai' && r ? `<div class="palavra"><h3>Seu mandarim até o HSK 4</h3><p>Cada aula no Traço deixa você mais pertinho da bolsa.</p><div class="hsk">${[1, 2, 3, 4].map(n => `<span class="${n <= hsk ? 'ok' : ''}">HSK ${n}</span>`).join('')}</div></div>` : ''}
     ${r ? '<button class="btn claro" data-a="perguntas">Mudar minhas respostas</button>' : ''}
-    ${ns.length ? `<h2>Notícias deste caminho</h2>${cru(lugar)}` : ''}<p class="mini">Fichas conferidas em ${CONFERIDO}. As regras mudam: confirme no site oficial antes de decidir.</p>`, novo);
+    ${caminho(ns)}<p class="mini">Fichas conferidas em ${CONFERIDO}. As regras mudam: confirme no site oficial antes de decidir.</p>`, novo);
 }
 function ficha(id) {
   const f = FICHAS.find(x => x.id === id), c = carimbo(f, respostas());

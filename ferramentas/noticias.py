@@ -1,5 +1,5 @@
 """Junta manchetes recentes em noticias.json, por setor. Só usa a biblioteca padrão."""
-import html, json, re, sys, urllib.request, urllib.parse
+import html, json, re, sys, unicodedata, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -10,7 +10,7 @@ def google(q, br=True):
 # setor: (dias, máximo total, [(fonte, endereço, máximo por fonte, letras do resumo)])
 # Agência Brasil, Câmara e Senado são públicas e deixam reproduzir o texto: delas vem um pedaço maior.
 SETORES = {
-    "tec": (4, 34, [
+    "tec": (4, 44, [
         ("MIT News", "https://news.mit.edu/rss/topic/artificial-intelligence2", 4, 350),
         ("MIT Technology Review", "https://www.technologyreview.com/feed/", 4, 350),
         ("OpenAI", "https://openai.com/news/rss.xml", 3, 350),
@@ -20,7 +20,10 @@ SETORES = {
         ("The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", 4, 350),
         ("GitHub", "https://github.blog/feed/", 3, 350),
         ("IEEE Spectrum", "https://spectrum.ieee.org/feeds/feed.rss", 5, 350),
-        ("G1", "https://g1.globo.com/rss/g1/tecnologia/", 5, 350)]),
+        ("G1", "https://g1.globo.com/rss/g1/tecnologia/", 5, 350),
+        ("Tecnoblog", "https://tecnoblog.net/feed/", 6, 350),
+        ("Olhar Digital", "https://olhardigital.com.br/feed/", 6, 350),
+        ("Google DeepMind", "https://deepmind.google/blog/rss.xml", 3, 350)]),
     "brasil": (2, 48, [
         ("Agência Brasil", "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml", 8, 1100),
         ("Agência Câmara", "https://www.camara.leg.br/noticias/rss/ultimas-noticias", 6, 1100),
@@ -35,13 +38,23 @@ SETORES = {
         ("DW Brasil", "https://rss.dw.com/rdf/rss-br-all", 8, 400),
         ("G1", "https://g1.globo.com/rss/g1/mundo/", 8, 400),
         ("Folha", "https://feeds.folha.uol.com.br/mundo/rss091.xml", 8, 400)]),
-    "europa": (21, 8, [("", google("visto brasileiros (Portugal OR Espanha OR Alemanha) when:21d"), 40, 0)]),
-    "xangai": (45, 8, [("", google("Shanghai (visa OR scholarship OR foreigners OR \"international students\") when:45d", False), 60, 0), ("", google("China (\"K visa\" OR \"work permit\" OR \"foreign talent\") when:45d", False), 60, 0)]),
+    "europa": (14, 14, [("", google(q + " when:14d"), 40, 0) for q in (
+        "visto brasileiros (Portugal OR Espanha OR Alemanha)", "imigração Portugal AIMA", "imigração Espanha visto residência", "Alemanha visto trabalho estrangeiros",
+        "brasileiros cidadania (Itália OR Portugal OR Espanha)", "Europa visto trabalho (Irlanda OR Itália OR Holanda OR França) brasileiros", "\"nômade digital\" visto Europa", "ETIAS OR Schengen brasileiros")]),
+    "xangai": (30, 14, [("", google(q + " when:30d", br), 40, 0) for q, br in (
+        ("Shanghai (visa OR scholarship OR foreigners OR \"international students\")", False), ("China (\"K visa\" OR \"work permit\" OR \"foreign talent\")", False),
+        ("China scholarship international students 2027", False), ("bolsa de estudos China brasileiros", True), ("China visto brasileiros", True), ("Xangai brasileiros estudar OR trabalhar", True))]),
 }
+EUROPA = r"portugal|portugu|espanh|alemanh|\balem[ãa]|it[áa]lia|irlanda|holanda|fran[çc]a|europ|schengen|etias"
 FILTRO = {
-    "europa": lambda t: re.search(r"\bvistos?\b|imigra|nacionalidade|cidadania|n[oôó]made|resid[eê]ncia", t, re.I) and re.search(r"portugal|portugu|espanh|alemanh|alem[ãa]", t, re.I),
-    "xangai": lambda t: re.search(r"shanghai", t, re.I) and re.search(r"visa|scholarship|foreign|expat|work permit|international student|intl student|talent", t, re.I) or re.search(r"\bk[- ]visa|china.*(work permit|visa polic|foreign (talent|workers|employees))", t, re.I),
+    "europa": lambda t: re.search(r"\bvistos?\b|imigra|nacionalidade|cidadania|n[oôó]made|resid[eê]ncia|\baima\b|etias|schengen|golden visa|blue card|estrangeiros", t, re.I) and re.search(EUROPA, t, re.I) and not re.search(r"dubai|futebol|jogador|militar|guiana|hor[óo]scopo", t, re.I),
+    "xangai": lambda t: not re.search(r"touris|inbound|turist|revoga", t, re.I) and (re.search(r"shanghai|xangai", t, re.I) and re.search(r"visa|visto|scholarship|bolsa de estudo|foreign|estrangeir|expat|work permit|international student|intl student|talent|estudar|interc[âa]mbio", t, re.I)
+        or re.search(r"\bk[- ]visa|china.*(work permit|visa polic|visa[- ]free|foreign (talent|workers|employees)|scholarship)|(visto|bolsas? de estudos?|interc[âa]mbio).*\bchin|\bchin.*(\bvistos?\b|bolsas? de estudos?|interc[âa]mbio)", t, re.I)),
 }
+# Em "morar fora", a mesma notícia sai em vários jornais: fica só uma.
+SEM_IGUAIS = ("europa", "xangai")
+def palavras(t): return {w[:6] for w in re.findall(r"\w{4,}", unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode())}
+def parecida(a, b): return len(a & b) >= 3 and len(a & b) / max(1, min(len(a), len(b))) >= .5
 AGORA = datetime.now(timezone.utc)
 
 def limpo(s, n):
@@ -92,6 +105,12 @@ for setor, (dias, total, fontes) in SETORES.items():
         except Exception as e:
             print("falhou:", setor, nome, type(e).__name__, str(e)[:90])
     itens.sort(key=lambda x: -x["_"])
+    if setor in SEM_IGUAIS:
+        fica = []
+        for x in itens:
+            p = palavras(x["t"])
+            if not any(parecida(p, q) for _, q in fica): fica.append((x, p))
+        itens = [x for x, _ in fica]
     for x in itens: del x["_"]
     novo[setor] = itens[:total] or velho.get(setor, [])
 if not any(novo[s] for s in ("tec", "brasil", "mundo")): sys.exit("Nenhuma fonte respondeu; o arquivo antigo fica como está.")

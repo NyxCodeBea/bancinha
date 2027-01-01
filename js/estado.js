@@ -32,7 +32,8 @@ function podar(s) {
   return s;
 }
 // Junta dois aparelhos: em cada setor vale a edição com mais cartinhas; no empate, a que ficou pronta primeiro.
-const melhor = (x, y) => x.itens.length !== y.itens.length ? (x.itens.length > y.itens.length ? x : y) : x.ts <= y.ts ? x : y;
+// Edição feita sem repetir notícia (r) vale mais que a antiga.
+const melhor = (x, y) => !x.r !== !y.r ? (x.r ? x : y) : x.itens.length !== y.itens.length ? (x.itens.length > y.itens.length ? x : y) : x.ts <= y.ts ? x : y;
 export function juntar(a, b) {
   if (!b || b.v !== 1) return a;
   const o = { ...vazio(), ed: {}, lidas: { ...b.lidas } };

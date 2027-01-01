@@ -1,7 +1,9 @@
 name: Notícias do dia
 on:
   schedule:
-    # O GitHub costuma atrasar horas: três horários garantem as manchetes logo cedo (0h23, 2h47 e 5h11 em Brasília).
+    # O GitHub costuma atrasar horas: até 8 horas. Com mais horários, uma das rodadas chega antes de ela acordar.
+    - cron: "41 0 * * *"
+    - cron: "13 2 * * *"
     - cron: "23 3 * * *"
     - cron: "47 5 * * *"
     - cron: "11 8 * * *"
