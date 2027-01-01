@@ -81,7 +81,7 @@ const txt = (v, n) => typeof v === 'string' ? v.trim().slice(0, n) : '';
 // O que já foi contado vai junto do pedido. Assunto que continua só volta quando há um fato novo.
 const contadas = m => m.textos.length ? `\nJá contei estas notícias nos últimos dias:\n${m.textos.slice(0, 30).map(t => '- ' + t).join('\n')}\nNão repita nenhuma delas nem o mesmo assunto. Só volte a um assunto se aconteceu um fato NOVO, e então conte o que mudou. Dê preferência às notícias de data mais recente.` : '\nDê preferência às notícias de data mais recente.';
 // As fontes de cada cartinha saem dos números que o modelo citou; número que não existe é descartado.
-const fontes = (ns, itens) => [...new Set((String(ns ?? '').match(/\d+/g) || []).map(Number))].map(n => itens[n]).filter(Boolean).slice(0, 4).map(x => ({ t: x.t, l: x.l, f: x.f }));
+const fontes = (ns, itens) => [...new Set((String(ns ?? '').match(/\d+/g) || []).map(Number))].map(n => itens[n]).filter(Boolean).slice(0, 4).map(x => ({ t: x.t, l: x.l, f: x.f, d: x.d }));
 // A lista pode vir solta ou dentro de um objeto.
 const achar = r => Array.isArray(r) ? r : Object.values(r || {}).find(v => Array.isArray(v) && typeof v[0] === 'object') || (r?.titulo ? [r] : []);
 function conferir(r, itens, m, campos, molde, max) {
@@ -102,6 +102,19 @@ export async function tecnologia(itens, m) {
   return completar(JEITO + `
 Escolha 5 notícias DIFERENTES de tecnologia: 3 sobre inteligência artificial e 2 sobre desenvolvimento, engenharia, ciência ou aparelhos. Prefira as que mostram algo novo ou útil. Deixe de fora obituário, lista de filmes, tragédia, fofoca de empresa e propaganda.
 Responda só em JSON, uma lista com EXATAMENTE 5 objetos, um para cada notícia: [{"ns":[números das notícias usadas],"titulo":"","resumo":"1 frase de até 65 letras","aconteceu":"2 ou 3 frases","comose":"comparação do dia a dia, 2 ou 3 frases curtas","importa":"1 ou 2 frases; se for palpite seu, use pode ou talvez","palavra":"1 palavra difícil da notícia","significado":"o que ela quer dizer, 1 frase","desenho":"um destes: ${DESENHOS.join(', ')}"}, ...]`, itens, m, 5, r => conferir(r, itens, m, ['titulo', 'aconteceu', 'comose', 'importa'], c => ({ titulo: txt(c.titulo, 46), resumo: txt(c.resumo, 110), aconteceu: txt(c.aconteceu, 600), comose: txt(c.comose, 500), importa: txt(c.importa, 450), palavra: txt(c.palavra, 24), sig: txt(c.significado, 220), des: DESENHOS.includes(c.desenho) ? c.desenho : 'chip' }), 5));
+}
+// Morar fora: muitas dessas notícias chegam só com o título, e a cartinha não pode passar do que ele diz.
+export async function morar(itens, lugar, m) {
+  const r = await gerar(JEITO + `
+A leitora é brasileira e pensa em morar ${lugar === 'europa' ? 'na Europa (Portugal, Espanha e Alemanha primeiro)' : 'em Xangai, na China, para estudar ou trabalhar'}.
+Escolha até 3 notícias DIFERENTES que ajudem nesse plano: visto, trabalho, estudo, bolsa, cidadania, documentos ou regras para estrangeiros. Deixe de fora turismo, crime, briga de partido e o que só vale para pessoas de outro país. Se nenhuma servir, responda [].
+Notícia em inglês você conta em português. Se veio só o título, "fato" tem 1 frase, que não passa do que o título diz.
+"muda": o que isso pode mudar para uma brasileira que quer morar lá, só se o texto permitir, com "pode" ou "talvez"; senão escreva "O resumo não contou os detalhes. Abra a notícia original para conferir."
+Nunca diga que ela tem direito a algo, nem dê conselho jurídico.
+Responda só em JSON, uma lista: [{"ns":[números],"titulo":"","fato":"1 a 3 frases","muda":"1 ou 2 frases","palavra":"1 palavra difícil da notícia ou vazio","significado":"1 frase"}, ...]` + contadas(m), lista(itens), true, Date.now() + 90000);
+  const a = conferir(r, itens, m, ['titulo', 'fato', 'muda'], c => ({ titulo: txt(c.titulo, 46), fato: txt(c.fato, 500), muda: txt(c.muda, 350), palavra: txt(c.palavra, 24), sig: txt(c.significado, 220) }), 3);
+  if (!a.length && achar(r).length) throw new Error('As cartinhas não vieram direito. Tente de novo.');
+  return a; // lista vazia: a Filó leu tudo, e nada servia para o plano
 }
 const PASSOS = ['aprovou', 'agora', 'depois'];
 export async function politica(itens, setor, m) {
